@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7fc">
+  <meta name="description" content="Япон хэлийг монгол тайлбартай JLPT N5 картаар сурцгаая.">
+  <title>Япон хэл · JLPT N5</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Хичээл рүү очих</a>
+  <div class="layout">
+    <header class="brand">
+      <span class="brand-mark" lang="ja" aria-hidden="true">あ</span>
+      <span><strong>Япон хэл</strong><small>JLPT N5</small></span>
+    </header>
+    <div class="topbar">
+      <p>Япон хэлний анхан шат</p>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Харанхуй горим">
+        <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-name">Харанхуй горим</span>
+      </button>
+    </div>
+
+    <aside class="sidebar" aria-label="Картын багцууд">
+      <h2>Картын багцууд</h2>
+      <div class="deck-tabs" role="tablist" aria-label="Картын багцууд">
+        <button class="deck-tab" role="tab" type="button" id="deck-hiragana" data-deck="hiragana" aria-selected="true" aria-controls="flash-panel">
+          <span class="deck-symbol kana-hira" lang="ja" aria-hidden="true">あ</span><span>Хирагана<small>46 карт</small></span>
+        </button>
+        <button class="deck-tab" role="tab" type="button" id="deck-katakana" data-deck="katakana" aria-selected="false" aria-controls="flash-panel" tabindex="-1">
+          <span class="deck-symbol kana-kata" lang="ja" aria-hidden="true">ア</span><span>Катакана<small>46 карт</small></span>
+        </button>
+        <button class="deck-tab" role="tab" type="button" id="deck-kanji" data-deck="kanji" aria-selected="false" aria-controls="flash-panel" tabindex="-1">
+          <span class="deck-symbol kanji" lang="ja" aria-hidden="true">漢</span><span>N5 ханз<small>80 карт</small></span>
+        </button>
+        <button class="deck-tab" role="tab" type="button" id="deck-vocab" data-deck="vocab" aria-selected="false" aria-controls="flash-panel" tabindex="-1">
+          <span class="deck-symbol vocab" lang="ja" aria-hidden="true">語</span><span>N5 үгийн сан<small>100 карт</small></span>
+        </button>
+      </div>
+    </aside>
+
+    <main id="workspace" class="workspace" tabindex="-1">
+      <section class="hero" aria-labelledby="site-title">
+        <div class="hero-copy">
+          <h1 id="site-title">Япон хэл<br> сурцгаая!</h1>
+          <p>Үсэг, ханз, шинэ үгээ картаар сураарай.</p>
+        </div>
+        <img class="hero-image" src="assets/images/study-hero.jpg" alt="" width="720" height="480" fetchpriority="high">
+      </section>
+
+      <div class="mode-nav" role="group" aria-label="Хичээлийн горим">
+        <button class="mode-button" data-mode="learn" type="button" aria-pressed="true"><span aria-hidden="true">▤</span> Сурах</button>
+        <button class="mode-button" data-mode="review" type="button" aria-pressed="false"><span aria-hidden="true">↻</span> Давтах</button>
+        <button class="mode-button" data-mode="quiz" type="button" aria-pressed="false"><span aria-hidden="true">✓</span> Шалгалт</button>
+      </div>
+
+      <div class="study-layout">
+        <div class="activity">
+          <section id="load-panel" class="message-panel" aria-live="polite">
+            <h2 id="load-title">Картуудыг ачаалж байна…</h2>
+            <p id="load-message" hidden></p>
+            <button id="load-retry" class="primary-button" type="button" hidden>Дахин оролдох</button>
+          </section>
+          <section id="flash-panel" role="tabpanel" aria-labelledby="deck-hiragana" hidden></section>
+          <section id="quiz-panel" aria-label="Шалгалт" hidden></section>
+          <noscript><p class="message-panel">Картаар сурахын тулд хөтчийн JavaScript тохиргоог идэвхжүүлээрэй.</p></noscript>
+        </div>
+
+        <aside id="progress-panel" class="progress-panel" aria-labelledby="progress-title" hidden>
+          <div class="progress-heading"><span class="progress-icon" aria-hidden="true">↗</span><h2 id="progress-title">Суралцах явц</h2></div>
+          <p id="progress-deck" class="progress-deck"></p>
+          <p class="progress-score"><strong id="mastered-count">0</strong><span id="deck-total"> / 46</span></p>
+          <label class="sr-only" for="deck-progress">Эзэмшсэн картын явц</label>
+          <progress id="deck-progress" max="46" value="0"></progress>
+          <dl class="progress-stats">
+            <div><dt><span class="dot mastered" aria-hidden="true"></span>Эзэмшсэн</dt><dd id="progress-mastered">0</dd></div>
+            <div><dt><span class="dot due" aria-hidden="true"></span>Давтахад бэлэн</dt><dd id="progress-due">0</dd></div>
+            <div><dt><span class="dot new" aria-hidden="true"></span>Шинэ карт</dt><dd id="progress-new">0</dd></div>
+          </dl>
+          <div class="overall-progress"><span>Нийт эзэмшсэн</span><strong id="overall-count">0 / 272</strong></div>
+          <button id="review-shortcut" class="text-button" type="button" hidden>Давтах карт руу очих <span aria-hidden="true">→</span></button>
+        </aside>
+      </div>
+      <p id="storage-status" class="storage-status" role="status" hidden>Явцыг энэ хөтөч дээр хадгалах боломжгүй байна.</p>
+      <footer>JLPT N5 · Картын дасгал</footer>
+    </main>
+  </div>
+
+  <template id="flash-template">
+    <div class="section-heading">
+      <h2 class="active-deck-name" tabindex="-1"></h2>
+      <span class="session-count" aria-live="polite"></span>
+    </div>
+    <div class="flip-scene">
+      <div class="flip-inner">
+        <article class="card-face card-front">
+          <div class="front-content">
+            <p class="japanese-text" lang="ja"></p>
+            <div class="card-art" aria-hidden="true">
+              <img class="word-image" alt="" decoding="async" hidden>
+              <span class="word-icon"></span>
+            </div>
+          </div>
+          <div class="face-controls">
+            <button class="flip-button" type="button"><span aria-hidden="true">↻</span> Эргүүлэх</button>
+          </div>
+        </article>
+        <article class="card-face card-back" inert aria-hidden="true">
+          <div class="answer-heading">
+            <div><p class="answer-label"></p><h3 class="card-meaning"></h3></div>
+            <button class="sound-button main-sound" type="button" aria-label="Картын дуудлагыг сонсох" title="Дуудлага сонсох"><span aria-hidden="true">♪</span></button>
+          </div>
+          <dl class="readings">
+            <div><dt>Хирагана</dt><dd class="reading" lang="ja"></dd></div>
+            <div><dt>Ромажи</dt><dd class="romaji" lang="ja-Latn"></dd></div>
+            <div class="kanji-reading"><dt>Он дуудлага</dt><dd class="onyomi" lang="ja"></dd></div>
+            <div class="kanji-reading"><dt>Күн дуудлага</dt><dd class="kunyomi" lang="ja"></dd></div>
+          </dl>
+          <h4 class="examples-heading">Жишээ үгс</h4>
+          <ul class="examples"></ul>
+          <button class="back-button text-button" type="button"><span aria-hidden="true">↶</span> Картын нүүр</button>
+        </article>
+      </div>
+    </div>
+    <div class="study-help"><span aria-hidden="true">↻</span> Картаа эргүүлж хариугаа шалгаарай.</div>
+    <div class="grading" role="group" aria-label="Картаа хэр сайн мэдэх вэ?" hidden>
+      <button class="grade-button grade-again" type="button" data-grade="again">Мэдэхгүй</button>
+      <button class="grade-button grade-hard" type="button" data-grade="hard">Эргэлзэж байна</button>
+      <button class="grade-button grade-known" type="button" data-grade="known">Мэднэ</button>
+    </div>
+  </template>
+</body>
+</html>

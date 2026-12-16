@@ -1,0 +1,1842 @@
+[
+  {
+    "id": "hiragana-3042",
+    "deck": "hiragana",
+    "text": "あ",
+    "reading": "あ",
+    "romaji": "a",
+    "meaning": "«a» авиа",
+    "examples": [
+      {
+        "text": "あめ",
+        "reading": "あめ",
+        "meaning": "чихэр"
+      },
+      {
+        "text": "あさ",
+        "reading": "あさ",
+        "meaning": "өглөө"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3044",
+    "deck": "hiragana",
+    "text": "い",
+    "reading": "い",
+    "romaji": "i",
+    "meaning": "«i» авиа",
+    "examples": [
+      {
+        "text": "いぬ",
+        "reading": "いぬ",
+        "meaning": "нохой"
+      },
+      {
+        "text": "いえ",
+        "reading": "いえ",
+        "meaning": "байшин"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3046",
+    "deck": "hiragana",
+    "text": "う",
+    "reading": "う",
+    "romaji": "u",
+    "meaning": "«u» авиа",
+    "examples": [
+      {
+        "text": "うさぎ",
+        "reading": "うさぎ",
+        "meaning": "туулай"
+      },
+      {
+        "text": "うみ",
+        "reading": "うみ",
+        "meaning": "далай"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3048",
+    "deck": "hiragana",
+    "text": "え",
+    "reading": "え",
+    "romaji": "e",
+    "meaning": "«e» авиа",
+    "examples": [
+      {
+        "text": "えんぴつ",
+        "reading": "えんぴつ",
+        "meaning": "харандаа"
+      },
+      {
+        "text": "えき",
+        "reading": "えき",
+        "meaning": "галт тэрэгний буудал"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-304a",
+    "deck": "hiragana",
+    "text": "お",
+    "reading": "お",
+    "romaji": "o",
+    "meaning": "«o» авиа",
+    "examples": [
+      {
+        "text": "おちゃ",
+        "reading": "おちゃ",
+        "meaning": "цай"
+      },
+      {
+        "text": "おかね",
+        "reading": "おかね",
+        "meaning": "мөнгө"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-304b",
+    "deck": "hiragana",
+    "text": "か",
+    "reading": "か",
+    "romaji": "ka",
+    "meaning": "«ka» авиа",
+    "examples": [
+      {
+        "text": "かさ",
+        "reading": "かさ",
+        "meaning": "шүхэр"
+      },
+      {
+        "text": "かばん",
+        "reading": "かばん",
+        "meaning": "цүнх"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-304d",
+    "deck": "hiragana",
+    "text": "き",
+    "reading": "き",
+    "romaji": "ki",
+    "meaning": "«ki» авиа",
+    "examples": [
+      {
+        "text": "き",
+        "reading": "き",
+        "meaning": "мод"
+      },
+      {
+        "text": "きつね",
+        "reading": "きつね",
+        "meaning": "үнэг"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-304f",
+    "deck": "hiragana",
+    "text": "く",
+    "reading": "く",
+    "romaji": "ku",
+    "meaning": "«ku» авиа",
+    "examples": [
+      {
+        "text": "くるま",
+        "reading": "くるま",
+        "meaning": "автомашин"
+      },
+      {
+        "text": "くつ",
+        "reading": "くつ",
+        "meaning": "гутал"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3051",
+    "deck": "hiragana",
+    "text": "け",
+    "reading": "け",
+    "romaji": "ke",
+    "meaning": "«ke» авиа",
+    "examples": [
+      {
+        "text": "けいと",
+        "reading": "けいと",
+        "meaning": "ноосон утас"
+      },
+      {
+        "text": "とけい",
+        "reading": "とけい",
+        "meaning": "цаг"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3053",
+    "deck": "hiragana",
+    "text": "こ",
+    "reading": "こ",
+    "romaji": "ko",
+    "meaning": "«ko» авиа",
+    "examples": [
+      {
+        "text": "こえ",
+        "reading": "こえ",
+        "meaning": "дуу хоолой"
+      },
+      {
+        "text": "こども",
+        "reading": "こども",
+        "meaning": "хүүхэд"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3055",
+    "deck": "hiragana",
+    "text": "さ",
+    "reading": "さ",
+    "romaji": "sa",
+    "meaning": "«sa» авиа",
+    "examples": [
+      {
+        "text": "さかな",
+        "reading": "さかな",
+        "meaning": "загас"
+      },
+      {
+        "text": "さくら",
+        "reading": "さくら",
+        "meaning": "сакура"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3057",
+    "deck": "hiragana",
+    "text": "し",
+    "reading": "し",
+    "romaji": "shi",
+    "meaning": "«shi» авиа",
+    "examples": [
+      {
+        "text": "しお",
+        "reading": "しお",
+        "meaning": "давс"
+      },
+      {
+        "text": "しろ",
+        "reading": "しろ",
+        "meaning": "цагаан өнгө"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3059",
+    "deck": "hiragana",
+    "text": "す",
+    "reading": "す",
+    "romaji": "su",
+    "meaning": "«su» авиа",
+    "examples": [
+      {
+        "text": "すいか",
+        "reading": "すいか",
+        "meaning": "тарвас"
+      },
+      {
+        "text": "すし",
+        "reading": "すし",
+        "meaning": "сүши"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-305b",
+    "deck": "hiragana",
+    "text": "せ",
+    "reading": "せ",
+    "romaji": "se",
+    "meaning": "«se» авиа",
+    "examples": [
+      {
+        "text": "せんせい",
+        "reading": "せんせい",
+        "meaning": "багш"
+      },
+      {
+        "text": "せかい",
+        "reading": "せかい",
+        "meaning": "дэлхий"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-305d",
+    "deck": "hiragana",
+    "text": "そ",
+    "reading": "そ",
+    "romaji": "so",
+    "meaning": "«so» авиа",
+    "examples": [
+      {
+        "text": "そら",
+        "reading": "そら",
+        "meaning": "тэнгэр"
+      },
+      {
+        "text": "そと",
+        "reading": "そと",
+        "meaning": "гадаа"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-305f",
+    "deck": "hiragana",
+    "text": "た",
+    "reading": "た",
+    "romaji": "ta",
+    "meaning": "«ta» авиа",
+    "examples": [
+      {
+        "text": "たまご",
+        "reading": "たまご",
+        "meaning": "өндөг"
+      },
+      {
+        "text": "たべる",
+        "reading": "たべる",
+        "meaning": "идэх"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3061",
+    "deck": "hiragana",
+    "text": "ち",
+    "reading": "ち",
+    "romaji": "chi",
+    "meaning": "«chi» авиа",
+    "examples": [
+      {
+        "text": "ちず",
+        "reading": "ちず",
+        "meaning": "газрын зураг"
+      },
+      {
+        "text": "ちいさい",
+        "reading": "ちいさい",
+        "meaning": "жижиг"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3064",
+    "deck": "hiragana",
+    "text": "つ",
+    "reading": "つ",
+    "romaji": "tsu",
+    "meaning": "«tsu» авиа",
+    "examples": [
+      {
+        "text": "つき",
+        "reading": "つき",
+        "meaning": "сар"
+      },
+      {
+        "text": "つくえ",
+        "reading": "つくえ",
+        "meaning": "бичгийн ширээ"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3066",
+    "deck": "hiragana",
+    "text": "て",
+    "reading": "て",
+    "romaji": "te",
+    "meaning": "«te» авиа",
+    "examples": [
+      {
+        "text": "て",
+        "reading": "て",
+        "meaning": "гар"
+      },
+      {
+        "text": "てがみ",
+        "reading": "てがみ",
+        "meaning": "захиа"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3068",
+    "deck": "hiragana",
+    "text": "と",
+    "reading": "と",
+    "romaji": "to",
+    "meaning": "«to» авиа",
+    "examples": [
+      {
+        "text": "とり",
+        "reading": "とり",
+        "meaning": "шувуу"
+      },
+      {
+        "text": "とけい",
+        "reading": "とけい",
+        "meaning": "цаг"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-306a",
+    "deck": "hiragana",
+    "text": "な",
+    "reading": "な",
+    "romaji": "na",
+    "meaning": "«na» авиа",
+    "examples": [
+      {
+        "text": "なまえ",
+        "reading": "なまえ",
+        "meaning": "нэр"
+      },
+      {
+        "text": "なつ",
+        "reading": "なつ",
+        "meaning": "зун"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-306b",
+    "deck": "hiragana",
+    "text": "に",
+    "reading": "に",
+    "romaji": "ni",
+    "meaning": "«ni» авиа",
+    "examples": [
+      {
+        "text": "にほん",
+        "reading": "にほん",
+        "meaning": "Япон"
+      },
+      {
+        "text": "にく",
+        "reading": "にく",
+        "meaning": "мах"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-306c",
+    "deck": "hiragana",
+    "text": "ぬ",
+    "reading": "ぬ",
+    "romaji": "nu",
+    "meaning": "«nu» авиа",
+    "examples": [
+      {
+        "text": "ぬの",
+        "reading": "ぬの",
+        "meaning": "даавуу"
+      },
+      {
+        "text": "いぬ",
+        "reading": "いぬ",
+        "meaning": "нохой"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-306d",
+    "deck": "hiragana",
+    "text": "ね",
+    "reading": "ね",
+    "romaji": "ne",
+    "meaning": "«ne» авиа",
+    "examples": [
+      {
+        "text": "ねこ",
+        "reading": "ねこ",
+        "meaning": "муур"
+      },
+      {
+        "text": "ねる",
+        "reading": "ねる",
+        "meaning": "унтах"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-306e",
+    "deck": "hiragana",
+    "text": "の",
+    "reading": "の",
+    "romaji": "no",
+    "meaning": "«no» авиа",
+    "examples": [
+      {
+        "text": "のむ",
+        "reading": "のむ",
+        "meaning": "уух"
+      },
+      {
+        "text": "のり",
+        "reading": "のり",
+        "meaning": "далайн байцаа"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-306f",
+    "deck": "hiragana",
+    "text": "は",
+    "reading": "は",
+    "romaji": "ha",
+    "meaning": "«ha» авиа. Сэдэв заах は-г «wa» гэж дуудна.",
+    "examples": [
+      {
+        "text": "はな",
+        "reading": "はな",
+        "meaning": "цэцэг"
+      },
+      {
+        "text": "はし",
+        "reading": "はし",
+        "meaning": "савх"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3072",
+    "deck": "hiragana",
+    "text": "ひ",
+    "reading": "ひ",
+    "romaji": "hi",
+    "meaning": "«hi» авиа",
+    "examples": [
+      {
+        "text": "ひ",
+        "reading": "ひ",
+        "meaning": "нар"
+      },
+      {
+        "text": "ひと",
+        "reading": "ひと",
+        "meaning": "хүн"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3075",
+    "deck": "hiragana",
+    "text": "ふ",
+    "reading": "ふ",
+    "romaji": "fu",
+    "meaning": "«fu» авиа",
+    "examples": [
+      {
+        "text": "ふね",
+        "reading": "ふね",
+        "meaning": "усан онгоц"
+      },
+      {
+        "text": "ふゆ",
+        "reading": "ふゆ",
+        "meaning": "өвөл"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3078",
+    "deck": "hiragana",
+    "text": "へ",
+    "reading": "へ",
+    "romaji": "he",
+    "meaning": "«he» авиа. Чиглэл заах へ-г «e» гэж дуудна.",
+    "examples": [
+      {
+        "text": "へや",
+        "reading": "へや",
+        "meaning": "өрөө"
+      },
+      {
+        "text": "へいわ",
+        "reading": "へいわ",
+        "meaning": "энх тайван"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-307b",
+    "deck": "hiragana",
+    "text": "ほ",
+    "reading": "ほ",
+    "romaji": "ho",
+    "meaning": "«ho» авиа",
+    "examples": [
+      {
+        "text": "ほん",
+        "reading": "ほん",
+        "meaning": "ном"
+      },
+      {
+        "text": "ほし",
+        "reading": "ほし",
+        "meaning": "од"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-307e",
+    "deck": "hiragana",
+    "text": "ま",
+    "reading": "ま",
+    "romaji": "ma",
+    "meaning": "«ma» авиа",
+    "examples": [
+      {
+        "text": "まど",
+        "reading": "まど",
+        "meaning": "цонх"
+      },
+      {
+        "text": "まち",
+        "reading": "まち",
+        "meaning": "хот"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-307f",
+    "deck": "hiragana",
+    "text": "み",
+    "reading": "み",
+    "romaji": "mi",
+    "meaning": "«mi» авиа",
+    "examples": [
+      {
+        "text": "みず",
+        "reading": "みず",
+        "meaning": "ус"
+      },
+      {
+        "text": "みみ",
+        "reading": "みみ",
+        "meaning": "чих"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3080",
+    "deck": "hiragana",
+    "text": "む",
+    "reading": "む",
+    "romaji": "mu",
+    "meaning": "«mu» авиа",
+    "examples": [
+      {
+        "text": "むし",
+        "reading": "むし",
+        "meaning": "шавж"
+      },
+      {
+        "text": "むら",
+        "reading": "むら",
+        "meaning": "тосгон"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3081",
+    "deck": "hiragana",
+    "text": "め",
+    "reading": "め",
+    "romaji": "me",
+    "meaning": "«me» авиа",
+    "examples": [
+      {
+        "text": "め",
+        "reading": "め",
+        "meaning": "нүд"
+      },
+      {
+        "text": "めがね",
+        "reading": "めがね",
+        "meaning": "нүдний шил"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3082",
+    "deck": "hiragana",
+    "text": "も",
+    "reading": "も",
+    "romaji": "mo",
+    "meaning": "«mo» авиа",
+    "examples": [
+      {
+        "text": "もも",
+        "reading": "もも",
+        "meaning": "тоор"
+      },
+      {
+        "text": "もり",
+        "reading": "もり",
+        "meaning": "ой"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3084",
+    "deck": "hiragana",
+    "text": "や",
+    "reading": "や",
+    "romaji": "ya",
+    "meaning": "«ya» авиа",
+    "examples": [
+      {
+        "text": "やま",
+        "reading": "やま",
+        "meaning": "уул"
+      },
+      {
+        "text": "やさい",
+        "reading": "やさい",
+        "meaning": "ногоо"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3086",
+    "deck": "hiragana",
+    "text": "ゆ",
+    "reading": "ゆ",
+    "romaji": "yu",
+    "meaning": "«yu» авиа",
+    "examples": [
+      {
+        "text": "ゆき",
+        "reading": "ゆき",
+        "meaning": "цас"
+      },
+      {
+        "text": "ゆび",
+        "reading": "ゆび",
+        "meaning": "хуруу"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3088",
+    "deck": "hiragana",
+    "text": "よ",
+    "reading": "よ",
+    "romaji": "yo",
+    "meaning": "«yo» авиа",
+    "examples": [
+      {
+        "text": "よる",
+        "reading": "よる",
+        "meaning": "шөнө"
+      },
+      {
+        "text": "よむ",
+        "reading": "よむ",
+        "meaning": "унших"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3089",
+    "deck": "hiragana",
+    "text": "ら",
+    "reading": "ら",
+    "romaji": "ra",
+    "meaning": "«ra» авиа",
+    "examples": [
+      {
+        "text": "らいねん",
+        "reading": "らいねん",
+        "meaning": "ирэх жил"
+      },
+      {
+        "text": "さくら",
+        "reading": "さくら",
+        "meaning": "сакура"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-308a",
+    "deck": "hiragana",
+    "text": "り",
+    "reading": "り",
+    "romaji": "ri",
+    "meaning": "«ri» авиа",
+    "examples": [
+      {
+        "text": "りんご",
+        "reading": "りんご",
+        "meaning": "алим"
+      },
+      {
+        "text": "りす",
+        "reading": "りす",
+        "meaning": "хэрэм"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-308b",
+    "deck": "hiragana",
+    "text": "る",
+    "reading": "る",
+    "romaji": "ru",
+    "meaning": "«ru» авиа",
+    "examples": [
+      {
+        "text": "さる",
+        "reading": "さる",
+        "meaning": "сармагчин"
+      },
+      {
+        "text": "よる",
+        "reading": "よる",
+        "meaning": "шөнө"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-308c",
+    "deck": "hiragana",
+    "text": "れ",
+    "reading": "れ",
+    "romaji": "re",
+    "meaning": "«re» авиа",
+    "examples": [
+      {
+        "text": "れもん",
+        "reading": "れもん",
+        "meaning": "нимбэг"
+      },
+      {
+        "text": "れいぞうこ",
+        "reading": "れいぞうこ",
+        "meaning": "хөргөгч"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-308d",
+    "deck": "hiragana",
+    "text": "ろ",
+    "reading": "ろ",
+    "romaji": "ro",
+    "meaning": "«ro» авиа",
+    "examples": [
+      {
+        "text": "ろく",
+        "reading": "ろく",
+        "meaning": "зургаа"
+      },
+      {
+        "text": "いろ",
+        "reading": "いろ",
+        "meaning": "өнгө"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-308f",
+    "deck": "hiragana",
+    "text": "わ",
+    "reading": "わ",
+    "romaji": "wa",
+    "meaning": "«wa» авиа",
+    "examples": [
+      {
+        "text": "わたし",
+        "reading": "わたし",
+        "meaning": "би"
+      },
+      {
+        "text": "わかる",
+        "reading": "わかる",
+        "meaning": "ойлгох"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3092",
+    "deck": "hiragana",
+    "text": "を",
+    "reading": "を",
+    "romaji": "o (wo)",
+    "meaning": "Үйлдлийн тусагдахууныг заадаг нөхцөл (о гэж дуудна)",
+    "examples": [
+      {
+        "text": "ぱんをたべる",
+        "reading": "ぱんをたべる",
+        "meaning": "талх идэх"
+      },
+      {
+        "text": "ほんをよむ",
+        "reading": "ほんをよむ",
+        "meaning": "ном унших"
+      }
+    ]
+  },
+  {
+    "id": "hiragana-3093",
+    "deck": "hiragana",
+    "text": "ん",
+    "reading": "ん",
+    "romaji": "n",
+    "meaning": "Үеийн төгсгөлд ордог хамрын авиа",
+    "examples": [
+      {
+        "text": "ほん",
+        "reading": "ほん",
+        "meaning": "ном"
+      },
+      {
+        "text": "しんぶん",
+        "reading": "しんぶん",
+        "meaning": "сонин"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3042",
+    "deck": "katakana",
+    "text": "ア",
+    "reading": "あ",
+    "romaji": "a",
+    "meaning": "«a» авиа",
+    "examples": [
+      {
+        "text": "アイス",
+        "reading": "あいす",
+        "meaning": "зайрмаг"
+      },
+      {
+        "text": "アニメ",
+        "reading": "あにめ",
+        "meaning": "анимэ"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3044",
+    "deck": "katakana",
+    "text": "イ",
+    "reading": "い",
+    "romaji": "i",
+    "meaning": "«i» авиа",
+    "examples": [
+      {
+        "text": "インク",
+        "reading": "いんく",
+        "meaning": "бэх"
+      },
+      {
+        "text": "イタリア",
+        "reading": "いたりあ",
+        "meaning": "Итали"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3046",
+    "deck": "katakana",
+    "text": "ウ",
+    "reading": "う",
+    "romaji": "u",
+    "meaning": "«u» авиа",
+    "examples": [
+      {
+        "text": "ウサギ",
+        "reading": "うさぎ",
+        "meaning": "туулай"
+      },
+      {
+        "text": "ウール",
+        "reading": "うーる",
+        "meaning": "ноос"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3048",
+    "deck": "katakana",
+    "text": "エ",
+    "reading": "え",
+    "romaji": "e",
+    "meaning": "«e» авиа",
+    "examples": [
+      {
+        "text": "エレベーター",
+        "reading": "えれべーたー",
+        "meaning": "цахилгаан шат"
+      },
+      {
+        "text": "エアコン",
+        "reading": "えあこん",
+        "meaning": "агааржуулагч"
+      }
+    ]
+  },
+  {
+    "id": "katakana-304a",
+    "deck": "katakana",
+    "text": "オ",
+    "reading": "お",
+    "romaji": "o",
+    "meaning": "«o» авиа",
+    "examples": [
+      {
+        "text": "オレンジ",
+        "reading": "おれんじ",
+        "meaning": "жүрж"
+      },
+      {
+        "text": "オムレツ",
+        "reading": "おむれつ",
+        "meaning": "өндөгний омлет"
+      }
+    ]
+  },
+  {
+    "id": "katakana-304b",
+    "deck": "katakana",
+    "text": "カ",
+    "reading": "か",
+    "romaji": "ka",
+    "meaning": "«ka» авиа",
+    "examples": [
+      {
+        "text": "カメラ",
+        "reading": "かめら",
+        "meaning": "зургийн аппарат"
+      },
+      {
+        "text": "カード",
+        "reading": "かーど",
+        "meaning": "карт"
+      }
+    ]
+  },
+  {
+    "id": "katakana-304d",
+    "deck": "katakana",
+    "text": "キ",
+    "reading": "き",
+    "romaji": "ki",
+    "meaning": "«ki» авиа",
+    "examples": [
+      {
+        "text": "キロ",
+        "reading": "きろ",
+        "meaning": "килограмм"
+      },
+      {
+        "text": "キッチン",
+        "reading": "きっちん",
+        "meaning": "гал тогоо"
+      }
+    ]
+  },
+  {
+    "id": "katakana-304f",
+    "deck": "katakana",
+    "text": "ク",
+    "reading": "く",
+    "romaji": "ku",
+    "meaning": "«ku» авиа",
+    "examples": [
+      {
+        "text": "クラス",
+        "reading": "くらす",
+        "meaning": "анги"
+      },
+      {
+        "text": "クッキー",
+        "reading": "くっきー",
+        "meaning": "жигнэмэг"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3051",
+    "deck": "katakana",
+    "text": "ケ",
+    "reading": "け",
+    "romaji": "ke",
+    "meaning": "«ke» авиа",
+    "examples": [
+      {
+        "text": "ケーキ",
+        "reading": "けーき",
+        "meaning": "бялуу"
+      },
+      {
+        "text": "ケース",
+        "reading": "けーす",
+        "meaning": "гэр, хайрцаг"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3053",
+    "deck": "katakana",
+    "text": "コ",
+    "reading": "こ",
+    "romaji": "ko",
+    "meaning": "«ko» авиа",
+    "examples": [
+      {
+        "text": "コーヒー",
+        "reading": "こーひー",
+        "meaning": "кофе"
+      },
+      {
+        "text": "コート",
+        "reading": "こーと",
+        "meaning": "пальто"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3055",
+    "deck": "katakana",
+    "text": "サ",
+    "reading": "さ",
+    "romaji": "sa",
+    "meaning": "«sa» авиа",
+    "examples": [
+      {
+        "text": "サッカー",
+        "reading": "さっかー",
+        "meaning": "хөл бөмбөг"
+      },
+      {
+        "text": "サラダ",
+        "reading": "さらだ",
+        "meaning": "салат"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3057",
+    "deck": "katakana",
+    "text": "シ",
+    "reading": "し",
+    "romaji": "shi",
+    "meaning": "«shi» авиа",
+    "examples": [
+      {
+        "text": "シャツ",
+        "reading": "しゃつ",
+        "meaning": "цамц"
+      },
+      {
+        "text": "シール",
+        "reading": "しーる",
+        "meaning": "наалт"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3059",
+    "deck": "katakana",
+    "text": "ス",
+    "reading": "す",
+    "romaji": "su",
+    "meaning": "«su» авиа",
+    "examples": [
+      {
+        "text": "スープ",
+        "reading": "すーぷ",
+        "meaning": "шөл"
+      },
+      {
+        "text": "スカート",
+        "reading": "すかーと",
+        "meaning": "банзал"
+      }
+    ]
+  },
+  {
+    "id": "katakana-305b",
+    "deck": "katakana",
+    "text": "セ",
+    "reading": "せ",
+    "romaji": "se",
+    "meaning": "«se» авиа",
+    "examples": [
+      {
+        "text": "セーター",
+        "reading": "せーたー",
+        "meaning": "ноосон цамц"
+      },
+      {
+        "text": "セット",
+        "reading": "せっと",
+        "meaning": "иж бүрдэл"
+      }
+    ]
+  },
+  {
+    "id": "katakana-305d",
+    "deck": "katakana",
+    "text": "ソ",
+    "reading": "そ",
+    "romaji": "so",
+    "meaning": "«so» авиа",
+    "examples": [
+      {
+        "text": "ソファ",
+        "reading": "そふぁ",
+        "meaning": "буйдан"
+      },
+      {
+        "text": "ソース",
+        "reading": "そーす",
+        "meaning": "сүмс"
+      }
+    ]
+  },
+  {
+    "id": "katakana-305f",
+    "deck": "katakana",
+    "text": "タ",
+    "reading": "た",
+    "romaji": "ta",
+    "meaning": "«ta» авиа",
+    "examples": [
+      {
+        "text": "タクシー",
+        "reading": "たくしー",
+        "meaning": "такси"
+      },
+      {
+        "text": "タオル",
+        "reading": "たおる",
+        "meaning": "алчуур"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3061",
+    "deck": "katakana",
+    "text": "チ",
+    "reading": "ち",
+    "romaji": "chi",
+    "meaning": "«chi» авиа",
+    "examples": [
+      {
+        "text": "チーズ",
+        "reading": "ちーず",
+        "meaning": "бяслаг"
+      },
+      {
+        "text": "チョコ",
+        "reading": "ちょこ",
+        "meaning": "шоколад"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3064",
+    "deck": "katakana",
+    "text": "ツ",
+    "reading": "つ",
+    "romaji": "tsu",
+    "meaning": "«tsu» авиа",
+    "examples": [
+      {
+        "text": "ツアー",
+        "reading": "つあー",
+        "meaning": "аялал"
+      },
+      {
+        "text": "シャツ",
+        "reading": "しゃつ",
+        "meaning": "цамц"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3066",
+    "deck": "katakana",
+    "text": "テ",
+    "reading": "て",
+    "romaji": "te",
+    "meaning": "«te» авиа",
+    "examples": [
+      {
+        "text": "テレビ",
+        "reading": "てれび",
+        "meaning": "зурагт"
+      },
+      {
+        "text": "テーブル",
+        "reading": "てーぶる",
+        "meaning": "ширээ"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3068",
+    "deck": "katakana",
+    "text": "ト",
+    "reading": "と",
+    "romaji": "to",
+    "meaning": "«to» авиа",
+    "examples": [
+      {
+        "text": "トマト",
+        "reading": "とまと",
+        "meaning": "улаан лооль"
+      },
+      {
+        "text": "トイレ",
+        "reading": "といれ",
+        "meaning": "бие засах газар"
+      }
+    ]
+  },
+  {
+    "id": "katakana-306a",
+    "deck": "katakana",
+    "text": "ナ",
+    "reading": "な",
+    "romaji": "na",
+    "meaning": "«na» авиа",
+    "examples": [
+      {
+        "text": "バナナ",
+        "reading": "ばなな",
+        "meaning": "гадил"
+      },
+      {
+        "text": "ナイフ",
+        "reading": "ないふ",
+        "meaning": "хутга"
+      }
+    ]
+  },
+  {
+    "id": "katakana-306b",
+    "deck": "katakana",
+    "text": "ニ",
+    "reading": "に",
+    "romaji": "ni",
+    "meaning": "«ni» авиа",
+    "examples": [
+      {
+        "text": "ニュース",
+        "reading": "にゅーす",
+        "meaning": "мэдээ"
+      },
+      {
+        "text": "スニーカー",
+        "reading": "すにーかー",
+        "meaning": "пүүз"
+      }
+    ]
+  },
+  {
+    "id": "katakana-306c",
+    "deck": "katakana",
+    "text": "ヌ",
+    "reading": "ぬ",
+    "romaji": "nu",
+    "meaning": "«nu» авиа",
+    "examples": [
+      {
+        "text": "イヌ",
+        "reading": "いぬ",
+        "meaning": "нохой"
+      },
+      {
+        "text": "タヌキ",
+        "reading": "たぬき",
+        "meaning": "элбэнх нохой"
+      }
+    ]
+  },
+  {
+    "id": "katakana-306d",
+    "deck": "katakana",
+    "text": "ネ",
+    "reading": "ね",
+    "romaji": "ne",
+    "meaning": "«ne» авиа",
+    "examples": [
+      {
+        "text": "ネクタイ",
+        "reading": "ねくたい",
+        "meaning": "зангиа"
+      },
+      {
+        "text": "ネコ",
+        "reading": "ねこ",
+        "meaning": "муур"
+      }
+    ]
+  },
+  {
+    "id": "katakana-306e",
+    "deck": "katakana",
+    "text": "ノ",
+    "reading": "の",
+    "romaji": "no",
+    "meaning": "«no» авиа",
+    "examples": [
+      {
+        "text": "ノート",
+        "reading": "のーと",
+        "meaning": "дэвтэр"
+      },
+      {
+        "text": "ピアノ",
+        "reading": "ぴあの",
+        "meaning": "төгөлдөр хуур"
+      }
+    ]
+  },
+  {
+    "id": "katakana-306f",
+    "deck": "katakana",
+    "text": "ハ",
+    "reading": "は",
+    "romaji": "ha",
+    "meaning": "«ha» авиа",
+    "examples": [
+      {
+        "text": "ハム",
+        "reading": "はむ",
+        "meaning": "утсан гахайн мах"
+      },
+      {
+        "text": "ハンカチ",
+        "reading": "はんかち",
+        "meaning": "гарын алчуур"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3072",
+    "deck": "katakana",
+    "text": "ヒ",
+    "reading": "ひ",
+    "romaji": "hi",
+    "meaning": "«hi» авиа",
+    "examples": [
+      {
+        "text": "ヒント",
+        "reading": "ひんと",
+        "meaning": "сэжүүр"
+      },
+      {
+        "text": "コーヒー",
+        "reading": "こーひー",
+        "meaning": "кофе"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3075",
+    "deck": "katakana",
+    "text": "フ",
+    "reading": "ふ",
+    "romaji": "fu",
+    "meaning": "«fu» авиа",
+    "examples": [
+      {
+        "text": "フォーク",
+        "reading": "ふぉーく",
+        "meaning": "сэрээ"
+      },
+      {
+        "text": "フィルム",
+        "reading": "ふぃるむ",
+        "meaning": "хальс"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3078",
+    "deck": "katakana",
+    "text": "ヘ",
+    "reading": "へ",
+    "romaji": "he",
+    "meaning": "«he» авиа",
+    "examples": [
+      {
+        "text": "ヘルメット",
+        "reading": "へるめっと",
+        "meaning": "дуулга"
+      },
+      {
+        "text": "ヘッドホン",
+        "reading": "へっどほん",
+        "meaning": "чихэвч"
+      }
+    ]
+  },
+  {
+    "id": "katakana-307b",
+    "deck": "katakana",
+    "text": "ホ",
+    "reading": "ほ",
+    "romaji": "ho",
+    "meaning": "«ho» авиа",
+    "examples": [
+      {
+        "text": "ホテル",
+        "reading": "ほてる",
+        "meaning": "зочид буудал"
+      },
+      {
+        "text": "ホール",
+        "reading": "ほーる",
+        "meaning": "танхим"
+      }
+    ]
+  },
+  {
+    "id": "katakana-307e",
+    "deck": "katakana",
+    "text": "マ",
+    "reading": "ま",
+    "romaji": "ma",
+    "meaning": "«ma» авиа",
+    "examples": [
+      {
+        "text": "マフラー",
+        "reading": "まふらー",
+        "meaning": "ороолт"
+      },
+      {
+        "text": "マイク",
+        "reading": "まいく",
+        "meaning": "микрофон"
+      }
+    ]
+  },
+  {
+    "id": "katakana-307f",
+    "deck": "katakana",
+    "text": "ミ",
+    "reading": "み",
+    "romaji": "mi",
+    "meaning": "«mi» авиа",
+    "examples": [
+      {
+        "text": "ミルク",
+        "reading": "みるく",
+        "meaning": "сүү"
+      },
+      {
+        "text": "ミシン",
+        "reading": "みしん",
+        "meaning": "оёдлын машин"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3080",
+    "deck": "katakana",
+    "text": "ム",
+    "reading": "む",
+    "romaji": "mu",
+    "meaning": "«mu» авиа",
+    "examples": [
+      {
+        "text": "ガム",
+        "reading": "がむ",
+        "meaning": "бохь"
+      },
+      {
+        "text": "ムース",
+        "reading": "むーす",
+        "meaning": "мусс амттан"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3081",
+    "deck": "katakana",
+    "text": "メ",
+    "reading": "め",
+    "romaji": "me",
+    "meaning": "«me» авиа",
+    "examples": [
+      {
+        "text": "メモ",
+        "reading": "めも",
+        "meaning": "тэмдэглэл"
+      },
+      {
+        "text": "メロン",
+        "reading": "めろん",
+        "meaning": "амтат гуа"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3082",
+    "deck": "katakana",
+    "text": "モ",
+    "reading": "も",
+    "romaji": "mo",
+    "meaning": "«mo» авиа",
+    "examples": [
+      {
+        "text": "モーター",
+        "reading": "もーたー",
+        "meaning": "хөдөлгүүр"
+      },
+      {
+        "text": "モップ",
+        "reading": "もっぷ",
+        "meaning": "шалны мод"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3084",
+    "deck": "katakana",
+    "text": "ヤ",
+    "reading": "や",
+    "romaji": "ya",
+    "meaning": "«ya» авиа",
+    "examples": [
+      {
+        "text": "タイヤ",
+        "reading": "たいや",
+        "meaning": "дугуй"
+      },
+      {
+        "text": "イヤホン",
+        "reading": "いやほん",
+        "meaning": "чихэвч"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3086",
+    "deck": "katakana",
+    "text": "ユ",
+    "reading": "ゆ",
+    "romaji": "yu",
+    "meaning": "«yu» авиа",
+    "examples": [
+      {
+        "text": "ユニフォーム",
+        "reading": "ゆにふぉーむ",
+        "meaning": "дүрэмт хувцас"
+      },
+      {
+        "text": "ユーロ",
+        "reading": "ゆーろ",
+        "meaning": "евро"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3088",
+    "deck": "katakana",
+    "text": "ヨ",
+    "reading": "よ",
+    "romaji": "yo",
+    "meaning": "«yo» авиа",
+    "examples": [
+      {
+        "text": "ヨーグルト",
+        "reading": "よーぐると",
+        "meaning": "тараг"
+      },
+      {
+        "text": "ヨット",
+        "reading": "よっと",
+        "meaning": "дарвуулт завь"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3089",
+    "deck": "katakana",
+    "text": "ラ",
+    "reading": "ら",
+    "romaji": "ra",
+    "meaning": "«ra» авиа",
+    "examples": [
+      {
+        "text": "ラジオ",
+        "reading": "らじお",
+        "meaning": "радио"
+      },
+      {
+        "text": "ラーメン",
+        "reading": "らーめん",
+        "meaning": "рамэн"
+      }
+    ]
+  },
+  {
+    "id": "katakana-308a",
+    "deck": "katakana",
+    "text": "リ",
+    "reading": "り",
+    "romaji": "ri",
+    "meaning": "«ri» авиа",
+    "examples": [
+      {
+        "text": "リンゴ",
+        "reading": "りんご",
+        "meaning": "алим"
+      },
+      {
+        "text": "リボン",
+        "reading": "りぼん",
+        "meaning": "тууз"
+      }
+    ]
+  },
+  {
+    "id": "katakana-308b",
+    "deck": "katakana",
+    "text": "ル",
+    "reading": "る",
+    "romaji": "ru",
+    "meaning": "«ru» авиа",
+    "examples": [
+      {
+        "text": "ルール",
+        "reading": "るーる",
+        "meaning": "дүрэм"
+      },
+      {
+        "text": "プール",
+        "reading": "ぷーる",
+        "meaning": "усан сан"
+      }
+    ]
+  },
+  {
+    "id": "katakana-308c",
+    "deck": "katakana",
+    "text": "レ",
+    "reading": "れ",
+    "romaji": "re",
+    "meaning": "«re» авиа",
+    "examples": [
+      {
+        "text": "レモン",
+        "reading": "れもん",
+        "meaning": "нимбэг"
+      },
+      {
+        "text": "レストラン",
+        "reading": "れすとらん",
+        "meaning": "зоогийн газар"
+      }
+    ]
+  },
+  {
+    "id": "katakana-308d",
+    "deck": "katakana",
+    "text": "ロ",
+    "reading": "ろ",
+    "romaji": "ro",
+    "meaning": "«ro» авиа",
+    "examples": [
+      {
+        "text": "ロボット",
+        "reading": "ろぼっと",
+        "meaning": "робот"
+      },
+      {
+        "text": "ロープ",
+        "reading": "ろーぷ",
+        "meaning": "олс"
+      }
+    ]
+  },
+  {
+    "id": "katakana-308f",
+    "deck": "katakana",
+    "text": "ワ",
+    "reading": "わ",
+    "romaji": "wa",
+    "meaning": "«wa» авиа",
+    "examples": [
+      {
+        "text": "ワイシャツ",
+        "reading": "わいしゃつ",
+        "meaning": "захтай цамц"
+      },
+      {
+        "text": "ワニ",
+        "reading": "わに",
+        "meaning": "матар"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3092",
+    "deck": "katakana",
+    "text": "ヲ",
+    "reading": "を",
+    "romaji": "o (wo)",
+    "meaning": "Үйлдлийн тусагдахууныг заадаг нөхцөл (о гэж дуудна)",
+    "examples": [
+      {
+        "text": "ヲタク",
+        "reading": "をたく",
+        "meaning": "сонирхолдоо гүн дурлагч"
+      },
+      {
+        "text": "パンを食べる",
+        "reading": "ぱんをたべる",
+        "meaning": "талх идэх"
+      }
+    ]
+  },
+  {
+    "id": "katakana-3093",
+    "deck": "katakana",
+    "text": "ン",
+    "reading": "ん",
+    "romaji": "n",
+    "meaning": "Үеийн төгсгөлд ордог хамрын авиа",
+    "examples": [
+      {
+        "text": "パン",
+        "reading": "ぱん",
+        "meaning": "талх"
+      },
+      {
+        "text": "ペン",
+        "reading": "ぺん",
+        "meaning": "үзэг"
+      }
+    ]
+  }
+]

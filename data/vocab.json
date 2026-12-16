@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "vocab-kyoukasho",
+    "deck": "vocab",
+    "text": "教科書",
+    "reading": "きょうかしょ",
+    "romaji": "kyoukasho",
+    "meaning": "сурах бичиг",
+    "image": "assets/images/book.jpg",
+    "icon": "📘",
+    "examples": [
+      {
+        "text": "教科書を開いてください。",
+        "reading": "きょうかしょをひらいてください。",
+        "meaning": "Сурах бичгээ нээнэ үү."
+      },
+      {
+        "text": "日本語の教科書を買いました。",
+        "reading": "にほんごのきょうかしょをかいました。",
+        "meaning": "Япон хэлний сурах бичиг худалдаж авсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-shinbun",
+    "deck": "vocab",
+    "text": "新聞",
+    "reading": "しんぶん",
+    "romaji": "shinbun",
+    "meaning": "сонин",
+    "image": "assets/images/vocab-shinbun.jpg",
+    "icon": "📰",
+    "examples": [
+      {
+        "text": "朝、父が新聞を読みます。",
+        "reading": "あさ、ちちがしんぶんをよみます。",
+        "meaning": "Өглөө аав сонин уншдаг."
+      },
+      {
+        "text": "新聞は机の上にあります。",
+        "reading": "しんぶんはつくえのうえにあります。",
+        "meaning": "Сонин бичгийн ширээн дээр байна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-ame-candy",
+    "deck": "vocab",
+    "text": "飴",
+    "reading": "あめ",
+    "romaji": "ame",
+    "meaning": "чихэр",
+    "image": "assets/images/candy.jpg",
+    "icon": "🍬",
+    "examples": [
+      {
+        "text": "この飴は甘いです。",
+        "reading": "このあめはあまいです。",
+        "meaning": "Энэ чихэр чихэрлэг амттай."
+      },
+      {
+        "text": "妹に飴を二つあげました。",
+        "reading": "いもうとにあめをふたつあげました。",
+        "meaning": "Охин дүүдээ хоёр чихэр өгсөн."
+      }
+    ]
+  },
+  {
+    "id": "vocab-koohii",
+    "deck": "vocab",
+    "text": "コーヒー",
+    "reading": "こーひー",
+    "romaji": "koohii",
+    "meaning": "кофе",
+    "image": "assets/images/vocab-koohii.jpg",
+    "icon": "☕",
+    "examples": [
+      {
+        "text": "朝ご飯の後でコーヒーを飲みます。",
+        "reading": "あさごはんのあとでこーひーをのみます。",
+        "meaning": "Өглөөний хоолны дараа кофе уудаг."
+      },
+      {
+        "text": "冷たいコーヒーをください。",
+        "reading": "つめたいこーひーをください。",
+        "meaning": "Хүйтэн кофе өгнө үү."
+      }
+    ]
+  },
+  {
+    "id": "vocab-ocha",
+    "deck": "vocab",
+    "text": "お茶",
+    "reading": "おちゃ",
+    "romaji": "ocha",
+    "meaning": "цай",
+    "image": "assets/images/vocab-ocha.jpg",
+    "icon": "🍵",
+    "examples": [
+      {
+        "text": "温かいお茶をどうぞ。",
+        "reading": "あたたかいおちゃをどうぞ。",
+        "meaning": "Халуун бүлээн цай уугаарай."
+      },
+      {
+        "text": "夕方にお茶を飲みました。",
+        "reading": "ゆうがたにおちゃをのみました。",
+        "meaning": "Орой цай уусан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-gyuunyuu",
+    "deck": "vocab",
+    "text": "牛乳",
+    "reading": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "meaning": "үнээний сүү",
+    "image": "assets/images/vocab-gyuunyuu.jpg",
+    "icon": "🥛",
+    "examples": [
+      {
+        "text": "冷蔵庫に牛乳があります。",
+        "reading": "れいぞうこにぎゅうにゅうがあります。",
+        "meaning": "Хөргөгчинд сүү байна."
+      },
+      {
+        "text": "毎朝、牛乳を一杯飲みます。",
+        "reading": "まいあさ、ぎゅうにゅうをいっぱいのみます。",
+        "meaning": "Өглөө бүр нэг аяга сүү уудаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-pan",
+    "deck": "vocab",
+    "text": "パン",
+    "reading": "ぱん",
+    "romaji": "pan",
+    "meaning": "талх",
+    "image": "assets/images/vocab-pan.jpg",
+    "icon": "🍞",
+    "examples": [
+      {
+        "text": "パンにバターをつけます。",
+        "reading": "ぱんにばたーをつけます。",
+        "meaning": "Талхандаа цөцгийн тос түрхэнэ."
+      },
+      {
+        "text": "駅の近くでパンを買いました。",
+        "reading": "えきのちかくでぱんをかいました。",
+        "meaning": "Өртөөний ойролцоо талх худалдаж авсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-gohan",
+    "deck": "vocab",
+    "text": "ご飯",
+    "reading": "ごはん",
+    "romaji": "gohan",
+    "meaning": "агшаасан будаа, хоол",
+    "image": "assets/images/vocab-gohan.jpg",
+    "icon": "🍚",
+    "examples": [
+      {
+        "text": "うちでご飯を食べます。",
+        "reading": "うちでごはんをたべます。",
+        "meaning": "Гэртээ хоол иднэ."
+      },
+      {
+        "text": "ご飯を少しください。",
+        "reading": "ごはんをすこしください。",
+        "meaning": "Жаахан агшаасан будаа өгнө үү."
+      }
+    ]
+  },
+  {
+    "id": "vocab-tamago",
+    "deck": "vocab",
+    "text": "卵",
+    "reading": "たまご",
+    "romaji": "tamago",
+    "meaning": "өндөг",
+    "image": "assets/images/vocab-tamago.jpg",
+    "icon": "🥚",
+    "examples": [
+      {
+        "text": "朝、卵を一つ食べます。",
+        "reading": "あさ、たまごをひとつたべます。",
+        "meaning": "Өглөө нэг өндөг иддэг."
+      },
+      {
+        "text": "卵を三つ買いました。",
+        "reading": "たまごをみっつかいました。",
+        "meaning": "Гурван өндөг худалдаж авсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-sakana",
+    "deck": "vocab",
+    "text": "魚",
+    "reading": "さかな",
+    "romaji": "sakana",
+    "meaning": "загас",
+    "image": "assets/images/vocab-sakana.jpg",
+    "icon": "🐟",
+    "examples": [
+      {
+        "text": "川に魚がいます。",
+        "reading": "かわにさかながいます。",
+        "meaning": "Голд загас байна."
+      },
+      {
+        "text": "この店の魚はおいしいです。",
+        "reading": "このみせのさかなはおいしいです。",
+        "meaning": "Энэ газрын загас амттай."
+      }
+    ]
+  },
+  {
+    "id": "vocab-niku",
+    "deck": "vocab",
+    "text": "肉",
+    "reading": "にく",
+    "romaji": "niku",
+    "meaning": "мах",
+    "image": "assets/images/vocab-niku.jpg",
+    "icon": "🥩",
+    "examples": [
+      {
+        "text": "今日は肉を食べません。",
+        "reading": "きょうはにくをたべません。",
+        "meaning": "Өнөөдөр мах идэхгүй."
+      },
+      {
+        "text": "この肉は高いです。",
+        "reading": "このにくはたかいです。",
+        "meaning": "Энэ мах үнэтэй."
+      }
+    ]
+  },
+  {
+    "id": "vocab-yasai",
+    "deck": "vocab",
+    "text": "野菜",
+    "reading": "やさい",
+    "romaji": "yasai",
+    "meaning": "хүнсний ногоо",
+    "image": "assets/images/vocab-yasai.jpg",
+    "icon": "🥕",
+    "examples": [
+      {
+        "text": "スーパーで野菜を選びます。",
+        "reading": "すーぱーでやさいをえらびます。",
+        "meaning": "Супермаркетаас ногоо сонгоно."
+      },
+      {
+        "text": "野菜も食べてください。",
+        "reading": "やさいもたべてください。",
+        "meaning": "Ногоо бас идээрэй."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kudamono",
+    "deck": "vocab",
+    "text": "果物",
+    "reading": "くだもの",
+    "romaji": "kudamono",
+    "meaning": "жимс",
+    "image": "assets/images/vocab-kudamono.jpg",
+    "icon": "🍇",
+    "examples": [
+      {
+        "text": "食事の後で果物を食べます。",
+        "reading": "しょくじのあとでくだものをたべます。",
+        "meaning": "Хоолны дараа жимс иддэг."
+      },
+      {
+        "text": "どんな果物が好きですか。",
+        "reading": "どんなくだものがすきですか。",
+        "meaning": "Ямар жимсэнд дуртай вэ?"
+      }
+    ]
+  },
+  {
+    "id": "vocab-ringo",
+    "deck": "vocab",
+    "text": "りんご",
+    "reading": "りんご",
+    "romaji": "ringo",
+    "meaning": "алим",
+    "image": "assets/images/vocab-ringo.jpg",
+    "icon": "🍎",
+    "examples": [
+      {
+        "text": "赤いりんごを二つください。",
+        "reading": "あかいりんごをふたつください。",
+        "meaning": "Хоёр улаан алим өгнө үү."
+      },
+      {
+        "text": "このりんごはとても甘いです。",
+        "reading": "このりんごはとてもあまいです。",
+        "meaning": "Энэ алим их чихэрлэг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-banana",
+    "deck": "vocab",
+    "text": "バナナ",
+    "reading": "ばなな",
+    "romaji": "banana",
+    "meaning": "гадил",
+    "image": "assets/images/vocab-banana.jpg",
+    "icon": "🍌",
+    "examples": [
+      {
+        "text": "かばんにバナナを入れました。",
+        "reading": "かばんにばななをいれました。",
+        "meaning": "Цүнхэндээ гадил хийсэн."
+      },
+      {
+        "text": "バナナと牛乳を買います。",
+        "reading": "ばななとぎゅうにゅうをかいます。",
+        "meaning": "Гадил, сүү худалдаж авна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-inu",
+    "deck": "vocab",
+    "text": "犬",
+    "reading": "いぬ",
+    "romaji": "inu",
+    "meaning": "нохой",
+    "image": "assets/images/vocab-inu.jpg",
+    "icon": "🐕",
+    "examples": [
+      {
+        "text": "公園に黒い犬がいます。",
+        "reading": "こうえんにくろいいぬがいます。",
+        "meaning": "Цэцэрлэгт хүрээлэнд хар нохой байна."
+      },
+      {
+        "text": "夕方、犬と歩きます。",
+        "reading": "ゆうがた、いぬとあるきます。",
+        "meaning": "Орой нохойтойгоо алхдаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-neko",
+    "deck": "vocab",
+    "text": "猫",
+    "reading": "ねこ",
+    "romaji": "neko",
+    "meaning": "муур",
+    "image": "assets/images/vocab-neko.jpg",
+    "icon": "🐈",
+    "examples": [
+      {
+        "text": "白い猫が寝ています。",
+        "reading": "しろいねこがねています。",
+        "meaning": "Цагаан муур унтаж байна."
+      },
+      {
+        "text": "猫は椅子の下にいます。",
+        "reading": "ねこはいすのしたにいます。",
+        "meaning": "Муур сандлын доор байна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-tori",
+    "deck": "vocab",
+    "text": "鳥",
+    "reading": "とり",
+    "romaji": "tori",
+    "meaning": "шувуу",
+    "image": "assets/images/vocab-tori.jpg",
+    "icon": "🐦",
+    "examples": [
+      {
+        "text": "木の上に鳥がいます。",
+        "reading": "きのうえにとりがいます。",
+        "meaning": "Модны оройд шувуу байна."
+      },
+      {
+        "text": "空を飛ぶ鳥を見ました。",
+        "reading": "そらをとぶとりをみました。",
+        "meaning": "Тэнгэрт нисэж буй шувуу харсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-ie",
+    "deck": "vocab",
+    "text": "家",
+    "reading": "いえ",
+    "romaji": "ie",
+    "meaning": "гэр, байшин",
+    "image": "assets/images/vocab-ie.jpg",
+    "icon": "🏡",
+    "examples": [
+      {
+        "text": "この家は広いです。",
+        "reading": "このいえはひろいです。",
+        "meaning": "Энэ байшин цэлгэр."
+      },
+      {
+        "text": "友達の家で遊びました。",
+        "reading": "ともだちのいえであそびました。",
+        "meaning": "Найзынхаа гэрт тоглосон."
+      }
+    ]
+  },
+  {
+    "id": "vocab-heya",
+    "deck": "vocab",
+    "text": "部屋",
+    "reading": "へや",
+    "romaji": "heya",
+    "meaning": "өрөө",
+    "image": "assets/images/vocab-heya.jpg",
+    "icon": "🛋️",
+    "examples": [
+      {
+        "text": "部屋に机が二つあります。",
+        "reading": "へやにつくえがふたつあります。",
+        "meaning": "Өрөөнд хоёр бичгийн ширээ бий."
+      },
+      {
+        "text": "朝、部屋を掃除します。",
+        "reading": "あさ、へやをそうじします。",
+        "meaning": "Өглөө өрөөгөө цэвэрлэдэг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-doa",
+    "deck": "vocab",
+    "text": "ドア",
+    "reading": "どあ",
+    "romaji": "doa",
+    "meaning": "хаалга",
+    "image": "assets/images/vocab-doa.jpg",
+    "icon": "🚪",
+    "examples": [
+      {
+        "text": "ドアを閉めてください。",
+        "reading": "どあをしめてください。",
+        "meaning": "Хаалгаа хаана уу."
+      },
+      {
+        "text": "ドアの前に犬がいます。",
+        "reading": "どあのまえにいぬがいます。",
+        "meaning": "Хаалганы өмнө нохой байна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-mado",
+    "deck": "vocab",
+    "text": "窓",
+    "reading": "まど",
+    "romaji": "mado",
+    "meaning": "цонх",
+    "image": "assets/images/vocab-mado.jpg",
+    "icon": "🪟",
+    "examples": [
+      {
+        "text": "部屋の窓を開けます。",
+        "reading": "へやのまどをあけます。",
+        "meaning": "Өрөөний цонхыг онгойлгоно."
+      },
+      {
+        "text": "窓から海が見えます。",
+        "reading": "まどからうみがみえます。",
+        "meaning": "Цонхоор далай харагддаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-teeburu",
+    "deck": "vocab",
+    "text": "テーブル",
+    "reading": "てーぶる",
+    "romaji": "teeburu",
+    "meaning": "хоолны ширээ",
+    "image": "assets/images/vocab-teeburu.jpg",
+    "icon": "🍽️",
+    "examples": [
+      {
+        "text": "テーブルにお皿を置きます。",
+        "reading": "てーぶるにおさらをおきます。",
+        "meaning": "Ширээн дээр таваг тавина."
+      },
+      {
+        "text": "このテーブルは丸いです。",
+        "reading": "このてーぶるはまるいです。",
+        "meaning": "Энэ ширээ дугуй."
+      }
+    ]
+  },
+  {
+    "id": "vocab-isu",
+    "deck": "vocab",
+    "text": "椅子",
+    "reading": "いす",
+    "romaji": "isu",
+    "meaning": "сандал",
+    "image": "assets/images/vocab-isu.jpg",
+    "icon": "🪑",
+    "examples": [
+      {
+        "text": "椅子に座ってください。",
+        "reading": "いすにすわってください。",
+        "meaning": "Сандал дээр суугаарай."
+      },
+      {
+        "text": "教室に椅子がいくつありますか。",
+        "reading": "きょうしつにいすがいくつありますか。",
+        "meaning": "Ангид хэдэн сандал байна вэ?"
+      }
+    ]
+  },
+  {
+    "id": "vocab-tsukue",
+    "deck": "vocab",
+    "text": "机",
+    "reading": "つくえ",
+    "romaji": "tsukue",
+    "meaning": "бичгийн ширээ",
+    "image": "assets/images/vocab-tsukue.jpg",
+    "icon": "📝",
+    "examples": [
+      {
+        "text": "机の上で宿題をします。",
+        "reading": "つくえのうえでしゅくだいをします。",
+        "meaning": "Бичгийн ширээн дээр гэрийн даалгавраа хийдэг."
+      },
+      {
+        "text": "私の机は窓の近くです。",
+        "reading": "わたしのつくえはまどのちかくです。",
+        "meaning": "Миний бичгийн ширээ цонхны ойролцоо байдаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-beddo",
+    "deck": "vocab",
+    "text": "ベッド",
+    "reading": "べっど",
+    "romaji": "beddo",
+    "meaning": "ор",
+    "image": "assets/images/vocab-beddo.jpg",
+    "icon": "🛏️",
+    "examples": [
+      {
+        "text": "ベッドの下に靴があります。",
+        "reading": "べっどのしたにくつがあります。",
+        "meaning": "Орны доор гутал байна."
+      },
+      {
+        "text": "新しいベッドで寝ます。",
+        "reading": "あたらしいべっどでねます。",
+        "meaning": "Шинэ орон дээр унтана."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kaban",
+    "deck": "vocab",
+    "text": "かばん",
+    "reading": "かばん",
+    "romaji": "kaban",
+    "meaning": "цүнх",
+    "image": "assets/images/vocab-kaban.jpg",
+    "icon": "🎒",
+    "examples": [
+      {
+        "text": "かばんにノートを入れます。",
+        "reading": "かばんにのーとをいれます。",
+        "meaning": "Дэвтрээ цүнхэндээ хийнэ."
+      },
+      {
+        "text": "駅にかばんを忘れました。",
+        "reading": "えきにかばんをわすれました。",
+        "meaning": "Өртөөнд цүнхээ мартчихсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kutsu",
+    "deck": "vocab",
+    "text": "靴",
+    "reading": "くつ",
+    "romaji": "kutsu",
+    "meaning": "гутал",
+    "image": "assets/images/vocab-kutsu.jpg",
+    "icon": "👟",
+    "examples": [
+      {
+        "text": "玄関で靴を脱ぎます。",
+        "reading": "げんかんでくつをぬぎます。",
+        "meaning": "Үүдэнд гутлаа тайлдаг."
+      },
+      {
+        "text": "黒い靴をはきます。",
+        "reading": "くろいくつをはきます。",
+        "meaning": "Хар гутал өмсөнө."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kasa",
+    "deck": "vocab",
+    "text": "傘",
+    "reading": "かさ",
+    "romaji": "kasa",
+    "meaning": "шүхэр",
+    "image": "assets/images/vocab-kasa.jpg",
+    "icon": "☂️",
+    "examples": [
+      {
+        "text": "雨ですから傘を持って行きます。",
+        "reading": "あめですからかさをもっていきます。",
+        "meaning": "Бороо орж байгаа болохоор шүхрээ аваад явна."
+      },
+      {
+        "text": "この傘はだれのですか。",
+        "reading": "このかさはだれのですか。",
+        "meaning": "Энэ хэний шүхэр вэ?"
+      }
+    ]
+  },
+  {
+    "id": "vocab-fuku",
+    "deck": "vocab",
+    "text": "服",
+    "reading": "ふく",
+    "romaji": "fuku",
+    "meaning": "хувцас",
+    "image": "assets/images/vocab-fuku.jpg",
+    "icon": "👕",
+    "examples": [
+      {
+        "text": "白い服を着ます。",
+        "reading": "しろいふくをきます。",
+        "meaning": "Цагаан хувцас өмсөнө."
+      },
+      {
+        "text": "日曜日に服を洗います。",
+        "reading": "にちようびにふくをあらいます。",
+        "meaning": "Ням гарагт хувцсаа угаадаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-gakkou",
+    "deck": "vocab",
+    "text": "学校",
+    "reading": "がっこう",
+    "romaji": "gakkou",
+    "meaning": "сургууль",
+    "image": "assets/images/vocab-gakkou.jpg",
+    "icon": "🏫",
+    "examples": [
+      {
+        "text": "学校は九時に始まります。",
+        "reading": "がっこうはくじにはじまります。",
+        "meaning": "Сургуулийн хичээл есөн цагт эхэлдэг."
+      },
+      {
+        "text": "妹と学校まで歩きます。",
+        "reading": "いもうととがっこうまであるきます。",
+        "meaning": "Охин дүүтэйгээ сургууль хүртэл алхдаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-sensei",
+    "deck": "vocab",
+    "text": "先生",
+    "reading": "せんせい",
+    "romaji": "sensei",
+    "meaning": "багш",
+    "image": "assets/images/vocab-sensei.jpg",
+    "icon": "👩‍🏫",
+    "examples": [
+      {
+        "text": "先生に名前を言いました。",
+        "reading": "せんせいになまえをいいました。",
+        "meaning": "Багшид нэрээ хэлсэн."
+      },
+      {
+        "text": "先生は教室にいます。",
+        "reading": "せんせいはきょうしつにいます。",
+        "meaning": "Багш ангид байна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-gakusei",
+    "deck": "vocab",
+    "text": "学生",
+    "reading": "がくせい",
+    "romaji": "gakusei",
+    "meaning": "оюутан",
+    "image": "assets/images/vocab-gakusei.jpg",
+    "icon": "🎓",
+    "examples": [
+      {
+        "text": "私の兄は学生です。",
+        "reading": "わたしのあにはがくせいです。",
+        "meaning": "Миний ах оюутан."
+      },
+      {
+        "text": "学生が三人来ました。",
+        "reading": "がくせいがさんにんきました。",
+        "meaning": "Гурван оюутан ирсэн."
+      }
+    ]
+  },
+  {
+    "id": "vocab-benkyou",
+    "deck": "vocab",
+    "text": "勉強する",
+    "reading": "べんきょうする",
+    "romaji": "benkyou suru",
+    "meaning": "хичээллэх, суралцах",
+    "image": "assets/images/vocab-benkyou.jpg",
+    "icon": "✍️",
+    "examples": [
+      {
+        "text": "図書館で勉強します。",
+        "reading": "としょかんでべんきょうします。",
+        "meaning": "Номын санд хичээллэнэ."
+      },
+      {
+        "text": "夜、友達と日本語を勉強しました。",
+        "reading": "よる、ともだちとにほんごをべんきょうしました。",
+        "meaning": "Орой найзтайгаа япон хэл давтсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-toshokan",
+    "deck": "vocab",
+    "text": "図書館",
+    "reading": "としょかん",
+    "romaji": "toshokan",
+    "meaning": "номын сан",
+    "image": "assets/images/vocab-toshokan.jpg",
+    "icon": "📚",
+    "examples": [
+      {
+        "text": "図書館は駅の右にあります。",
+        "reading": "としょかんはえきのみぎにあります。",
+        "meaning": "Номын сан өртөөний баруун гар талд байдаг."
+      },
+      {
+        "text": "図書館で本を借りました。",
+        "reading": "としょかんでほんをかりました。",
+        "meaning": "Номын сангаас ном зээлж авсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-eki",
+    "deck": "vocab",
+    "text": "駅",
+    "reading": "えき",
+    "romaji": "eki",
+    "meaning": "галт тэрэгний буудал",
+    "image": "assets/images/vocab-eki.jpg",
+    "icon": "🚉",
+    "examples": [
+      {
+        "text": "あと五分で駅に着きます。",
+        "reading": "あとごふんでえきにつきます。",
+        "meaning": "Таван минутын дараа өртөөнд хүрнэ."
+      },
+      {
+        "text": "駅の前で友達を待ちます。",
+        "reading": "えきのまえでともだちをまちます。",
+        "meaning": "Өртөөний өмнө найзыгаа хүлээнэ."
+      }
+    ]
+  },
+  {
+    "id": "vocab-densha",
+    "deck": "vocab",
+    "text": "電車",
+    "reading": "でんしゃ",
+    "romaji": "densha",
+    "meaning": "галт тэрэг",
+    "image": "assets/images/vocab-densha.jpg",
+    "icon": "🚃",
+    "examples": [
+      {
+        "text": "電車はもう来ましたか。",
+        "reading": "でんしゃはもうきましたか。",
+        "meaning": "Галт тэрэг аль хэдийн ирсэн үү?"
+      },
+      {
+        "text": "七時の電車に乗ります。",
+        "reading": "しちじのでんしゃにのります。",
+        "meaning": "Долоон цагийн галт тэргэнд сууна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-hikouki",
+    "deck": "vocab",
+    "text": "飛行機",
+    "reading": "ひこうき",
+    "romaji": "hikouki",
+    "meaning": "нисэх онгоц",
+    "image": "assets/images/vocab-hikouki.jpg",
+    "icon": "✈️",
+    "examples": [
+      {
+        "text": "飛行機で日本へ行きます。",
+        "reading": "ひこうきでにほんへいきます。",
+        "meaning": "Япон руу онгоцоор явна."
+      },
+      {
+        "text": "空に飛行機が見えます。",
+        "reading": "そらにひこうきがみえます。",
+        "meaning": "Тэнгэрт онгоц харагдаж байна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-jitensha",
+    "deck": "vocab",
+    "text": "自転車",
+    "reading": "じてんしゃ",
+    "romaji": "jitensha",
+    "meaning": "унадаг дугуй",
+    "image": "assets/images/vocab-jitensha.jpg",
+    "icon": "🚲",
+    "examples": [
+      {
+        "text": "弟は自転車に乗ります。",
+        "reading": "おとうとはじてんしゃにのります。",
+        "meaning": "Эрэгтэй дүү маань дугуй унадаг."
+      },
+      {
+        "text": "学校の前に自転車を置きました。",
+        "reading": "がっこうのまえにじてんしゃをおきました。",
+        "meaning": "Сургуулийн өмнө дугуйгаа тавьсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-basu",
+    "deck": "vocab",
+    "text": "バス",
+    "reading": "ばす",
+    "romaji": "basu",
+    "meaning": "автобус",
+    "image": "assets/images/vocab-basu.jpg",
+    "icon": "🚌",
+    "examples": [
+      {
+        "text": "バスで病院へ行きます。",
+        "reading": "ばすでびょういんへいきます。",
+        "meaning": "Эмнэлэг рүү автобусаар явна."
+      },
+      {
+        "text": "次のバスは何時ですか。",
+        "reading": "つぎのばすはなんじですか。",
+        "meaning": "Дараагийн автобус хэдэн цагт явах вэ?"
+      }
+    ]
+  },
+  {
+    "id": "vocab-mise",
+    "deck": "vocab",
+    "text": "店",
+    "reading": "みせ",
+    "romaji": "mise",
+    "meaning": "дэлгүүр",
+    "image": "assets/images/vocab-mise.jpg",
+    "icon": "🏬",
+    "examples": [
+      {
+        "text": "この店は朝早く開きます。",
+        "reading": "このみせはあさはやくあきます。",
+        "meaning": "Энэ дэлгүүр өглөө эрт нээгддэг."
+      },
+      {
+        "text": "友達と小さい店に入りました。",
+        "reading": "ともだちとちいさいみせにはいりました。",
+        "meaning": "Найзтайгаа жижигхэн дэлгүүрт орсон."
+      }
+    ]
+  },
+  {
+    "id": "vocab-suupaa",
+    "deck": "vocab",
+    "text": "スーパー",
+    "reading": "すーぱー",
+    "romaji": "suupaa",
+    "meaning": "супермаркет",
+    "image": "assets/images/vocab-suupaa.jpg",
+    "icon": "🛒",
+    "examples": [
+      {
+        "text": "スーパーは家の近くです。",
+        "reading": "すーぱーはいえのちかくです。",
+        "meaning": "Супермаркет гэрийн ойролцоо байдаг."
+      },
+      {
+        "text": "帰る前にスーパーへ行きます。",
+        "reading": "かえるまえにすーぱーへいきます。",
+        "meaning": "Харихаасаа өмнө супермаркет орно."
+      }
+    ]
+  },
+  {
+    "id": "vocab-ginkou",
+    "deck": "vocab",
+    "text": "銀行",
+    "reading": "ぎんこう",
+    "romaji": "ginkou",
+    "meaning": "банк",
+    "image": "assets/images/vocab-ginkou.jpg",
+    "icon": "🏦",
+    "examples": [
+      {
+        "text": "銀行でお金を出します。",
+        "reading": "ぎんこうでおかねをだします。",
+        "meaning": "Банкнаас мөнгө авна."
+      },
+      {
+        "text": "銀行は三時までです。",
+        "reading": "ぎんこうはさんじまでです。",
+        "meaning": "Банк гурван цаг хүртэл ажилладаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-yuubinkyoku",
+    "deck": "vocab",
+    "text": "郵便局",
+    "reading": "ゆうびんきょく",
+    "romaji": "yuubinkyoku",
+    "meaning": "шуудангийн газар",
+    "image": "assets/images/vocab-yuubinkyoku.jpg",
+    "icon": "📮",
+    "examples": [
+      {
+        "text": "郵便局で切手を買いました。",
+        "reading": "ゆうびんきょくできってをかいました。",
+        "meaning": "Шуудангийн газраас марк авсан."
+      },
+      {
+        "text": "郵便局の隣に公園があります。",
+        "reading": "ゆうびんきょくのとなりにこうえんがあります。",
+        "meaning": "Шуудангийн газрын хажууд цэцэрлэгт хүрээлэн бий."
+      }
+    ]
+  },
+  {
+    "id": "vocab-byouin",
+    "deck": "vocab",
+    "text": "病院",
+    "reading": "びょういん",
+    "romaji": "byouin",
+    "meaning": "эмнэлэг",
+    "image": "assets/images/vocab-byouin.jpg",
+    "icon": "🏥",
+    "examples": [
+      {
+        "text": "母は病院で働いています。",
+        "reading": "はははびょういんではたらいています。",
+        "meaning": "Ээж эмнэлэгт ажилладаг."
+      },
+      {
+        "text": "明日、病院へ行きます。",
+        "reading": "あした、びょういんへいきます。",
+        "meaning": "Маргааш эмнэлэг рүү явна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-resutoran",
+    "deck": "vocab",
+    "text": "レストラン",
+    "reading": "れすとらん",
+    "romaji": "resutoran",
+    "meaning": "зоогийн газар",
+    "image": "assets/images/vocab-resutoran.jpg",
+    "icon": "🍴",
+    "examples": [
+      {
+        "text": "あのレストランで昼ご飯を食べます。",
+        "reading": "あのれすとらんでひるごはんをたべます。",
+        "meaning": "Тэр зоогийн газарт өдрийн хоолоо иднэ."
+      },
+      {
+        "text": "駅の近くにレストランがあります。",
+        "reading": "えきのちかくにれすとらんがあります。",
+        "meaning": "Өртөөний ойролцоо зоогийн газар байдаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kouen",
+    "deck": "vocab",
+    "text": "公園",
+    "reading": "こうえん",
+    "romaji": "kouen",
+    "meaning": "цэцэрлэгт хүрээлэн",
+    "image": "assets/images/vocab-kouen.jpg",
+    "icon": "⛲",
+    "examples": [
+      {
+        "text": "公園で子どもが遊んでいます。",
+        "reading": "こうえんでこどもがあそんでいます。",
+        "meaning": "Цэцэрлэгт хүрээлэнд хүүхдүүд тоглож байна."
+      },
+      {
+        "text": "日曜日に公園へ行きました。",
+        "reading": "にちようびにこうえんへいきました。",
+        "meaning": "Ням гарагт цэцэрлэгт хүрээлэн рүү явсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-michi",
+    "deck": "vocab",
+    "text": "道",
+    "reading": "みち",
+    "romaji": "michi",
+    "meaning": "зам",
+    "image": "assets/images/vocab-michi.jpg",
+    "icon": "🛣️",
+    "examples": [
+      {
+        "text": "この道をまっすぐ行きます。",
+        "reading": "このみちをまっすぐいきます。",
+        "meaning": "Энэ замаар чигээрээ явна."
+      },
+      {
+        "text": "新しい道は広いです。",
+        "reading": "あたらしいみちはひろいです。",
+        "meaning": "Шинэ зам өргөн."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kaisha",
+    "deck": "vocab",
+    "text": "会社",
+    "reading": "かいしゃ",
+    "romaji": "kaisha",
+    "meaning": "компани",
+    "image": "assets/images/vocab-kaisha.jpg",
+    "icon": "🏢",
+    "examples": [
+      {
+        "text": "姉は小さな会社で働いています。",
+        "reading": "あねはちいさなかいしゃではたらいています。",
+        "meaning": "Эгч жижиг компанид ажилладаг."
+      },
+      {
+        "text": "会社までバスで行きます。",
+        "reading": "かいしゃまでばすでいきます。",
+        "meaning": "Компани руугаа автобусаар явдаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-denwabangou",
+    "deck": "vocab",
+    "text": "電話番号",
+    "reading": "でんわばんごう",
+    "romaji": "denwabangou",
+    "meaning": "утасны дугаар",
+    "image": "assets/images/vocab-denwabangou.jpg",
+    "icon": "☎️",
+    "examples": [
+      {
+        "text": "電話番号をノートに書きました。",
+        "reading": "でんわばんごうをのーとにかきました。",
+        "meaning": "Утасны дугаарыг дэвтэртээ бичсэн."
+      },
+      {
+        "text": "店の電話番号が分かりません。",
+        "reading": "みせのでんわばんごうがわかりません。",
+        "meaning": "Дэлгүүрийн утасны дугаарыг мэдэхгүй байна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-umi",
+    "deck": "vocab",
+    "text": "海",
+    "reading": "うみ",
+    "romaji": "umi",
+    "meaning": "далай",
+    "image": "assets/images/vocab-umi.jpg",
+    "icon": "🌊",
+    "examples": [
+      {
+        "text": "夏に海で泳ぎます。",
+        "reading": "なつにうみでおよぎます。",
+        "meaning": "Зун далайд сэлдэг."
+      },
+      {
+        "text": "海の近くに白い家があります。",
+        "reading": "うみのちかくにしろいいえがあります。",
+        "meaning": "Далайн ойролцоо цагаан байшин байна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-tenki",
+    "deck": "vocab",
+    "text": "天気",
+    "reading": "てんき",
+    "romaji": "tenki",
+    "meaning": "цаг агаар",
+    "image": "assets/images/vocab-tenki.jpg",
+    "icon": "🌤️",
+    "examples": [
+      {
+        "text": "明日の天気はどうですか。",
+        "reading": "あしたのてんきはどうですか。",
+        "meaning": "Маргааш цаг агаар ямар байх вэ?"
+      },
+      {
+        "text": "天気がいいので散歩します。",
+        "reading": "てんきがいいのでさんぽします。",
+        "meaning": "Цаг агаар сайхан тул зугаална."
+      }
+    ]
+  },
+  {
+    "id": "vocab-yuki",
+    "deck": "vocab",
+    "text": "雪",
+    "reading": "ゆき",
+    "romaji": "yuki",
+    "meaning": "цас",
+    "image": "assets/images/vocab-yuki.jpg",
+    "icon": "❄️",
+    "examples": [
+      {
+        "text": "朝から雪が降っています。",
+        "reading": "あさからゆきがふっています。",
+        "meaning": "Өглөөнөөс хойш цас орж байна."
+      },
+      {
+        "text": "山に雪があります。",
+        "reading": "やまにゆきがあります。",
+        "meaning": "Ууланд цастай байна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-sora",
+    "deck": "vocab",
+    "text": "空",
+    "reading": "そら",
+    "romaji": "sora",
+    "meaning": "тэнгэр",
+    "image": "assets/images/vocab-sora.jpg",
+    "icon": "☁️",
+    "examples": [
+      {
+        "text": "今日の空は青いです。",
+        "reading": "きょうのそらはあおいです。",
+        "meaning": "Өнөөдөр тэнгэр цэнхэр байна."
+      },
+      {
+        "text": "空に白い雲があります。",
+        "reading": "そらにしろいくもがあります。",
+        "meaning": "Тэнгэрт цагаан үүл байна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-hana",
+    "deck": "vocab",
+    "text": "花",
+    "reading": "はな",
+    "romaji": "hana",
+    "meaning": "цэцэг",
+    "image": "assets/images/vocab-hana.jpg",
+    "icon": "🌸",
+    "examples": [
+      {
+        "text": "庭に赤い花が咲きました。",
+        "reading": "にわにあかいはながさきました。",
+        "meaning": "Цэцэрлэгт улаан цэцэг дэлбээлсэн."
+      },
+      {
+        "text": "母に花をあげます。",
+        "reading": "ははにはなをあげます。",
+        "meaning": "Ээждээ цэцэг өгнө."
+      }
+    ]
+  },
+  {
+    "id": "vocab-nihongo",
+    "deck": "vocab",
+    "text": "日本語",
+    "reading": "にほんご",
+    "romaji": "nihongo",
+    "meaning": "япон хэл",
+    "image": "assets/images/vocab-nihongo.jpg",
+    "icon": "💬",
+    "examples": [
+      {
+        "text": "日本語で手紙を書きました。",
+        "reading": "にほんごでてがみをかきました。",
+        "meaning": "Япон хэлээр захиа бичсэн."
+      },
+      {
+        "text": "家で日本語を話します。",
+        "reading": "いえでにほんごをはなします。",
+        "meaning": "Гэртээ японоор ярьдаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-tomodachi",
+    "deck": "vocab",
+    "text": "友達",
+    "reading": "ともだち",
+    "romaji": "tomodachi",
+    "meaning": "найз",
+    "image": "assets/images/vocab-tomodachi.jpg",
+    "icon": "🤝",
+    "examples": [
+      {
+        "text": "友達が家に来ました。",
+        "reading": "ともだちがいえにきました。",
+        "meaning": "Найз маань гэрт ирсэн."
+      },
+      {
+        "text": "友達と写真を撮りました。",
+        "reading": "ともだちとしゃしんをとりました。",
+        "meaning": "Найзтайгаа зураг авхуулсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kazoku",
+    "deck": "vocab",
+    "text": "家族",
+    "reading": "かぞく",
+    "romaji": "kazoku",
+    "meaning": "гэр бүл",
+    "image": "assets/images/vocab-kazoku.jpg",
+    "icon": "👪",
+    "examples": [
+      {
+        "text": "家族と晩ご飯を食べます。",
+        "reading": "かぞくとばんごはんをたべます。",
+        "meaning": "Гэр бүлийнхэнтэйгээ оройн хоол иднэ."
+      },
+      {
+        "text": "私の家族は四人です。",
+        "reading": "わたしのかぞくはよにんです。",
+        "meaning": "Манай гэр бүл дөрвөн ам бүлтэй."
+      }
+    ]
+  },
+  {
+    "id": "vocab-ryoushin",
+    "deck": "vocab",
+    "text": "両親",
+    "reading": "りょうしん",
+    "romaji": "ryoushin",
+    "meaning": "аав, ээж хоёр",
+    "image": "assets/images/vocab-ryoushin.jpg",
+    "icon": "👪",
+    "examples": [
+      {
+        "text": "両親はモンゴルに住んでいます。",
+        "reading": "りょうしんはもんごるにすんでいます。",
+        "meaning": "Аав, ээж хоёр Монголд амьдардаг."
+      },
+      {
+        "text": "両親と公園を歩きました。",
+        "reading": "りょうしんとこうえんをあるきました。",
+        "meaning": "Аав, ээжтэйгээ цэцэрлэгт хүрээлэнгээр алхсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kyoudai",
+    "deck": "vocab",
+    "text": "兄弟",
+    "reading": "きょうだい",
+    "romaji": "kyoudai",
+    "meaning": "ах дүү",
+    "image": "assets/images/vocab-kyoudai.jpg",
+    "icon": "🧑‍🤝‍🧑",
+    "examples": [
+      {
+        "text": "兄弟が二人います。",
+        "reading": "きょうだいがふたりいます。",
+        "meaning": "Ах дүү хоёр бий."
+      },
+      {
+        "text": "兄弟と同じ学校に通っています。",
+        "reading": "きょうだいとおなじがっこうにかよっています。",
+        "meaning": "Ах дүүтэйгээ нэг сургуульд сурдаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kyou",
+    "deck": "vocab",
+    "text": "今日",
+    "reading": "きょう",
+    "romaji": "kyou",
+    "meaning": "өнөөдөр",
+    "image": "assets/images/vocab-kyou.jpg",
+    "icon": "📅",
+    "examples": [
+      {
+        "text": "今日は授業があります。",
+        "reading": "きょうはじゅぎょうがあります。",
+        "meaning": "Өнөөдөр хичээлтэй."
+      },
+      {
+        "text": "今日、何を食べますか。",
+        "reading": "きょう、なにをたべますか。",
+        "meaning": "Өнөөдөр юу идэх вэ?"
+      }
+    ]
+  },
+  {
+    "id": "vocab-kinou",
+    "deck": "vocab",
+    "text": "昨日",
+    "reading": "きのう",
+    "romaji": "kinou",
+    "meaning": "өчигдөр",
+    "image": "assets/images/vocab-kinou.jpg",
+    "icon": "⬅️",
+    "examples": [
+      {
+        "text": "昨日はとても寒かったです。",
+        "reading": "きのうはとてもさむかったです。",
+        "meaning": "Өчигдөр их хүйтэн байсан."
+      },
+      {
+        "text": "昨日、祖母に電話しました。",
+        "reading": "きのう、そぼにでんわしました。",
+        "meaning": "Өчигдөр эмээдээ утасдсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-ashita",
+    "deck": "vocab",
+    "text": "明日",
+    "reading": "あした",
+    "romaji": "ashita",
+    "meaning": "маргааш",
+    "image": "assets/images/vocab-ashita.jpg",
+    "icon": "➡️",
+    "examples": [
+      {
+        "text": "明日は何時に会いますか。",
+        "reading": "あしたはなんじにあいますか。",
+        "meaning": "Маргааш хэдэн цагт уулзах вэ?"
+      },
+      {
+        "text": "明日、国へ帰ります。",
+        "reading": "あした、くにへかえります。",
+        "meaning": "Маргааш нутаг буцна."
+      }
+    ]
+  },
+  {
+    "id": "vocab-asa",
+    "deck": "vocab",
+    "text": "朝",
+    "reading": "あさ",
+    "romaji": "asa",
+    "meaning": "өглөө",
+    "image": "assets/images/vocab-asa.jpg",
+    "icon": "🌅",
+    "examples": [
+      {
+        "text": "朝は六時に起きます。",
+        "reading": "あさはろくじにおきます。",
+        "meaning": "Өглөө зургаан цагт босдог."
+      },
+      {
+        "text": "日曜日の朝に走ります。",
+        "reading": "にちようびのあさにはしります。",
+        "meaning": "Ням гарагийн өглөө гүйдэг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-hiru",
+    "deck": "vocab",
+    "text": "昼",
+    "reading": "ひる",
+    "romaji": "hiru",
+    "meaning": "өдөр, үд дунд",
+    "image": "assets/images/vocab-hiru.jpg",
+    "icon": "🌞",
+    "examples": [
+      {
+        "text": "昼はうちで食べます。",
+        "reading": "ひるはうちでたべます。",
+        "meaning": "Өдрийн хоолоо гэртээ иднэ."
+      },
+      {
+        "text": "昼にもう一度来てください。",
+        "reading": "ひるにもういちどきてください。",
+        "meaning": "Үд дунд дахиад ирээрэй."
+      }
+    ]
+  },
+  {
+    "id": "vocab-yoru",
+    "deck": "vocab",
+    "text": "夜",
+    "reading": "よる",
+    "romaji": "yoru",
+    "meaning": "шөнө, орой",
+    "image": "assets/images/vocab-yoru.jpg",
+    "icon": "🌃",
+    "examples": [
+      {
+        "text": "夜は星がよく見えます。",
+        "reading": "よるはほしがよくみえます。",
+        "meaning": "Шөнө одод тод харагддаг."
+      },
+      {
+        "text": "夜、九時に電話します。",
+        "reading": "よる、くじにでんわします。",
+        "meaning": "Орой есөн цагт утасдана."
+      }
+    ]
+  },
+  {
+    "id": "vocab-jikan",
+    "deck": "vocab",
+    "text": "時間",
+    "reading": "じかん",
+    "romaji": "jikan",
+    "meaning": "цаг хугацаа",
+    "image": "assets/images/vocab-jikan.jpg",
+    "icon": "⏳",
+    "examples": [
+      {
+        "text": "今、少し時間がありますか。",
+        "reading": "いま、すこしじかんがありますか。",
+        "meaning": "Одоо танд жаахан зав байна уу?"
+      },
+      {
+        "text": "学校まで一時間かかります。",
+        "reading": "がっこうまでいちじかんかかります。",
+        "meaning": "Сургууль хүрэхэд нэг цаг ордог."
+      }
+    ]
+  },
+  {
+    "id": "vocab-genki",
+    "deck": "vocab",
+    "text": "元気",
+    "reading": "げんき",
+    "romaji": "genki",
+    "meaning": "эрүүл, эрч хүчтэй",
+    "image": "assets/images/vocab-genki.jpg",
+    "icon": "💪",
+    "examples": [
+      {
+        "text": "祖父はとても元気です。",
+        "reading": "そふはとてもげんきです。",
+        "meaning": "Өвөө маань их эрч хүчтэй."
+      },
+      {
+        "text": "お元気ですか。",
+        "reading": "おげんきですか。",
+        "meaning": "Сайн байна уу?"
+      }
+    ]
+  },
+  {
+    "id": "vocab-mainichi",
+    "deck": "vocab",
+    "text": "毎日",
+    "reading": "まいにち",
+    "romaji": "mainichi",
+    "meaning": "өдөр бүр",
+    "image": "assets/images/vocab-mainichi.jpg",
+    "icon": "🗓️",
+    "examples": [
+      {
+        "text": "毎日、日本語を聞きます。",
+        "reading": "まいにち、にほんごをききます。",
+        "meaning": "Өдөр бүр япон хэл сонсдог."
+      },
+      {
+        "text": "毎日、学校まで歩きます。",
+        "reading": "まいにち、がっこうまであるきます。",
+        "meaning": "Өдөр бүр сургууль хүртэл алхдаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-tanjoubi",
+    "deck": "vocab",
+    "text": "誕生日",
+    "reading": "たんじょうび",
+    "romaji": "tanjoubi",
+    "meaning": "төрсөн өдөр",
+    "image": "assets/images/vocab-tanjoubi.jpg",
+    "icon": "🎂",
+    "examples": [
+      {
+        "text": "今日は妹の誕生日です。",
+        "reading": "きょうはいもうとのたんじょうびです。",
+        "meaning": "Өнөөдөр охин дүүгийн төрсөн өдөр."
+      },
+      {
+        "text": "誕生日にケーキを作ります。",
+        "reading": "たんじょうびにけーきをつくります。",
+        "meaning": "Төрсөн өдрөөр бялуу хийнэ."
+      }
+    ]
+  },
+  {
+    "id": "vocab-taberu",
+    "deck": "vocab",
+    "text": "食べる",
+    "reading": "たべる",
+    "romaji": "taberu",
+    "meaning": "идэх",
+    "image": "assets/images/vocab-taberu.jpg",
+    "icon": "🍙",
+    "examples": [
+      {
+        "text": "朝は何を食べますか。",
+        "reading": "あさはなにをたべますか。",
+        "meaning": "Өглөө юу иддэг вэ?"
+      },
+      {
+        "text": "家族と魚を食べました。",
+        "reading": "かぞくとさかなをたべました。",
+        "meaning": "Гэр бүлийнхэнтэйгээ загас идсэн."
+      }
+    ]
+  },
+  {
+    "id": "vocab-nomu",
+    "deck": "vocab",
+    "text": "飲む",
+    "reading": "のむ",
+    "romaji": "nomu",
+    "meaning": "уух",
+    "image": "assets/images/vocab-nomu.jpg",
+    "icon": "🥤",
+    "examples": [
+      {
+        "text": "運動の後で水を飲みます。",
+        "reading": "うんどうのあとでみずをのみます。",
+        "meaning": "Дасгалын дараа ус уудаг."
+      },
+      {
+        "text": "冷たい牛乳を飲みました。",
+        "reading": "つめたいぎゅうにゅうをのみました。",
+        "meaning": "Хүйтэн сүү уусан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-miru",
+    "deck": "vocab",
+    "text": "見る",
+    "reading": "みる",
+    "romaji": "miru",
+    "meaning": "харах, үзэх",
+    "image": "assets/images/vocab-miru.jpg",
+    "icon": "👀",
+    "examples": [
+      {
+        "text": "夜、家でテレビを見ます。",
+        "reading": "よる、いえでてれびをみます。",
+        "meaning": "Орой гэртээ зурагт үздэг."
+      },
+      {
+        "text": "日曜日に映画を見ました。",
+        "reading": "にちようびにえいがをみました。",
+        "meaning": "Ням гарагт кино үзсэн."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kiku",
+    "deck": "vocab",
+    "text": "聞く",
+    "reading": "きく",
+    "romaji": "kiku",
+    "meaning": "сонсох, асуух",
+    "image": "assets/images/vocab-kiku.jpg",
+    "icon": "👂",
+    "examples": [
+      {
+        "text": "音楽を聞きながら歩きます。",
+        "reading": "おんがくをききながらあるきます。",
+        "meaning": "Хөгжим сонсонгоо алхдаг."
+      },
+      {
+        "text": "先生に答えを聞きました。",
+        "reading": "せんせいにこたえをききました。",
+        "meaning": "Багшаас хариуг асуусан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-hanasu",
+    "deck": "vocab",
+    "text": "話す",
+    "reading": "はなす",
+    "romaji": "hanasu",
+    "meaning": "ярих",
+    "image": "assets/images/vocab-hanasu.jpg",
+    "icon": "🗣️",
+    "examples": [
+      {
+        "text": "友達と日本語で話します。",
+        "reading": "ともだちとにほんごではなします。",
+        "meaning": "Найзтайгаа японоор ярьдаг."
+      },
+      {
+        "text": "もう少しゆっくり話してください。",
+        "reading": "もうすこしゆっくりはなしてください。",
+        "meaning": "Жаахан удаан ярина уу."
+      }
+    ]
+  },
+  {
+    "id": "vocab-yomu",
+    "deck": "vocab",
+    "text": "読む",
+    "reading": "よむ",
+    "romaji": "yomu",
+    "meaning": "унших",
+    "image": "assets/images/vocab-yomu.jpg",
+    "icon": "📖",
+    "examples": [
+      {
+        "text": "寝る前に本を読みます。",
+        "reading": "ねるまえにほんをよみます。",
+        "meaning": "Унтахынхаа өмнө ном уншдаг."
+      },
+      {
+        "text": "この手紙を読んでください。",
+        "reading": "このてがみをよんでください。",
+        "meaning": "Энэ захиаг уншина уу."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kaku",
+    "deck": "vocab",
+    "text": "書く",
+    "reading": "かく",
+    "romaji": "kaku",
+    "meaning": "бичих",
+    "image": "assets/images/vocab-kaku.jpg",
+    "icon": "✏️",
+    "examples": [
+      {
+        "text": "紙に住所を書きます。",
+        "reading": "かみにじゅうしょをかきます。",
+        "meaning": "Цаасан дээр хаягаа бичнэ."
+      },
+      {
+        "text": "昨日、日本語で日記を書きました。",
+        "reading": "きのう、にほんごでにっきをかきました。",
+        "meaning": "Өчигдөр япон хэлээр тэмдэглэл бичсэн."
+      }
+    ]
+  },
+  {
+    "id": "vocab-iku",
+    "deck": "vocab",
+    "text": "行く",
+    "reading": "いく",
+    "romaji": "iku",
+    "meaning": "явах",
+    "image": "assets/images/vocab-iku.jpg",
+    "icon": "🚶",
+    "examples": [
+      {
+        "text": "土曜日に図書館へ行きます。",
+        "reading": "どようびにとしょかんへいきます。",
+        "meaning": "Бямба гарагт номын санд очно."
+      },
+      {
+        "text": "昨日、どこへ行きましたか。",
+        "reading": "きのう、どこへいきましたか。",
+        "meaning": "Өчигдөр хаашаа явсан бэ?"
+      }
+    ]
+  },
+  {
+    "id": "vocab-kuru",
+    "deck": "vocab",
+    "text": "来る",
+    "reading": "くる",
+    "romaji": "kuru",
+    "meaning": "ирэх",
+    "image": "assets/images/vocab-kuru.jpg",
+    "icon": "👣",
+    "examples": [
+      {
+        "text": "友達は何時に来ますか。",
+        "reading": "ともだちはなんじにきますか。",
+        "meaning": "Найз чинь хэдэн цагт ирэх вэ?"
+      },
+      {
+        "text": "弟がバスで来ました。",
+        "reading": "おとうとがばすできました。",
+        "meaning": "Эрэгтэй дүү маань автобусаар ирсэн."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kaeru",
+    "deck": "vocab",
+    "text": "帰る",
+    "reading": "かえる",
+    "romaji": "kaeru",
+    "meaning": "буцах, харих",
+    "image": "assets/images/vocab-kaeru.jpg",
+    "icon": "🏡",
+    "examples": [
+      {
+        "text": "学校の後ですぐうちに帰ります。",
+        "reading": "がっこうのあとですぐうちにかえります。",
+        "meaning": "Хичээлийн дараа шууд гэртээ харьдаг."
+      },
+      {
+        "text": "父は六時に帰りました。",
+        "reading": "ちちはろくじにかえりました。",
+        "meaning": "Аав зургаан цагт харьсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-neru",
+    "deck": "vocab",
+    "text": "寝る",
+    "reading": "ねる",
+    "romaji": "neru",
+    "meaning": "унтах",
+    "image": "assets/images/vocab-neru.jpg",
+    "icon": "😴",
+    "examples": [
+      {
+        "text": "子どもは八時に寝ます。",
+        "reading": "こどもははちじにねます。",
+        "meaning": "Хүүхэд найман цагт унтдаг."
+      },
+      {
+        "text": "昨日は早く寝ました。",
+        "reading": "きのうははやくねました。",
+        "meaning": "Өчигдөр эрт унтсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-okiru",
+    "deck": "vocab",
+    "text": "起きる",
+    "reading": "おきる",
+    "romaji": "okiru",
+    "meaning": "сэрэх, босох",
+    "image": "assets/images/vocab-okiru.jpg",
+    "icon": "⏰",
+    "examples": [
+      {
+        "text": "休みの日は遅く起きます。",
+        "reading": "やすみのひはおそくおきます。",
+        "meaning": "Амралтын өдөр оройтож босдог."
+      },
+      {
+        "text": "今朝は七時に起きました。",
+        "reading": "けさはしちじにおきました。",
+        "meaning": "Өнөө өглөө долоон цагт боссон."
+      }
+    ]
+  },
+  {
+    "id": "vocab-kau",
+    "deck": "vocab",
+    "text": "買う",
+    "reading": "かう",
+    "romaji": "kau",
+    "meaning": "худалдаж авах",
+    "image": "assets/images/vocab-kau.jpg",
+    "icon": "🛍️",
+    "examples": [
+      {
+        "text": "母と野菜を買いに行きます。",
+        "reading": "ははとやさいをかいにいきます。",
+        "meaning": "Ээжтэйгээ ногоо авахаар явна."
+      },
+      {
+        "text": "駅で切符を買いました。",
+        "reading": "えきできっぷをかいました。",
+        "meaning": "Өртөөнөөс тасалбар худалдаж авсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-au",
+    "deck": "vocab",
+    "text": "会う",
+    "reading": "あう",
+    "romaji": "au",
+    "meaning": "уулзах",
+    "image": "assets/images/vocab-au.jpg",
+    "icon": "🤝",
+    "examples": [
+      {
+        "text": "昼に先生に会います。",
+        "reading": "ひるにせんせいにあいます。",
+        "meaning": "Үд дунд багштай уулзана."
+      },
+      {
+        "text": "駅で友達に会いました。",
+        "reading": "えきでともだちにあいました。",
+        "meaning": "Өртөөн дээр найзтайгаа таарсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-matsu",
+    "deck": "vocab",
+    "text": "待つ",
+    "reading": "まつ",
+    "romaji": "matsu",
+    "meaning": "хүлээх",
+    "image": "assets/images/vocab-matsu.jpg",
+    "icon": "⌛",
+    "examples": [
+      {
+        "text": "店の外で待ってください。",
+        "reading": "みせのそとでまってください。",
+        "meaning": "Дэлгүүрийн гадаа хүлээнэ үү."
+      },
+      {
+        "text": "バスを10分待ちました。",
+        "reading": "ばすをじゅっぷんまちました。",
+        "meaning": "Автобусаа арван минут хүлээсэн."
+      }
+    ]
+  },
+  {
+    "id": "vocab-aruku",
+    "deck": "vocab",
+    "text": "歩く",
+    "reading": "あるく",
+    "romaji": "aruku",
+    "meaning": "алхах",
+    "image": "assets/images/vocab-aruku.jpg",
+    "icon": "🚶",
+    "examples": [
+      {
+        "text": "川のそばを歩きます。",
+        "reading": "かわのそばをあるきます。",
+        "meaning": "Голын эргээр алхдаг."
+      },
+      {
+        "text": "家から駅まで歩きました。",
+        "reading": "いえからえきまであるきました。",
+        "meaning": "Гэрээсээ өртөө хүртэл алхсан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-hataraku",
+    "deck": "vocab",
+    "text": "働く",
+    "reading": "はたらく",
+    "romaji": "hataraku",
+    "meaning": "ажиллах",
+    "image": "assets/images/vocab-hataraku.jpg",
+    "icon": "💼",
+    "examples": [
+      {
+        "text": "兄は銀行で働いています。",
+        "reading": "あにはぎんこうではたらいています。",
+        "meaning": "Ах банкинд ажилладаг."
+      },
+      {
+        "text": "土曜日も働きます。",
+        "reading": "どようびもはたらきます。",
+        "meaning": "Бямба гарагт ч ажилладаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-yasumu",
+    "deck": "vocab",
+    "text": "休む",
+    "reading": "やすむ",
+    "romaji": "yasumu",
+    "meaning": "амрах",
+    "image": "assets/images/vocab-yasumu.jpg",
+    "icon": "🛋️",
+    "examples": [
+      {
+        "text": "疲れたので少し休みます。",
+        "reading": "つかれたのですこしやすみます。",
+        "meaning": "Ядарсан тул түр амарна."
+      },
+      {
+        "text": "風邪で学校を休みました。",
+        "reading": "かぜでがっこうをやすみました。",
+        "meaning": "Ханиад хүрээд хичээлдээ яваагүй."
+      }
+    ]
+  },
+  {
+    "id": "vocab-arau",
+    "deck": "vocab",
+    "text": "洗う",
+    "reading": "あらう",
+    "romaji": "arau",
+    "meaning": "угаах",
+    "image": "assets/images/vocab-arau.jpg",
+    "icon": "🧼",
+    "examples": [
+      {
+        "text": "食べる前に手を洗います。",
+        "reading": "たべるまえにてをあらいます。",
+        "meaning": "Хоол идэхийн өмнө гараа угаадаг."
+      },
+      {
+        "text": "台所でお皿を洗いました。",
+        "reading": "だいどころでおさらをあらいました。",
+        "meaning": "Гал тогоонд аяга тавгаа угаасан."
+      }
+    ]
+  },
+  {
+    "id": "vocab-akeru",
+    "deck": "vocab",
+    "text": "開ける",
+    "reading": "あける",
+    "romaji": "akeru",
+    "meaning": "нээх, онгойлгох",
+    "image": "assets/images/vocab-akeru.jpg",
+    "icon": "🚪",
+    "examples": [
+      {
+        "text": "暑いので窓を開けます。",
+        "reading": "あついのでまどをあけます。",
+        "meaning": "Халуун байгаа тул цонхоо онгойлгоно."
+      },
+      {
+        "text": "箱を開けてください。",
+        "reading": "はこをあけてください。",
+        "meaning": "Хайрцгийг онгойлгоно уу."
+      }
+    ]
+  },
+  {
+    "id": "vocab-shimeru",
+    "deck": "vocab",
+    "text": "閉める",
+    "reading": "しめる",
+    "romaji": "shimeru",
+    "meaning": "хаах",
+    "image": "assets/images/vocab-shimeru.jpg",
+    "icon": "🔒",
+    "examples": [
+      {
+        "text": "寒いのでドアを閉めます。",
+        "reading": "さむいのでどあをしめます。",
+        "meaning": "Хүйтэн байгаа тул хаалгаа хаана."
+      },
+      {
+        "text": "八時に店のドアを閉めます。",
+        "reading": "はちじにみせのどあをしめます。",
+        "meaning": "Найман цагт дэлгүүрийн хаалгыг хаана."
+      }
+    ]
+  },
+  {
+    "id": "vocab-ookii",
+    "deck": "vocab",
+    "text": "大きい",
+    "reading": "おおきい",
+    "romaji": "ookii",
+    "meaning": "том",
+    "image": "assets/images/vocab-ookii.jpg",
+    "icon": "🐘",
+    "examples": [
+      {
+        "text": "大きいかばんが欲しいです。",
+        "reading": "おおきいかばんがほしいです。",
+        "meaning": "Том цүнхтэй болмоор байна."
+      },
+      {
+        "text": "あの犬はとても大きいです。",
+        "reading": "あのいぬはとてもおおきいです。",
+        "meaning": "Тэр нохой их том."
+      }
+    ]
+  },
+  {
+    "id": "vocab-chiisai",
+    "deck": "vocab",
+    "text": "小さい",
+    "reading": "ちいさい",
+    "romaji": "chiisai",
+    "meaning": "жижиг",
+    "image": "assets/images/vocab-chiisai.jpg",
+    "icon": "🐭",
+    "examples": [
+      {
+        "text": "小さいケーキを買いました。",
+        "reading": "ちいさいけーきをかいました。",
+        "meaning": "Жижиг бялуу худалдаж авсан."
+      },
+      {
+        "text": "この部屋は小さいです。",
+        "reading": "このへやはちいさいです。",
+        "meaning": "Энэ өрөө жижиг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-atarashii",
+    "deck": "vocab",
+    "text": "新しい",
+    "reading": "あたらしい",
+    "romaji": "atarashii",
+    "meaning": "шинэ",
+    "image": "assets/images/vocab-atarashii.jpg",
+    "icon": "✨",
+    "examples": [
+      {
+        "text": "新しい靴をはきます。",
+        "reading": "あたらしいくつをはきます。",
+        "meaning": "Шинэ гутлаа өмсөнө."
+      },
+      {
+        "text": "学校の近くに新しい店ができました。",
+        "reading": "がっこうのちかくにあたらしいみせができました。",
+        "meaning": "Сургуулийн ойролцоо шинэ дэлгүүр нээгдсэн."
+      }
+    ]
+  },
+  {
+    "id": "vocab-furui",
+    "deck": "vocab",
+    "text": "古い",
+    "reading": "ふるい",
+    "romaji": "furui",
+    "meaning": "хуучин",
+    "image": "assets/images/vocab-furui.jpg",
+    "icon": "📜",
+    "examples": [
+      {
+        "text": "この建物は古いです。",
+        "reading": "このたてものはふるいです。",
+        "meaning": "Энэ барилга хуучин."
+      },
+      {
+        "text": "古い写真を見ました。",
+        "reading": "ふるいしゃしんをみました。",
+        "meaning": "Хуучин зураг үзсэн."
+      }
+    ]
+  },
+  {
+    "id": "vocab-atsui",
+    "deck": "vocab",
+    "text": "暑い",
+    "reading": "あつい",
+    "romaji": "atsui",
+    "meaning": "халуун (цаг агаар)",
+    "image": "assets/images/vocab-atsui.jpg",
+    "icon": "☀️",
+    "examples": [
+      {
+        "text": "今日は外が暑いです。",
+        "reading": "きょうはそとがあついです。",
+        "meaning": "Өнөөдөр гадаа халуун байна."
+      },
+      {
+        "text": "夏はとても暑くなります。",
+        "reading": "なつはとてもあつくなります。",
+        "meaning": "Зун их халуун болдог."
+      }
+    ]
+  },
+  {
+    "id": "vocab-samui",
+    "deck": "vocab",
+    "text": "寒い",
+    "reading": "さむい",
+    "romaji": "samui",
+    "meaning": "хүйтэн (цаг агаар)",
+    "image": "assets/images/vocab-samui.jpg",
+    "icon": "🥶",
+    "examples": [
+      {
+        "text": "今朝は少し寒いです。",
+        "reading": "けさはすこしさむいです。",
+        "meaning": "Өнөө өглөө жаахан хүйтэн байна."
+      },
+      {
+        "text": "冬の夜は寒いです。",
+        "reading": "ふゆのよるはさむいです。",
+        "meaning": "Өвлийн шөнө хүйтэн байдаг."
+      }
+    ]
+  },
+  {
+    "id": "vocab-ii",
+    "deck": "vocab",
+    "text": "いい",
+    "reading": "いい",
+    "romaji": "ii",
+    "meaning": "сайн",
+    "image": "assets/images/vocab-ii.jpg",
+    "icon": "👍",
+    "examples": [
+      {
+        "text": "この辞書はいいです。",
+        "reading": "このじしょはいいです。",
+        "meaning": "Энэ толь бичиг сайн."
+      },
+      {
+        "text": "ここに座ってもいいですか。",
+        "reading": "ここにすわってもいいですか。",
+        "meaning": "Энд сууж болох уу?"
+      }
+    ]
+  },
+  {
+    "id": "vocab-muzukashii",
+    "deck": "vocab",
+    "text": "難しい",
+    "reading": "むずかしい",
+    "romaji": "muzukashii",
+    "meaning": "хэцүү",
+    "image": "assets/images/vocab-muzukashii.jpg",
+    "icon": "🧩",
+    "examples": [
+      {
+        "text": "この問題は難しいです。",
+        "reading": "このもんだいはむずかしいです。",
+        "meaning": "Энэ бодлого хэцүү."
+      },
+      {
+        "text": "難しい漢字を練習します。",
+        "reading": "むずかしいかんじをれんしゅうします。",
+        "meaning": "Хэцүү ханзыг давтана."
+      }
+    ]
+  },
+  {
+    "id": "vocab-tanoshii",
+    "deck": "vocab",
+    "text": "楽しい",
+    "reading": "たのしい",
+    "romaji": "tanoshii",
+    "meaning": "хөгжилтэй",
+    "image": "assets/images/vocab-tanoshii.jpg",
+    "icon": "🎉",
+    "examples": [
+      {
+        "text": "友達との旅行は楽しいです。",
+        "reading": "ともだちとのりょこうはたのしいです。",
+        "meaning": "Найзтайгаа аялах хөгжилтэй."
+      },
+      {
+        "text": "昨日の授業は楽しかったです。",
+        "reading": "きのうのじゅぎょうはたのしかったです。",
+        "meaning": "Өчигдрийн хичээл хөгжилтэй байсан."
+      }
+    ]
+  }
+]

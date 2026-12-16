@@ -1,0 +1,2324 @@
+[
+  {
+    "id": "kanji-672c",
+    "deck": "kanji",
+    "text": "本",
+    "reading": "ほん",
+    "romaji": "hon",
+    "onyomi": [
+      "ホン"
+    ],
+    "kunyomi": [
+      "もと"
+    ],
+    "meaning": "ном, үндэс",
+    "image": "assets/images/book.jpg",
+    "icon": "📕",
+    "examples": [
+      {
+        "text": "本棚",
+        "reading": "ほんだな",
+        "meaning": "номын тавиур"
+      },
+      {
+        "text": "日本",
+        "reading": "にほん",
+        "meaning": "Япон улс"
+      }
+    ]
+  },
+  {
+    "id": "kanji-65e5",
+    "deck": "kanji",
+    "text": "日",
+    "reading": "ひ",
+    "romaji": "hi",
+    "onyomi": [
+      "ニチ",
+      "ジツ"
+    ],
+    "kunyomi": [
+      "ひ",
+      "か"
+    ],
+    "meaning": "нар, өдөр",
+    "image": "assets/images/kanji-65e5.jpg",
+    "icon": "☀️",
+    "examples": [
+      {
+        "text": "日曜日",
+        "reading": "にちようび",
+        "meaning": "ням гараг"
+      },
+      {
+        "text": "日記",
+        "reading": "にっき",
+        "meaning": "өдрийн тэмдэглэл"
+      }
+    ]
+  },
+  {
+    "id": "kanji-6708",
+    "deck": "kanji",
+    "text": "月",
+    "reading": "つき",
+    "romaji": "tsuki",
+    "onyomi": [
+      "ゲツ",
+      "ガツ"
+    ],
+    "kunyomi": [
+      "つき"
+    ],
+    "meaning": "сар",
+    "image": "assets/images/kanji-6708.jpg",
+    "icon": "🌙",
+    "examples": [
+      {
+        "text": "月曜日",
+        "reading": "げつようび",
+        "meaning": "даваа гараг"
+      },
+      {
+        "text": "一月",
+        "reading": "いちがつ",
+        "meaning": "нэгдүгээр сар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-706b",
+    "deck": "kanji",
+    "text": "火",
+    "reading": "ひ",
+    "romaji": "hi",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "ひ",
+      "ほ"
+    ],
+    "meaning": "гал",
+    "image": "assets/images/kanji-706b.jpg",
+    "icon": "🔥",
+    "examples": [
+      {
+        "text": "火曜日",
+        "reading": "かようび",
+        "meaning": "мягмар гараг"
+      },
+      {
+        "text": "花火",
+        "reading": "はなび",
+        "meaning": "салют"
+      }
+    ]
+  },
+  {
+    "id": "kanji-6c34",
+    "deck": "kanji",
+    "text": "水",
+    "reading": "みず",
+    "romaji": "mizu",
+    "onyomi": [
+      "スイ"
+    ],
+    "kunyomi": [
+      "みず"
+    ],
+    "meaning": "ус",
+    "image": "assets/images/water.jpg",
+    "icon": "💧",
+    "examples": [
+      {
+        "text": "水曜日",
+        "reading": "すいようび",
+        "meaning": "лхагва гараг"
+      },
+      {
+        "text": "水道",
+        "reading": "すいどう",
+        "meaning": "усны шугам"
+      }
+    ]
+  },
+  {
+    "id": "kanji-6728",
+    "deck": "kanji",
+    "text": "木",
+    "reading": "き",
+    "romaji": "ki",
+    "onyomi": [
+      "モク",
+      "ボク"
+    ],
+    "kunyomi": [
+      "き",
+      "こ"
+    ],
+    "meaning": "мод",
+    "image": "assets/images/kanji-6728.jpg",
+    "icon": "🌳",
+    "examples": [
+      {
+        "text": "木曜日",
+        "reading": "もくようび",
+        "meaning": "пүрэв гараг"
+      },
+      {
+        "text": "木",
+        "reading": "き",
+        "meaning": "мод"
+      }
+    ]
+  },
+  {
+    "id": "kanji-91d1",
+    "deck": "kanji",
+    "text": "金",
+    "reading": "かね",
+    "romaji": "kane",
+    "onyomi": [
+      "キン",
+      "コン"
+    ],
+    "kunyomi": [
+      "かね",
+      "かな"
+    ],
+    "meaning": "алт, мөнгө",
+    "image": "assets/images/kanji-91d1.jpg",
+    "icon": "💰",
+    "examples": [
+      {
+        "text": "金曜日",
+        "reading": "きんようび",
+        "meaning": "баасан гараг"
+      },
+      {
+        "text": "お金",
+        "reading": "おかね",
+        "meaning": "мөнгө"
+      }
+    ]
+  },
+  {
+    "id": "kanji-571f",
+    "deck": "kanji",
+    "text": "土",
+    "reading": "つち",
+    "romaji": "tsuchi",
+    "onyomi": [
+      "ド",
+      "ト"
+    ],
+    "kunyomi": [
+      "つち"
+    ],
+    "meaning": "хөрс, шороо",
+    "image": "assets/images/kanji-571f.jpg",
+    "icon": "🪴",
+    "examples": [
+      {
+        "text": "土曜日",
+        "reading": "どようび",
+        "meaning": "бямба гараг"
+      },
+      {
+        "text": "土",
+        "reading": "つち",
+        "meaning": "хөрс"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4e00",
+    "deck": "kanji",
+    "text": "一",
+    "reading": "いち",
+    "romaji": "ichi",
+    "onyomi": [
+      "イチ",
+      "イツ"
+    ],
+    "kunyomi": [
+      "ひと",
+      "ひと(つ)"
+    ],
+    "meaning": "нэг",
+    "image": "assets/images/kanji-4e00.jpg",
+    "icon": "1️⃣",
+    "examples": [
+      {
+        "text": "一つ",
+        "reading": "ひとつ",
+        "meaning": "нэг ширхэг"
+      },
+      {
+        "text": "一枚",
+        "reading": "いちまい",
+        "meaning": "нэг хуудас"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4e8c",
+    "deck": "kanji",
+    "text": "二",
+    "reading": "に",
+    "romaji": "ni",
+    "onyomi": [
+      "ニ"
+    ],
+    "kunyomi": [
+      "ふた",
+      "ふた(つ)"
+    ],
+    "meaning": "хоёр",
+    "image": "assets/images/kanji-4e8c.jpg",
+    "icon": "2️⃣",
+    "examples": [
+      {
+        "text": "二つ",
+        "reading": "ふたつ",
+        "meaning": "хоёр ширхэг"
+      },
+      {
+        "text": "二月",
+        "reading": "にがつ",
+        "meaning": "хоёрдугаар сар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4e09",
+    "deck": "kanji",
+    "text": "三",
+    "reading": "さん",
+    "romaji": "san",
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "み",
+      "み(つ)",
+      "みっ(つ)"
+    ],
+    "meaning": "гурав",
+    "image": "assets/images/kanji-4e09.jpg",
+    "icon": "3️⃣",
+    "examples": [
+      {
+        "text": "三つ",
+        "reading": "みっつ",
+        "meaning": "гурван ширхэг"
+      },
+      {
+        "text": "三月",
+        "reading": "さんがつ",
+        "meaning": "гуравдугаар сар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-56db",
+    "deck": "kanji",
+    "text": "四",
+    "reading": "よん",
+    "romaji": "yon",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "よ",
+      "よ(つ)",
+      "よっ(つ)",
+      "よん"
+    ],
+    "meaning": "дөрөв",
+    "image": "assets/images/kanji-56db.jpg",
+    "icon": "4️⃣",
+    "examples": [
+      {
+        "text": "四つ",
+        "reading": "よっつ",
+        "meaning": "дөрвөн ширхэг"
+      },
+      {
+        "text": "四月",
+        "reading": "しがつ",
+        "meaning": "дөрөвдүгээр сар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4e94",
+    "deck": "kanji",
+    "text": "五",
+    "reading": "ご",
+    "romaji": "go",
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "いつ",
+      "いつ(つ)"
+    ],
+    "meaning": "тав",
+    "image": "assets/images/kanji-4e94.jpg",
+    "icon": "5️⃣",
+    "examples": [
+      {
+        "text": "五つ",
+        "reading": "いつつ",
+        "meaning": "таван ширхэг"
+      },
+      {
+        "text": "五月",
+        "reading": "ごがつ",
+        "meaning": "тавдугаар сар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-516d",
+    "deck": "kanji",
+    "text": "六",
+    "reading": "ろく",
+    "romaji": "roku",
+    "onyomi": [
+      "ロク"
+    ],
+    "kunyomi": [
+      "む",
+      "む(つ)",
+      "むっ(つ)",
+      "むい"
+    ],
+    "meaning": "зургаа",
+    "image": "assets/images/kanji-516d.jpg",
+    "icon": "6️⃣",
+    "examples": [
+      {
+        "text": "六つ",
+        "reading": "むっつ",
+        "meaning": "зургаан ширхэг"
+      },
+      {
+        "text": "六月",
+        "reading": "ろくがつ",
+        "meaning": "зургаадугаар сар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4e03",
+    "deck": "kanji",
+    "text": "七",
+    "reading": "なな",
+    "romaji": "nana",
+    "onyomi": [
+      "シチ"
+    ],
+    "kunyomi": [
+      "なな",
+      "なな(つ)",
+      "なの"
+    ],
+    "meaning": "долоо",
+    "image": "assets/images/kanji-4e03.jpg",
+    "icon": "7️⃣",
+    "examples": [
+      {
+        "text": "七つ",
+        "reading": "ななつ",
+        "meaning": "долоон ширхэг"
+      },
+      {
+        "text": "七月",
+        "reading": "しちがつ",
+        "meaning": "долоодугаар сар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-516b",
+    "deck": "kanji",
+    "text": "八",
+    "reading": "はち",
+    "romaji": "hachi",
+    "onyomi": [
+      "ハチ"
+    ],
+    "kunyomi": [
+      "や",
+      "や(つ)",
+      "やっ(つ)",
+      "よう"
+    ],
+    "meaning": "найм",
+    "image": "assets/images/kanji-516b.jpg",
+    "icon": "8️⃣",
+    "examples": [
+      {
+        "text": "八つ",
+        "reading": "やっつ",
+        "meaning": "найман ширхэг"
+      },
+      {
+        "text": "八月",
+        "reading": "はちがつ",
+        "meaning": "наймдугаар сар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4e5d",
+    "deck": "kanji",
+    "text": "九",
+    "reading": "きゅう",
+    "romaji": "kyuu",
+    "onyomi": [
+      "キュウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "ここの",
+      "ここの(つ)"
+    ],
+    "meaning": "ес",
+    "image": "assets/images/kanji-4e5d.jpg",
+    "icon": "9️⃣",
+    "examples": [
+      {
+        "text": "九つ",
+        "reading": "ここのつ",
+        "meaning": "есөн ширхэг"
+      },
+      {
+        "text": "九月",
+        "reading": "くがつ",
+        "meaning": "есдүгээр сар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5341",
+    "deck": "kanji",
+    "text": "十",
+    "reading": "じゅう",
+    "romaji": "juu",
+    "onyomi": [
+      "ジュウ",
+      "ジッ"
+    ],
+    "kunyomi": [
+      "とお",
+      "と"
+    ],
+    "meaning": "арав",
+    "image": "assets/images/kanji-5341.jpg",
+    "icon": "🔟",
+    "examples": [
+      {
+        "text": "十円",
+        "reading": "じゅうえん",
+        "meaning": "арван иен"
+      },
+      {
+        "text": "十月",
+        "reading": "じゅうがつ",
+        "meaning": "аравдугаар сар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-767e",
+    "deck": "kanji",
+    "text": "百",
+    "reading": "ひゃく",
+    "romaji": "hyaku",
+    "onyomi": [
+      "ヒャク"
+    ],
+    "kunyomi": [],
+    "meaning": "зуу",
+    "image": "assets/images/kanji-767e.jpg",
+    "icon": "💯",
+    "examples": [
+      {
+        "text": "百円",
+        "reading": "ひゃくえん",
+        "meaning": "зуун иен"
+      },
+      {
+        "text": "三百",
+        "reading": "さんびゃく",
+        "meaning": "гурван зуу"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5343",
+    "deck": "kanji",
+    "text": "千",
+    "reading": "せん",
+    "romaji": "sen",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "ち"
+    ],
+    "meaning": "мянга",
+    "image": "assets/images/kanji-5343.jpg",
+    "icon": "🧮",
+    "examples": [
+      {
+        "text": "千円",
+        "reading": "せんえん",
+        "meaning": "мянган иен"
+      },
+      {
+        "text": "三千",
+        "reading": "さんぜん",
+        "meaning": "гурван мянга"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4e07",
+    "deck": "kanji",
+    "text": "万",
+    "reading": "まん",
+    "romaji": "man",
+    "onyomi": [
+      "マン",
+      "バン"
+    ],
+    "kunyomi": [],
+    "meaning": "арван мянга",
+    "image": "assets/images/kanji-4e07.jpg",
+    "icon": "🧮",
+    "examples": [
+      {
+        "text": "一万円",
+        "reading": "いちまんえん",
+        "meaning": "арван мянган иен"
+      },
+      {
+        "text": "万年筆",
+        "reading": "まんねんひつ",
+        "meaning": "бэхтэй үзэг"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5186",
+    "deck": "kanji",
+    "text": "円",
+    "reading": "えん",
+    "romaji": "en",
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "まる(い)"
+    ],
+    "meaning": "иен, дугуй",
+    "image": "assets/images/kanji-5186.jpg",
+    "icon": "💴",
+    "examples": [
+      {
+        "text": "五百円",
+        "reading": "ごひゃくえん",
+        "meaning": "таван зуун иен"
+      },
+      {
+        "text": "円高",
+        "reading": "えんだか",
+        "meaning": "иений ханш өсөх"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4eba",
+    "deck": "kanji",
+    "text": "人",
+    "reading": "ひと",
+    "romaji": "hito",
+    "onyomi": [
+      "ジン",
+      "ニン"
+    ],
+    "kunyomi": [
+      "ひと"
+    ],
+    "meaning": "хүн",
+    "image": "assets/images/kanji-4eba.jpg",
+    "icon": "🧑",
+    "examples": [
+      {
+        "text": "外国人",
+        "reading": "がいこくじん",
+        "meaning": "гадаадын хүн"
+      },
+      {
+        "text": "二人",
+        "reading": "ふたり",
+        "meaning": "хоёр хүн"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5b50",
+    "deck": "kanji",
+    "text": "子",
+    "reading": "こ",
+    "romaji": "ko",
+    "onyomi": [
+      "シ",
+      "ス"
+    ],
+    "kunyomi": [
+      "こ"
+    ],
+    "meaning": "хүүхэд",
+    "image": "assets/images/kanji-5b50.jpg",
+    "icon": "🧒",
+    "examples": [
+      {
+        "text": "子ども",
+        "reading": "こども",
+        "meaning": "хүүхэд"
+      },
+      {
+        "text": "男の子",
+        "reading": "おとこのこ",
+        "meaning": "хүү"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5973",
+    "deck": "kanji",
+    "text": "女",
+    "reading": "おんな",
+    "romaji": "onna",
+    "onyomi": [
+      "ジョ",
+      "ニョ",
+      "ニョウ"
+    ],
+    "kunyomi": [
+      "おんな",
+      "め"
+    ],
+    "meaning": "эмэгтэй",
+    "image": "assets/images/kanji-5973.jpg",
+    "icon": "👩",
+    "examples": [
+      {
+        "text": "女の子",
+        "reading": "おんなのこ",
+        "meaning": "охин"
+      },
+      {
+        "text": "女の人",
+        "reading": "おんなのひと",
+        "meaning": "эмэгтэй хүн"
+      }
+    ]
+  },
+  {
+    "id": "kanji-7537",
+    "deck": "kanji",
+    "text": "男",
+    "reading": "おとこ",
+    "romaji": "otoko",
+    "onyomi": [
+      "ダン",
+      "ナン"
+    ],
+    "kunyomi": [
+      "おとこ"
+    ],
+    "meaning": "эрэгтэй",
+    "image": "assets/images/kanji-7537.jpg",
+    "icon": "👨",
+    "examples": [
+      {
+        "text": "男の人",
+        "reading": "おとこのひと",
+        "meaning": "эрэгтэй хүн"
+      },
+      {
+        "text": "長男",
+        "reading": "ちょうなん",
+        "meaning": "ууган хүү"
+      }
+    ]
+  },
+  {
+    "id": "kanji-7236",
+    "deck": "kanji",
+    "text": "父",
+    "reading": "ちち",
+    "romaji": "chichi",
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [
+      "ちち"
+    ],
+    "meaning": "аав",
+    "image": "assets/images/kanji-7236.jpg",
+    "icon": "👨",
+    "examples": [
+      {
+        "text": "お父さん",
+        "reading": "おとうさん",
+        "meaning": "аав"
+      },
+      {
+        "text": "父の日",
+        "reading": "ちちのひ",
+        "meaning": "аавуудын өдөр"
+      }
+    ]
+  },
+  {
+    "id": "kanji-6bcd",
+    "deck": "kanji",
+    "text": "母",
+    "reading": "はは",
+    "romaji": "haha",
+    "onyomi": [
+      "ボ"
+    ],
+    "kunyomi": [
+      "はは"
+    ],
+    "meaning": "ээж",
+    "image": "assets/images/kanji-6bcd.jpg",
+    "icon": "👩",
+    "examples": [
+      {
+        "text": "お母さん",
+        "reading": "おかあさん",
+        "meaning": "ээж"
+      },
+      {
+        "text": "母の日",
+        "reading": "ははのひ",
+        "meaning": "ээжүүдийн өдөр"
+      }
+    ]
+  },
+  {
+    "id": "kanji-53cb",
+    "deck": "kanji",
+    "text": "友",
+    "reading": "とも",
+    "romaji": "tomo",
+    "onyomi": [
+      "ユウ"
+    ],
+    "kunyomi": [
+      "とも"
+    ],
+    "meaning": "найз",
+    "image": "assets/images/kanji-53cb.jpg",
+    "icon": "🤝",
+    "examples": [
+      {
+        "text": "友だち",
+        "reading": "ともだち",
+        "meaning": "найз"
+      },
+      {
+        "text": "友人",
+        "reading": "ゆうじん",
+        "meaning": "найз нөхөр"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5148",
+    "deck": "kanji",
+    "text": "先",
+    "reading": "さき",
+    "romaji": "saki",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "さき"
+    ],
+    "meaning": "өмнө, түрүүнд",
+    "image": "assets/images/kanji-5148.jpg",
+    "icon": "⏩",
+    "examples": [
+      {
+        "text": "先生",
+        "reading": "せんせい",
+        "meaning": "багш"
+      },
+      {
+        "text": "先月",
+        "reading": "せんげつ",
+        "meaning": "өнгөрсөн сар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-751f",
+    "deck": "kanji",
+    "text": "生",
+    "reading": "せい",
+    "romaji": "sei",
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "い(きる)",
+      "う(まれる)",
+      "なま"
+    ],
+    "meaning": "амьдрал, төрөх",
+    "image": "assets/images/kanji-751f.jpg",
+    "icon": "🌱",
+    "examples": [
+      {
+        "text": "学生",
+        "reading": "がくせい",
+        "meaning": "оюутан"
+      },
+      {
+        "text": "生まれる",
+        "reading": "うまれる",
+        "meaning": "төрөх"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5b66",
+    "deck": "kanji",
+    "text": "学",
+    "reading": "がく",
+    "romaji": "gaku",
+    "onyomi": [
+      "ガク"
+    ],
+    "kunyomi": [
+      "まな(ぶ)"
+    ],
+    "meaning": "сурах, эрдэм",
+    "image": "assets/images/kanji-5b66.jpg",
+    "icon": "🎓",
+    "examples": [
+      {
+        "text": "大学",
+        "reading": "だいがく",
+        "meaning": "их сургууль"
+      },
+      {
+        "text": "学ぶ",
+        "reading": "まなぶ",
+        "meaning": "суралцах"
+      }
+    ]
+  },
+  {
+    "id": "kanji-6821",
+    "deck": "kanji",
+    "text": "校",
+    "reading": "こう",
+    "romaji": "kou",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [],
+    "meaning": "сургууль",
+    "image": "assets/images/kanji-6821.jpg",
+    "icon": "🏫",
+    "examples": [
+      {
+        "text": "学校",
+        "reading": "がっこう",
+        "meaning": "сургууль"
+      },
+      {
+        "text": "高校",
+        "reading": "こうこう",
+        "meaning": "ахлах сургууль"
+      }
+    ]
+  },
+  {
+    "id": "kanji-8a9e",
+    "deck": "kanji",
+    "text": "語",
+    "reading": "ご",
+    "romaji": "go",
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "かた(る)",
+      "かた(らう)"
+    ],
+    "meaning": "хэл, үг",
+    "image": "assets/images/kanji-8a9e.jpg",
+    "icon": "💬",
+    "examples": [
+      {
+        "text": "日本語",
+        "reading": "にほんご",
+        "meaning": "япон хэл"
+      },
+      {
+        "text": "英語",
+        "reading": "えいご",
+        "meaning": "англи хэл"
+      }
+    ]
+  },
+  {
+    "id": "kanji-540d",
+    "deck": "kanji",
+    "text": "名",
+    "reading": "な",
+    "romaji": "na",
+    "onyomi": [
+      "メイ",
+      "ミョウ"
+    ],
+    "kunyomi": [
+      "な"
+    ],
+    "meaning": "нэр",
+    "image": "assets/images/kanji-540d.jpg",
+    "icon": "🏷️",
+    "examples": [
+      {
+        "text": "名前",
+        "reading": "なまえ",
+        "meaning": "нэр"
+      },
+      {
+        "text": "名字",
+        "reading": "みょうじ",
+        "meaning": "овог"
+      }
+    ]
+  },
+  {
+    "id": "kanji-56fd",
+    "deck": "kanji",
+    "text": "国",
+    "reading": "くに",
+    "romaji": "kuni",
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "くに"
+    ],
+    "meaning": "улс орон",
+    "image": "assets/images/kanji-56fd.jpg",
+    "icon": "🌏",
+    "examples": [
+      {
+        "text": "外国",
+        "reading": "がいこく",
+        "meaning": "гадаад улс"
+      },
+      {
+        "text": "国",
+        "reading": "くに",
+        "meaning": "улс"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4e0a",
+    "deck": "kanji",
+    "text": "上",
+    "reading": "うえ",
+    "romaji": "ue",
+    "onyomi": [
+      "ジョウ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "うえ",
+      "うわ",
+      "かみ",
+      "あ(がる)"
+    ],
+    "meaning": "дээр, дээш",
+    "image": "assets/images/kanji-4e0a.jpg",
+    "icon": "⬆️",
+    "examples": [
+      {
+        "text": "上着",
+        "reading": "うわぎ",
+        "meaning": "гадуур хувцас"
+      },
+      {
+        "text": "上手",
+        "reading": "じょうず",
+        "meaning": "чадварлаг"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4e0b",
+    "deck": "kanji",
+    "text": "下",
+    "reading": "した",
+    "romaji": "shita",
+    "onyomi": [
+      "カ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "した",
+      "しも",
+      "さ(がる)",
+      "くだ(る)"
+    ],
+    "meaning": "доор, доош",
+    "image": "assets/images/kanji-4e0b.jpg",
+    "icon": "⬇️",
+    "examples": [
+      {
+        "text": "地下鉄",
+        "reading": "ちかてつ",
+        "meaning": "метро"
+      },
+      {
+        "text": "下りる",
+        "reading": "おりる",
+        "meaning": "буух"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4e2d",
+    "deck": "kanji",
+    "text": "中",
+    "reading": "なか",
+    "romaji": "naka",
+    "onyomi": [
+      "チュウ",
+      "ジュウ"
+    ],
+    "kunyomi": [
+      "なか"
+    ],
+    "meaning": "дотор, дунд",
+    "image": "assets/images/kanji-4e2d.jpg",
+    "icon": "📦",
+    "examples": [
+      {
+        "text": "中学校",
+        "reading": "ちゅうがっこう",
+        "meaning": "дунд сургууль"
+      },
+      {
+        "text": "中",
+        "reading": "なか",
+        "meaning": "дотор"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5916",
+    "deck": "kanji",
+    "text": "外",
+    "reading": "そと",
+    "romaji": "soto",
+    "onyomi": [
+      "ガイ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "そと",
+      "ほか",
+      "はず(す)"
+    ],
+    "meaning": "гадаа, гадна",
+    "image": "assets/images/kanji-5916.jpg",
+    "icon": "🚪",
+    "examples": [
+      {
+        "text": "外出",
+        "reading": "がいしゅつ",
+        "meaning": "гадагш гарах"
+      },
+      {
+        "text": "外",
+        "reading": "そと",
+        "meaning": "гадаа"
+      }
+    ]
+  },
+  {
+    "id": "kanji-53f3",
+    "deck": "kanji",
+    "text": "右",
+    "reading": "みぎ",
+    "romaji": "migi",
+    "onyomi": [
+      "ウ",
+      "ユウ"
+    ],
+    "kunyomi": [
+      "みぎ"
+    ],
+    "meaning": "баруун тал",
+    "image": "assets/images/kanji-53f3.jpg",
+    "icon": "➡️",
+    "examples": [
+      {
+        "text": "右側",
+        "reading": "みぎがわ",
+        "meaning": "баруун тал"
+      },
+      {
+        "text": "右手",
+        "reading": "みぎて",
+        "meaning": "баруун гар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5de6",
+    "deck": "kanji",
+    "text": "左",
+    "reading": "ひだり",
+    "romaji": "hidari",
+    "onyomi": [
+      "サ"
+    ],
+    "kunyomi": [
+      "ひだり"
+    ],
+    "meaning": "зүүн тал",
+    "image": "assets/images/kanji-5de6.jpg",
+    "icon": "⬅️",
+    "examples": [
+      {
+        "text": "左側",
+        "reading": "ひだりがわ",
+        "meaning": "зүүн тал"
+      },
+      {
+        "text": "左手",
+        "reading": "ひだりて",
+        "meaning": "зүүн гар"
+      }
+    ]
+  },
+  {
+    "id": "kanji-6771",
+    "deck": "kanji",
+    "text": "東",
+    "reading": "ひがし",
+    "romaji": "higashi",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ひがし"
+    ],
+    "meaning": "зүүн зүг",
+    "image": "assets/images/kanji-6771.jpg",
+    "icon": "🧭",
+    "examples": [
+      {
+        "text": "東京",
+        "reading": "とうきょう",
+        "meaning": "Токио"
+      },
+      {
+        "text": "東口",
+        "reading": "ひがしぐち",
+        "meaning": "зүүн гарц"
+      }
+    ]
+  },
+  {
+    "id": "kanji-897f",
+    "deck": "kanji",
+    "text": "西",
+    "reading": "にし",
+    "romaji": "nishi",
+    "onyomi": [
+      "セイ",
+      "サイ"
+    ],
+    "kunyomi": [
+      "にし"
+    ],
+    "meaning": "баруун зүг",
+    "image": "assets/images/kanji-897f.jpg",
+    "icon": "🧭",
+    "examples": [
+      {
+        "text": "西口",
+        "reading": "にしぐち",
+        "meaning": "баруун гарц"
+      },
+      {
+        "text": "西",
+        "reading": "にし",
+        "meaning": "баруун зүг"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5357",
+    "deck": "kanji",
+    "text": "南",
+    "reading": "みなみ",
+    "romaji": "minami",
+    "onyomi": [
+      "ナン",
+      "ナ"
+    ],
+    "kunyomi": [
+      "みなみ"
+    ],
+    "meaning": "өмнөд зүг",
+    "image": "assets/images/kanji-5357.jpg",
+    "icon": "🧭",
+    "examples": [
+      {
+        "text": "南口",
+        "reading": "みなみぐち",
+        "meaning": "өмнөд гарц"
+      },
+      {
+        "text": "南",
+        "reading": "みなみ",
+        "meaning": "өмнө зүг"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5317",
+    "deck": "kanji",
+    "text": "北",
+    "reading": "きた",
+    "romaji": "kita",
+    "onyomi": [
+      "ホク"
+    ],
+    "kunyomi": [
+      "きた"
+    ],
+    "meaning": "хойд зүг",
+    "image": "assets/images/kanji-5317.jpg",
+    "icon": "🧭",
+    "examples": [
+      {
+        "text": "北口",
+        "reading": "きたぐち",
+        "meaning": "хойд гарц"
+      },
+      {
+        "text": "北海道",
+        "reading": "ほっかいどう",
+        "meaning": "Хоккайдо"
+      }
+    ]
+  },
+  {
+    "id": "kanji-524d",
+    "deck": "kanji",
+    "text": "前",
+    "reading": "まえ",
+    "romaji": "mae",
+    "onyomi": [
+      "ゼン"
+    ],
+    "kunyomi": [
+      "まえ"
+    ],
+    "meaning": "урд, өмнө",
+    "image": "assets/images/kanji-524d.jpg",
+    "icon": "⏮️",
+    "examples": [
+      {
+        "text": "駅前",
+        "reading": "えきまえ",
+        "meaning": "буудлын урд"
+      },
+      {
+        "text": "目の前",
+        "reading": "めのまえ",
+        "meaning": "нүдний өмнө"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5f8c",
+    "deck": "kanji",
+    "text": "後",
+    "reading": "あと",
+    "romaji": "ato",
+    "onyomi": [
+      "ゴ",
+      "コウ"
+    ],
+    "kunyomi": [
+      "あと",
+      "うし(ろ)",
+      "のち"
+    ],
+    "meaning": "ард, дараа",
+    "image": "assets/images/kanji-5f8c.jpg",
+    "icon": "⏭️",
+    "examples": [
+      {
+        "text": "後ろ",
+        "reading": "うしろ",
+        "meaning": "ард тал"
+      },
+      {
+        "text": "最後",
+        "reading": "さいご",
+        "meaning": "хамгийн сүүлд"
+      }
+    ]
+  },
+  {
+    "id": "kanji-6642",
+    "deck": "kanji",
+    "text": "時",
+    "reading": "とき",
+    "romaji": "toki",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "とき"
+    ],
+    "meaning": "цаг, үе",
+    "image": "assets/images/kanji-6642.jpg",
+    "icon": "🕒",
+    "examples": [
+      {
+        "text": "時間",
+        "reading": "じかん",
+        "meaning": "хугацаа"
+      },
+      {
+        "text": "一時",
+        "reading": "いちじ",
+        "meaning": "нэг цаг"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5206",
+    "deck": "kanji",
+    "text": "分",
+    "reading": "ふん",
+    "romaji": "fun",
+    "onyomi": [
+      "ブン",
+      "フン",
+      "ブ"
+    ],
+    "kunyomi": [
+      "わ(ける)",
+      "わ(かる)"
+    ],
+    "meaning": "минут, хэсэг",
+    "image": "assets/images/kanji-5206.jpg",
+    "icon": "⏱️",
+    "examples": [
+      {
+        "text": "五分",
+        "reading": "ごふん",
+        "meaning": "таван минут"
+      },
+      {
+        "text": "半分",
+        "reading": "はんぶん",
+        "meaning": "тал"
+      }
+    ]
+  },
+  {
+    "id": "kanji-534a",
+    "deck": "kanji",
+    "text": "半",
+    "reading": "はん",
+    "romaji": "han",
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [
+      "なか(ば)"
+    ],
+    "meaning": "хагас, тал",
+    "image": "assets/images/kanji-534a.jpg",
+    "icon": "◐",
+    "examples": [
+      {
+        "text": "一時半",
+        "reading": "いちじはん",
+        "meaning": "нэг цаг хагас"
+      },
+      {
+        "text": "前半",
+        "reading": "ぜんはん",
+        "meaning": "эхний хагас"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5348",
+    "deck": "kanji",
+    "text": "午",
+    "reading": "ご",
+    "romaji": "go",
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [],
+    "meaning": "үд дунд",
+    "image": "assets/images/kanji-5348.jpg",
+    "icon": "🕛",
+    "examples": [
+      {
+        "text": "午前",
+        "reading": "ごぜん",
+        "meaning": "үдээс өмнө"
+      },
+      {
+        "text": "午後",
+        "reading": "ごご",
+        "meaning": "үдээс хойш"
+      }
+    ]
+  },
+  {
+    "id": "kanji-6bce",
+    "deck": "kanji",
+    "text": "毎",
+    "reading": "まい",
+    "romaji": "mai",
+    "onyomi": [
+      "マイ"
+    ],
+    "kunyomi": [],
+    "meaning": "бүр, тутам",
+    "image": "assets/images/kanji-6bce.jpg",
+    "icon": "🗓️",
+    "examples": [
+      {
+        "text": "毎日",
+        "reading": "まいにち",
+        "meaning": "өдөр бүр"
+      },
+      {
+        "text": "毎朝",
+        "reading": "まいあさ",
+        "meaning": "өглөө бүр"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5e74",
+    "deck": "kanji",
+    "text": "年",
+    "reading": "とし",
+    "romaji": "toshi",
+    "onyomi": [
+      "ネン"
+    ],
+    "kunyomi": [
+      "とし"
+    ],
+    "meaning": "жил",
+    "image": "assets/images/kanji-5e74.jpg",
+    "icon": "📆",
+    "examples": [
+      {
+        "text": "来年",
+        "reading": "らいねん",
+        "meaning": "ирэх жил"
+      },
+      {
+        "text": "今年",
+        "reading": "ことし",
+        "meaning": "энэ жил"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4eca",
+    "deck": "kanji",
+    "text": "今",
+    "reading": "いま",
+    "romaji": "ima",
+    "onyomi": [
+      "コン",
+      "キン"
+    ],
+    "kunyomi": [
+      "いま"
+    ],
+    "meaning": "одоо, энэ үе",
+    "image": "assets/images/kanji-4eca.jpg",
+    "icon": "⏰",
+    "examples": [
+      {
+        "text": "今週",
+        "reading": "こんしゅう",
+        "meaning": "энэ долоо хоног"
+      },
+      {
+        "text": "今朝",
+        "reading": "けさ",
+        "meaning": "өнөө өглөө"
+      }
+    ]
+  },
+  {
+    "id": "kanji-9593",
+    "deck": "kanji",
+    "text": "間",
+    "reading": "あいだ",
+    "romaji": "aida",
+    "onyomi": [
+      "カン",
+      "ケン"
+    ],
+    "kunyomi": [
+      "あいだ",
+      "ま"
+    ],
+    "meaning": "хооронд, хугацаа",
+    "image": "assets/images/kanji-9593.jpg",
+    "icon": "⏳",
+    "examples": [
+      {
+        "text": "一週間",
+        "reading": "いっしゅうかん",
+        "meaning": "нэг долоо хоног"
+      },
+      {
+        "text": "間",
+        "reading": "あいだ",
+        "meaning": "хооронд"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5927",
+    "deck": "kanji",
+    "text": "大",
+    "reading": "おおきい",
+    "romaji": "ookii",
+    "onyomi": [
+      "ダイ",
+      "タイ"
+    ],
+    "kunyomi": [
+      "おお",
+      "おお(きい)"
+    ],
+    "meaning": "том",
+    "image": "assets/images/kanji-5927.jpg",
+    "icon": "🐘",
+    "examples": [
+      {
+        "text": "大きい",
+        "reading": "おおきい",
+        "meaning": "том"
+      },
+      {
+        "text": "大人",
+        "reading": "おとな",
+        "meaning": "насанд хүрсэн хүн"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5c0f",
+    "deck": "kanji",
+    "text": "小",
+    "reading": "ちいさい",
+    "romaji": "chiisai",
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "ちい(さい)",
+      "こ",
+      "お"
+    ],
+    "meaning": "жижиг",
+    "image": "assets/images/kanji-5c0f.jpg",
+    "icon": "🐭",
+    "examples": [
+      {
+        "text": "小さい",
+        "reading": "ちいさい",
+        "meaning": "жижиг"
+      },
+      {
+        "text": "小学校",
+        "reading": "しょうがっこう",
+        "meaning": "бага сургууль"
+      }
+    ]
+  },
+  {
+    "id": "kanji-9577",
+    "deck": "kanji",
+    "text": "長",
+    "reading": "ながい",
+    "romaji": "nagai",
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "なが(い)"
+    ],
+    "meaning": "урт, ахлагч",
+    "image": "assets/images/kanji-9577.jpg",
+    "icon": "📏",
+    "examples": [
+      {
+        "text": "長い",
+        "reading": "ながい",
+        "meaning": "урт"
+      },
+      {
+        "text": "校長",
+        "reading": "こうちょう",
+        "meaning": "сургуулийн захирал"
+      }
+    ]
+  },
+  {
+    "id": "kanji-9ad8",
+    "deck": "kanji",
+    "text": "高",
+    "reading": "たかい",
+    "romaji": "takai",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "たか(い)",
+      "たか(まる)"
+    ],
+    "meaning": "өндөр, үнэтэй",
+    "image": "assets/images/kanji-9ad8.jpg",
+    "icon": "🗼",
+    "examples": [
+      {
+        "text": "高い",
+        "reading": "たかい",
+        "meaning": "өндөр, үнэтэй"
+      },
+      {
+        "text": "最高",
+        "reading": "さいこう",
+        "meaning": "хамгийн дээд"
+      }
+    ]
+  },
+  {
+    "id": "kanji-767d",
+    "deck": "kanji",
+    "text": "白",
+    "reading": "しろ",
+    "romaji": "shiro",
+    "onyomi": [
+      "ハク",
+      "ビャク"
+    ],
+    "kunyomi": [
+      "しろ",
+      "しら",
+      "しろ(い)"
+    ],
+    "meaning": "цагаан",
+    "image": "assets/images/kanji-767d.jpg",
+    "icon": "⚪",
+    "examples": [
+      {
+        "text": "白い",
+        "reading": "しろい",
+        "meaning": "цагаан"
+      },
+      {
+        "text": "白紙",
+        "reading": "はくし",
+        "meaning": "цагаан цаас"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5929",
+    "deck": "kanji",
+    "text": "天",
+    "reading": "てん",
+    "romaji": "ten",
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "あめ",
+      "あま"
+    ],
+    "meaning": "тэнгэр",
+    "image": "assets/images/kanji-5929.jpg",
+    "icon": "🌤️",
+    "examples": [
+      {
+        "text": "天気",
+        "reading": "てんき",
+        "meaning": "цаг агаар"
+      },
+      {
+        "text": "天国",
+        "reading": "てんごく",
+        "meaning": "диваажин"
+      }
+    ]
+  },
+  {
+    "id": "kanji-6c17",
+    "deck": "kanji",
+    "text": "気",
+    "reading": "き",
+    "romaji": "ki",
+    "onyomi": [
+      "キ",
+      "ケ"
+    ],
+    "kunyomi": [],
+    "meaning": "сэтгэл санаа, агаар",
+    "image": "assets/images/kanji-6c17.jpg",
+    "icon": "🍃",
+    "examples": [
+      {
+        "text": "元気",
+        "reading": "げんき",
+        "meaning": "эрүүл, эрч хүчтэй"
+      },
+      {
+        "text": "気分",
+        "reading": "きぶん",
+        "meaning": "сэтгэл санаа"
+      }
+    ]
+  },
+  {
+    "id": "kanji-96e8",
+    "deck": "kanji",
+    "text": "雨",
+    "reading": "あめ",
+    "romaji": "ame",
+    "onyomi": [
+      "ウ"
+    ],
+    "kunyomi": [
+      "あめ",
+      "あま"
+    ],
+    "meaning": "бороо",
+    "image": "assets/images/kanji-96e8.jpg",
+    "icon": "🌧️",
+    "examples": [
+      {
+        "text": "雨の日",
+        "reading": "あめのひ",
+        "meaning": "бороотой өдөр"
+      },
+      {
+        "text": "大雨",
+        "reading": "おおあめ",
+        "meaning": "их бороо"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5c71",
+    "deck": "kanji",
+    "text": "山",
+    "reading": "やま",
+    "romaji": "yama",
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "やま"
+    ],
+    "meaning": "уул",
+    "image": "assets/images/kanji-5c71.jpg",
+    "icon": "⛰️",
+    "examples": [
+      {
+        "text": "山道",
+        "reading": "やまみち",
+        "meaning": "уулын зам"
+      },
+      {
+        "text": "富士山",
+        "reading": "ふじさん",
+        "meaning": "Фүжи уул"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5ddd",
+    "deck": "kanji",
+    "text": "川",
+    "reading": "かわ",
+    "romaji": "kawa",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "かわ"
+    ],
+    "meaning": "гол",
+    "image": "assets/images/kanji-5ddd.jpg",
+    "icon": "🏞️",
+    "examples": [
+      {
+        "text": "小川",
+        "reading": "おがわ",
+        "meaning": "горхи"
+      },
+      {
+        "text": "川",
+        "reading": "かわ",
+        "meaning": "гол"
+      }
+    ]
+  },
+  {
+    "id": "kanji-96fb",
+    "deck": "kanji",
+    "text": "電",
+    "reading": "でん",
+    "romaji": "den",
+    "onyomi": [
+      "デン"
+    ],
+    "kunyomi": [],
+    "meaning": "цахилгаан",
+    "image": "assets/images/kanji-96fb.jpg",
+    "icon": "⚡",
+    "examples": [
+      {
+        "text": "電話",
+        "reading": "でんわ",
+        "meaning": "утас"
+      },
+      {
+        "text": "電気",
+        "reading": "でんき",
+        "meaning": "цахилгаан"
+      }
+    ]
+  },
+  {
+    "id": "kanji-8eca",
+    "deck": "kanji",
+    "text": "車",
+    "reading": "くるま",
+    "romaji": "kuruma",
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "くるま"
+    ],
+    "meaning": "автомашин, тэрэг",
+    "image": "assets/images/kanji-8eca.jpg",
+    "icon": "🚗",
+    "examples": [
+      {
+        "text": "電車",
+        "reading": "でんしゃ",
+        "meaning": "галт тэрэг"
+      },
+      {
+        "text": "自転車",
+        "reading": "じてんしゃ",
+        "meaning": "унадаг дугуй"
+      }
+    ]
+  },
+  {
+    "id": "kanji-5165",
+    "deck": "kanji",
+    "text": "入",
+    "reading": "はいる",
+    "romaji": "hairu",
+    "onyomi": [
+      "ニュウ"
+    ],
+    "kunyomi": [
+      "はい(る)",
+      "い(れる)"
+    ],
+    "meaning": "орох, хийх",
+    "image": "assets/images/kanji-5165.jpg",
+    "icon": "🚪",
+    "examples": [
+      {
+        "text": "入口",
+        "reading": "いりぐち",
+        "meaning": "орц"
+      },
+      {
+        "text": "入る",
+        "reading": "はいる",
+        "meaning": "орох"
+      }
+    ]
+  },
+  {
+    "id": "kanji-51fa",
+    "deck": "kanji",
+    "text": "出",
+    "reading": "でる",
+    "romaji": "deru",
+    "onyomi": [
+      "シュツ",
+      "スイ"
+    ],
+    "kunyomi": [
+      "で(る)",
+      "だ(す)"
+    ],
+    "meaning": "гарах, гаргах",
+    "image": "assets/images/kanji-51fa.jpg",
+    "icon": "🚪",
+    "examples": [
+      {
+        "text": "出口",
+        "reading": "でぐち",
+        "meaning": "гарц"
+      },
+      {
+        "text": "出す",
+        "reading": "だす",
+        "meaning": "гаргах"
+      }
+    ]
+  },
+  {
+    "id": "kanji-884c",
+    "deck": "kanji",
+    "text": "行",
+    "reading": "いく",
+    "romaji": "iku",
+    "onyomi": [
+      "コウ",
+      "ギョウ",
+      "アン"
+    ],
+    "kunyomi": [
+      "い(く)",
+      "ゆ(く)",
+      "おこな(う)"
+    ],
+    "meaning": "явах",
+    "image": "assets/images/kanji-884c.jpg",
+    "icon": "🚶",
+    "examples": [
+      {
+        "text": "行く",
+        "reading": "いく",
+        "meaning": "явах"
+      },
+      {
+        "text": "銀行",
+        "reading": "ぎんこう",
+        "meaning": "банк"
+      }
+    ]
+  },
+  {
+    "id": "kanji-6765",
+    "deck": "kanji",
+    "text": "来",
+    "reading": "くる",
+    "romaji": "kuru",
+    "onyomi": [
+      "ライ"
+    ],
+    "kunyomi": [
+      "く(る)",
+      "きた(る)"
+    ],
+    "meaning": "ирэх",
+    "image": "assets/images/kanji-6765.jpg",
+    "icon": "👣",
+    "examples": [
+      {
+        "text": "来週",
+        "reading": "らいしゅう",
+        "meaning": "ирэх долоо хоног"
+      },
+      {
+        "text": "来る",
+        "reading": "くる",
+        "meaning": "ирэх"
+      }
+    ]
+  },
+  {
+    "id": "kanji-898b",
+    "deck": "kanji",
+    "text": "見",
+    "reading": "みる",
+    "romaji": "miru",
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "み(る)",
+      "み(える)",
+      "み(せる)"
+    ],
+    "meaning": "харах, үзэх",
+    "image": "assets/images/kanji-898b.jpg",
+    "icon": "👀",
+    "examples": [
+      {
+        "text": "見る",
+        "reading": "みる",
+        "meaning": "харах"
+      },
+      {
+        "text": "見せる",
+        "reading": "みせる",
+        "meaning": "үзүүлэх"
+      }
+    ]
+  },
+  {
+    "id": "kanji-805e",
+    "deck": "kanji",
+    "text": "聞",
+    "reading": "きく",
+    "romaji": "kiku",
+    "onyomi": [
+      "ブン",
+      "モン"
+    ],
+    "kunyomi": [
+      "き(く)",
+      "き(こえる)"
+    ],
+    "meaning": "сонсох, асуух",
+    "image": "assets/images/kanji-805e.jpg",
+    "icon": "👂",
+    "examples": [
+      {
+        "text": "新聞",
+        "reading": "しんぶん",
+        "meaning": "сонин"
+      },
+      {
+        "text": "聞く",
+        "reading": "きく",
+        "meaning": "сонсох"
+      }
+    ]
+  },
+  {
+    "id": "kanji-8a71",
+    "deck": "kanji",
+    "text": "話",
+    "reading": "はなす",
+    "romaji": "hanasu",
+    "onyomi": [
+      "ワ"
+    ],
+    "kunyomi": [
+      "はな(す)",
+      "はなし"
+    ],
+    "meaning": "ярих, яриа",
+    "image": "assets/images/kanji-8a71.jpg",
+    "icon": "🗣️",
+    "examples": [
+      {
+        "text": "会話",
+        "reading": "かいわ",
+        "meaning": "харилцан яриа"
+      },
+      {
+        "text": "話す",
+        "reading": "はなす",
+        "meaning": "ярих"
+      }
+    ]
+  },
+  {
+    "id": "kanji-66f8",
+    "deck": "kanji",
+    "text": "書",
+    "reading": "かく",
+    "romaji": "kaku",
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "か(く)"
+    ],
+    "meaning": "бичих",
+    "image": "assets/images/kanji-66f8.jpg",
+    "icon": "✍️",
+    "examples": [
+      {
+        "text": "書く",
+        "reading": "かく",
+        "meaning": "бичих"
+      },
+      {
+        "text": "辞書",
+        "reading": "じしょ",
+        "meaning": "толь бичиг"
+      }
+    ]
+  },
+  {
+    "id": "kanji-8aad",
+    "deck": "kanji",
+    "text": "読",
+    "reading": "よむ",
+    "romaji": "yomu",
+    "onyomi": [
+      "ドク",
+      "トク",
+      "トウ"
+    ],
+    "kunyomi": [
+      "よ(む)"
+    ],
+    "meaning": "унших",
+    "image": "assets/images/kanji-8aad.jpg",
+    "icon": "📖",
+    "examples": [
+      {
+        "text": "読む",
+        "reading": "よむ",
+        "meaning": "унших"
+      },
+      {
+        "text": "読書",
+        "reading": "どくしょ",
+        "meaning": "ном унших"
+      }
+    ]
+  },
+  {
+    "id": "kanji-98df",
+    "deck": "kanji",
+    "text": "食",
+    "reading": "たべる",
+    "romaji": "taberu",
+    "onyomi": [
+      "ショク",
+      "ジキ"
+    ],
+    "kunyomi": [
+      "た(べる)",
+      "く(う)"
+    ],
+    "meaning": "идэх, хоол",
+    "image": "assets/images/kanji-98df.jpg",
+    "icon": "🍚",
+    "examples": [
+      {
+        "text": "食べる",
+        "reading": "たべる",
+        "meaning": "идэх"
+      },
+      {
+        "text": "食べ物",
+        "reading": "たべもの",
+        "meaning": "хоол хүнс"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4f11",
+    "deck": "kanji",
+    "text": "休",
+    "reading": "やすむ",
+    "romaji": "yasumu",
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "やす(む)",
+      "やす(まる)"
+    ],
+    "meaning": "амрах",
+    "image": "assets/images/kanji-4f11.jpg",
+    "icon": "🛏️",
+    "examples": [
+      {
+        "text": "休み",
+        "reading": "やすみ",
+        "meaning": "амралт"
+      },
+      {
+        "text": "休む",
+        "reading": "やすむ",
+        "meaning": "амрах"
+      }
+    ]
+  },
+  {
+    "id": "kanji-4f55",
+    "deck": "kanji",
+    "text": "何",
+    "reading": "なに",
+    "romaji": "nani",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "なに",
+      "なん"
+    ],
+    "meaning": "юу, хэд",
+    "image": "assets/images/kanji-4f55.jpg",
+    "icon": "❓",
+    "examples": [
+      {
+        "text": "何時",
+        "reading": "なんじ",
+        "meaning": "хэдэн цаг"
+      },
+      {
+        "text": "何人",
+        "reading": "なんにん",
+        "meaning": "хэдэн хүн"
+      }
+    ]
+  }
+]
