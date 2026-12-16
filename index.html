@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#workspace">Хичээл рүү очих</a>
@@ -51,7 +51,7 @@
           <span class="deck-symbol vocab" lang="ja" aria-hidden="true">語</span><span>N5 үгийн сан<small>100 карт</small></span>
         </button>
       </div>
-      <button id="dictionary-trigger" class="secondary-button dictionary-trigger" type="button" aria-haspopup="dialog" aria-controls="dictionary-dialog" disabled>
+      <button id="dictionary-trigger" class="secondary-button dictionary-trigger" type="button" aria-haspopup="dialog" aria-controls="dictionary-dialog" aria-expanded="false" disabled>
         <span aria-hidden="true">📖</span> Бүх жагсаалт
       </button>
     </aside>
@@ -152,13 +152,13 @@
     <p id="qr-status" class="dialog-status" role="status"></p>
   </dialog>
 
-  <dialog id="dictionary-dialog" class="app-dialog dictionary-dialog" aria-labelledby="dictionary-title">
+  <dialog id="dictionary-dialog" class="app-dialog dictionary-dialog" aria-labelledby="dictionary-title" hidden>
     <div class="dialog-heading">
       <div><h2 id="dictionary-title">Бүх жагсаалт</h2><p id="dictionary-deck" class="dialog-caption"></p></div>
-      <form method="dialog"><button class="close-dialog" aria-label="Хаах">×</button></form>
+      <button class="close-dialog" type="button" aria-label="Хаах" autofocus>×</button>
     </div>
     <label class="sr-only" for="dictionary-search">Карт хайх</label>
-    <input id="dictionary-search" class="dialog-input" type="search" placeholder="Япон үг, уншлага эсвэл монгол утгаар хайх" autocomplete="off" autofocus>
+    <input id="dictionary-search" class="dialog-input" type="search" placeholder="Япон үг, уншлага эсвэл монгол утгаар хайх" autocomplete="off">
     <p id="dictionary-count" class="dictionary-count" role="status"></p>
     <div id="dictionary-grid" class="dictionary-grid"></div>
   </dialog>

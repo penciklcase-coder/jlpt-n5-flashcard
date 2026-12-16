@@ -142,11 +142,13 @@ function renderStudentProgress() {
 
   const level = Math.floor(xp / (DAILY_GOAL * XP_PER_CARD)) + 1;
   const rank = level >= 5 ? "Ханзны Мастер" : level >= 3 ? "N5 Сурагч" : "Эхлэн суралцагч";
-  byId("streak-value").textContent = streak;
-  byId("xp-value").textContent = xp;
-  byId("level-rank").textContent = "Түвшин " + level + " · " + rank;
-  byId("daily-value").textContent = today;
-  byId("daily-progress").value = Math.min(today, DAILY_GOAL);
+  const metrics = { "streak-value": streak, "xp-value": xp, "level-rank": "Түвшин " + level + " · " + rank, "daily-value": today };
+  for (const [id, value] of Object.entries(metrics)) {
+    const metric = byId(id);
+    if (metric) metric.textContent = value;
+  }
+  const dailyProgress = byId("daily-progress");
+  if (dailyProgress) dailyProgress.value = Math.min(today, DAILY_GOAL);
 }
 
 function parseProgress(value) {
@@ -205,21 +207,27 @@ function renderProgress() {
 function applyTheme(theme) {
   const dark = theme === "dark";
   document.documentElement.dataset.theme = dark ? "dark" : "light";
-  document.querySelector('meta[name="theme-color"]').content = dark ? "#191623" : "#f8f7fc";
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  if (themeColor) themeColor.content = dark ? "#191623" : "#f8f7fc";
   const toggle = byId("theme-toggle");
+  if (!toggle) return;
   toggle.setAttribute("aria-pressed", String(dark));
-  toggle.querySelector(".theme-icon").textContent = dark ? "☀" : "☾";
-  toggle.querySelector(".theme-name").textContent = dark ? "Гэрэлтэй горим" : "Харанхуй горим";
+  const icon = toggle.querySelector(".theme-icon");
+  const name = toggle.querySelector(".theme-name");
+  if (icon) icon.textContent = dark ? "☀" : "☾";
+  if (name) name.textContent = dark ? "Гэрэлтэй горим" : "Харанхуй горим";
 }
 
 function applyEffectsMuted(muted) {
   effectsMuted = muted;
   const toggle = byId("sound-toggle");
+  if (!toggle) return;
   const label = muted ? "Дууны эффектийг нээх" : "Дууны эффектийг хаах";
   toggle.setAttribute("aria-pressed", String(muted));
   toggle.setAttribute("aria-label", label);
   toggle.title = label;
-  toggle.querySelector(".sound-toggle-icon").textContent = muted ? "🔇" : "🔊";
+  const icon = toggle.querySelector(".sound-toggle-icon");
+  if (icon) icon.textContent = muted ? "🔇" : "🔊";
 }
 
 const EFFECT_NOTES = {
@@ -422,14 +430,14 @@ function newSession() {
 }
 
 function showMode(nextMode, moveFocus = false) {
-  if (!decks) return;
+  if (!decks || (nextMode === "match" && !matchPanel)) return;
   stopSpeech();
   stopMatching();
   mode = nextMode;
   updateNavigation();
   flashPanel.hidden = mode !== "learn" && mode !== "review";
   quizPanel.hidden = mode !== "quiz";
-  matchPanel.hidden = mode !== "match";
+  if (matchPanel) matchPanel.hidden = mode !== "match";
   cardView = undefined;
 
   if (mode === "quiz") {
@@ -588,8 +596,10 @@ function renderFlash(moveFocus = false) {
   if (selectedDeck === "kanji") {
     find(".onyomi").textContent = card.onyomi.join("、") || "—";
     find(".kunyomi").textContent = card.kunyomi.join("、") || "—";
-    traceTrigger.hidden = false;
-    traceTrigger.addEventListener("click", () => showTracing(card, traceTrigger));
+    if (traceTrigger && traceContext && traceDialog?.showModal && byId("trace-guide")) {
+      traceTrigger.hidden = false;
+      traceTrigger.addEventListener("click", () => showTracing(card, traceTrigger));
+    }
   }
   if (isVocabulary) find(".examples-heading").textContent = "Хэрэглээний жишээ";
   find(".examples").append(...card.examples.map(example => renderExample(example, isVocabulary)));
@@ -871,8 +881,15 @@ function cardPronunciation(card) {
   return card.deck === "vocab" ? card.text : card.reading;
 }
 
+const dictionaryTrigger = byId("dictionary-trigger");
 const dictionaryDialog = byId("dictionary-dialog");
 const dictionarySearch = byId("dictionary-search");
+const dictionaryClose = dictionaryDialog?.querySelector(".close-dialog");
+const dictionaryGrid = byId("dictionary-grid");
+const dictionaryDeck = byId("dictionary-deck");
+const dictionaryCount = byId("dictionary-count");
+const dictionaryReady = Boolean(dictionaryTrigger && dictionaryDialog && dictionarySearch &&
+  dictionaryClose && dictionaryGrid && dictionaryDeck && dictionaryCount);
 
 function normalizeSearch(text) {
   return text.normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g, kana =>
@@ -881,15 +898,15 @@ function normalizeSearch(text) {
 }
 
 function renderDictionary() {
+  if (!decks || !dictionaryReady) return;
   if (activeSpeech && dictionaryDialog.contains(activeSpeech.trigger)) stopSpeech();
-  const grid = byId("dictionary-grid");
   const terms = normalizeSearch(dictionarySearch.value).trim().split(/\s+/).filter(Boolean);
   const cards = decks[selectedDeck].filter(card => {
     const searchable = normalizeSearch([card.text, card.reading, card.romaji, card.meaning].join(" "));
     return terms.every(term => searchable.includes(term));
   });
-  byId("dictionary-deck").textContent = DECKS[selectedDeck];
-  byId("dictionary-count").textContent = cards.length ? cards.length + " карт" : "Тохирох карт олдсонгүй.";
+  dictionaryDeck.textContent = DECKS[selectedDeck];
+  dictionaryCount.textContent = cards.length ? cards.length + " карт" : "Тохирох карт олдсонгүй.";
 
   const entries = cards.map(card => {
     const article = element("article", "dictionary-card");
@@ -915,26 +932,53 @@ function renderDictionary() {
     article.append(element("p", "", card.meaning), pill);
     return article;
   });
-  grid.replaceChildren(...entries);
+  dictionaryGrid.replaceChildren(...entries);
 }
 
 function showDictionary() {
-  if (!decks) return;
+  if (!decks || !dictionaryReady || dictionaryDialog.hasAttribute("open")) return;
   stopSpeech();
   dictionarySearch.value = "";
   renderDictionary();
-  dictionaryDialog.showModal();
+  dictionaryDialog.hidden = false;
+  if (typeof dictionaryDialog.showModal === "function") {
+    dictionaryDialog.showModal();
+  } else {
+    dictionaryDialog.classList.add("fallback-open");
+    dictionaryDialog.setAttribute("open", "");
+  }
+  dictionaryTrigger.setAttribute("aria-expanded", "true");
+  focus(dictionaryClose);
+}
+
+function resetClosedDictionary() {
+  if (dictionaryDialog.hasAttribute("open")) return;
+  if (activeSpeech && dictionaryDialog.contains(activeSpeech.trigger)) stopSpeech();
+  dictionaryDialog.hidden = true;
+  dictionaryTrigger.setAttribute("aria-expanded", "false");
+  focus(dictionaryTrigger);
+}
+
+function closeDictionary(event) {
+  event.preventDefault();
+  if (dictionaryDialog.classList.contains("fallback-open")) {
+    dictionaryDialog.classList.remove("fallback-open");
+    dictionaryDialog.removeAttribute("open");
+    resetClosedDictionary();
+  } else {
+    dictionaryDialog.close();
+  }
 }
 
 const traceDialog = byId("trace-dialog");
 const traceCanvas = byId("trace-canvas");
-const traceContext = traceCanvas.getContext("2d");
+const traceContext = traceCanvas?.getContext("2d");
 let traceTrigger;
 let tracePointer;
 
 function clearTracing() {
   tracePointer = undefined;
-  traceContext.clearRect(0, 0, traceCanvas.width, traceCanvas.height);
+  traceContext?.clearRect(0, 0, traceCanvas.width, traceCanvas.height);
 }
 
 function showTracing(card, trigger) {
@@ -953,8 +997,8 @@ function tracePosition(event) {
   };
 }
 
-traceCanvas.addEventListener("pointerdown", event => {
-  if (event.button !== 0 || tracePointer !== undefined) return;
+traceCanvas?.addEventListener("pointerdown", event => {
+  if (!traceContext || event.button !== 0 || tracePointer !== undefined) return;
   tracePointer = event.pointerId;
   traceCanvas.setPointerCapture(event.pointerId);
   const { x, y } = tracePosition(event);
@@ -967,7 +1011,7 @@ traceCanvas.addEventListener("pointerdown", event => {
   traceContext.beginPath();
   traceContext.moveTo(x, y);
 });
-traceCanvas.addEventListener("pointermove", event => {
+traceCanvas?.addEventListener("pointermove", event => {
   if (event.pointerId !== tracePointer) return;
   const { x, y } = tracePosition(event);
   traceContext.lineTo(x, y);
@@ -976,7 +1020,7 @@ traceCanvas.addEventListener("pointermove", event => {
   traceContext.moveTo(x, y);
 });
 for (const name of ["pointerup", "pointercancel", "lostpointercapture"]) {
-  traceCanvas.addEventListener(name, event => {
+  traceCanvas?.addEventListener(name, event => {
     if (event.pointerId === tracePointer) tracePointer = undefined;
   });
 }
@@ -986,11 +1030,13 @@ const qrLink = byId("qr-link");
 const qrStatus = byId("qr-status");
 
 function showQrCode() {
+  if (!qrDialog?.showModal || !qrStatus) return;
   qrStatus.textContent = "";
   qrDialog.showModal();
 }
 
 async function copyQrLink() {
+  if (!qrLink || !qrStatus) return;
   try {
     await navigator.clipboard.writeText(qrLink.href);
   } catch {
@@ -1069,7 +1115,7 @@ async function loadApplication() {
     for (const tab of deckTabs) tab.querySelector("small").textContent = decks[tab.dataset.deck].length + " карт";
     loadPanel.hidden = true;
     progressPanel.hidden = false;
-    byId("dictionary-trigger").disabled = false;
+    if (dictionaryReady) dictionaryTrigger.disabled = false;
     showMode("learn");
   } catch (error) {
     console.error(error);
@@ -1082,29 +1128,33 @@ applyTheme(savedTheme);
 applyEffectsMuted(readStorage(SOUND_KEY) === "1");
 loadStudyDays();
 renderStudentProgress();
-byId("theme-toggle").addEventListener("click", () => {
+byId("theme-toggle")?.addEventListener("click", () => {
   const theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   applyTheme(theme);
   writeStorage(THEME_KEY, theme);
 });
-byId("sound-toggle").addEventListener("click", () => {
+byId("sound-toggle")?.addEventListener("click", () => {
   applyEffectsMuted(!effectsMuted);
   writeStorage(SOUND_KEY, effectsMuted ? "1" : "0");
 });
-byId("match-reset").addEventListener("click", () => startMatching(true));
-byId("dictionary-trigger").addEventListener("click", showDictionary);
-dictionarySearch.addEventListener("input", renderDictionary);
-dictionaryDialog.addEventListener("close", () => {
-  if (activeSpeech && dictionaryDialog.contains(activeSpeech.trigger)) stopSpeech();
-});
-byId("trace-clear").addEventListener("click", clearTracing);
-traceDialog.addEventListener("close", () => {
+byId("match-reset")?.addEventListener("click", () => startMatching(true));
+if (dictionaryReady) {
+  dictionaryTrigger.addEventListener("click", showDictionary);
+  dictionarySearch.addEventListener("input", renderDictionary);
+  dictionaryClose.addEventListener("click", closeDictionary);
+  dictionaryDialog.addEventListener("close", resetClosedDictionary);
+  dictionaryDialog.addEventListener("keydown", event => {
+    if (event.key === "Escape" && dictionaryDialog.classList.contains("fallback-open")) closeDictionary(event);
+  });
+}
+byId("trace-clear")?.addEventListener("click", clearTracing);
+traceDialog?.addEventListener("close", () => {
   traceTrigger?.setAttribute("aria-expanded", "false");
   traceTrigger = undefined;
   tracePointer = undefined;
 });
-byId("qr-trigger").addEventListener("click", showQrCode);
-byId("qr-copy").addEventListener("click", copyQrLink);
+byId("qr-trigger")?.addEventListener("click", showQrCode);
+byId("qr-copy")?.addEventListener("click", copyQrLink);
 document.addEventListener("keydown", handleStudyShortcut);
 for (const tab of deckTabs) tab.addEventListener("click", () => selectDeck(tab.dataset.deck));
 document.querySelector(".deck-tabs").addEventListener("keydown", event => {
@@ -1115,7 +1165,7 @@ document.querySelector(".deck-tabs").addEventListener("keydown", event => {
   let nextIndex;
   if (event.key === "Home") nextIndex = 0;
   else if (event.key === "End") nextIndex = deckTabs.length - 1;
-  else if (Object.hasOwn(offsets, event.key)) nextIndex = (index + offsets[event.key] + deckTabs.length) % deckTabs.length;
+  else if (Object.prototype.hasOwnProperty.call(offsets, event.key)) nextIndex = (index + offsets[event.key] + deckTabs.length) % deckTabs.length;
   else return;
   event.preventDefault();
   const next = deckTabs[nextIndex];
@@ -1151,7 +1201,7 @@ window.addEventListener("storage", event => {
   renderProgress();
   renderStudentProgress();
   if (matchRound) byId("match-best").textContent = formatMatchTime(bestMatchTime(matchRound.deck));
-  if (dictionaryDialog.open && (event.key === null || event.key.startsWith(CARD_PREFIX))) renderDictionary();
+  if (dictionaryDialog?.hasAttribute("open") && (event.key === null || event.key.startsWith(CARD_PREFIX))) renderDictionary();
 });
 
 function refreshProgress() {

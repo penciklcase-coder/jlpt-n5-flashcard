@@ -343,9 +343,10 @@ footer { margin-top: 24px; color: var(--muted); font-size: 11px; }
 .qr-dialog .dialog-actions { justify-content: center; }
 #qr-download { text-decoration: none; }
 .dictionary-dialog {
-  width: min(100%, 660px); max-width: none; height: 100dvh; max-height: none;
+  width: min(100%, 660px); max-width: none; height: 100vh; height: 100dvh; max-height: none;
   margin: 0 0 0 auto; border-radius: var(--shape) 0 0 var(--shape);
 }
+.dictionary-dialog.fallback-open { position: fixed; inset: 0 0 0 auto; z-index: 10; }
 .dictionary-count { margin: 9px 0; }
 .dictionary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .dictionary-card { display: grid; min-width: 0; align-content: start; gap: 4px; padding: 9px; border: 1px solid var(--line); border-radius: 12px; background: var(--page); }
