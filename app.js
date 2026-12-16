@@ -10,9 +10,16 @@ const QUIZZES = { kanji: "Ханзны уншлага", vocab: "Үгийн ут�
 const STORAGE_PREFIX = "n5-flashcard:v1:";
 const THEME_KEY = STORAGE_PREFIX + "theme";
 const CARD_PREFIX = STORAGE_PREFIX + "card:";
+const SOUND_KEY = STORAGE_PREFIX + "effects-muted";
+const STUDY_PREFIX = STORAGE_PREFIX + "study:";
+const BEST_TIME_PREFIX = STORAGE_PREFIX + "match-best:";
 const DAY = 24 * 60 * 60 * 1000;
 const INTERVALS = [1, 3, 7, 14, 30];
 const QUIZ_LENGTH = 10;
+const PAIR_COUNT = 6;
+const DAILY_GOAL = 15;
+const XP_PER_CARD = 10;
+const PRACTICE_EVENT = "practice";
 const GRADES = ["again", "hard", "known"];
 const TTS_URL = "https://dict.youdao.com/dictvoice?audio=";
 const SPEECH_START_TIMEOUT = 3000;
@@ -22,9 +29,12 @@ const deckTabs = Array.from(document.querySelectorAll(".deck-tab"));
 const modeButtons = Array.from(document.querySelectorAll(".mode-button"));
 const flashPanel = byId("flash-panel");
 const quizPanel = byId("quiz-panel");
+const matchPanel = byId("match-panel");
 const loadPanel = byId("load-panel");
 const progressPanel = byId("progress-panel");
 const progress = new Map();
+const studyDays = new Map();
+const bestTimes = new Map();
 
 let decks;
 let mode = "learn";
@@ -33,6 +43,9 @@ let session;
 let quiz;
 let cardView;
 let activeSpeech;
+let matchRound;
+let effectsMuted = false;
+let effectsContext;
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -69,6 +82,71 @@ function writeStorage(key, value) {
     byId("storage-status").hidden = false;
     return false;
   }
+}
+
+function localDay(date = new Date(Date.now())) {
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
+  return date.getFullYear() + "-" + month + "-" + day;
+}
+
+function setStudyEvent(key, saved) {
+  const [date, event] = key.slice(STUDY_PREFIX.length).split(":");
+  if (!date || !event) return;
+  if (saved) {
+    if (!studyDays.has(date)) studyDays.set(date, new Set());
+    studyDays.get(date).add(event);
+  } else {
+    const events = studyDays.get(date);
+    events?.delete(event);
+    if (events?.size === 0) studyDays.delete(date);
+  }
+}
+
+function loadStudyDays() {
+  try {
+    for (let index = 0; index < localStorage.length; index += 1) {
+      const key = localStorage.key(index);
+      if (key?.startsWith(STUDY_PREFIX)) setStudyEvent(key, true);
+    }
+  } catch {
+    byId("storage-status").hidden = false;
+  }
+}
+
+function recordStudy(event = PRACTICE_EVENT) {
+  const date = localDay();
+  if (!studyDays.get(date)?.has(event)) {
+    const key = STUDY_PREFIX + date + ":" + event;
+    setStudyEvent(key, true);
+    writeStorage(key, "1");
+  }
+  renderStudentProgress();
+}
+
+function cardsStudied(events) {
+  return events ? events.size - Number(events.has(PRACTICE_EVENT)) : 0;
+}
+
+function renderStudentProgress() {
+  const date = new Date(Date.now());
+  const today = cardsStudied(studyDays.get(localDay(date)));
+  let xp = 0;
+  for (const events of studyDays.values()) xp += cardsStudied(events) * XP_PER_CARD;
+  if (!studyDays.has(localDay(date))) date.setDate(date.getDate() - 1);
+  let streak = 0;
+  while (studyDays.has(localDay(date))) {
+    streak += 1;
+    date.setDate(date.getDate() - 1);
+  }
+
+  const level = Math.floor(xp / (DAILY_GOAL * XP_PER_CARD)) + 1;
+  const rank = level >= 5 ? "Ханзны Мастер" : level >= 3 ? "N5 Сурагч" : "Эхлэн суралцагч";
+  byId("streak-value").textContent = streak;
+  byId("xp-value").textContent = xp;
+  byId("level-rank").textContent = "Түвшин " + level + " · " + rank;
+  byId("daily-value").textContent = today;
+  byId("daily-progress").value = Math.min(today, DAILY_GOAL);
 }
 
 function parseProgress(value) {
@@ -132,6 +210,73 @@ function applyTheme(theme) {
   toggle.setAttribute("aria-pressed", String(dark));
   toggle.querySelector(".theme-icon").textContent = dark ? "☀" : "☾";
   toggle.querySelector(".theme-name").textContent = dark ? "Гэрэлтэй горим" : "Харанхуй горим";
+}
+
+function applyEffectsMuted(muted) {
+  effectsMuted = muted;
+  const toggle = byId("sound-toggle");
+  const label = muted ? "Дууны эффектийг нээх" : "Дууны эффектийг хаах";
+  toggle.setAttribute("aria-pressed", String(muted));
+  toggle.setAttribute("aria-label", label);
+  toggle.title = label;
+  toggle.querySelector(".sound-toggle-icon").textContent = muted ? "🔇" : "🔊";
+}
+
+const EFFECT_NOTES = {
+  flip: [[465, 0, 0.06]],
+  correct: [[523, 0, 0.12], [659, 0.08, 0.15], [784, 0.16, 0.17]],
+  wrong: [[135, 0, 0.14]]
+};
+
+function playEffect(effect) {
+  if (effectsMuted) return;
+  const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+  if (!AudioContext) return;
+
+  try {
+    effectsContext ??= new AudioContext();
+    const play = () => {
+      if (effectsMuted) return;
+      const context = effectsContext;
+      const start = context.currentTime;
+      for (const [frequency, delay, duration] of EFFECT_NOTES[effect]) {
+        const oscillator = context.createOscillator();
+        const gain = context.createGain();
+        const when = start + delay;
+        oscillator.type = effect === "wrong" ? "triangle" : "sine";
+        oscillator.frequency.value = frequency;
+        gain.gain.setValueAtTime(0.0001, when);
+        gain.gain.exponentialRampToValueAtTime(0.065, when + 0.014);
+        gain.gain.exponentialRampToValueAtTime(0.0001, when + duration);
+        oscillator.connect(gain).connect(context.destination);
+        oscillator.start(when);
+        oscillator.stop(when + duration);
+      }
+    };
+    if (effectsContext.state === "suspended") effectsContext.resume().then(play).catch(() => {});
+    else play();
+  } catch {
+    // A sound effect never blocks a study action.
+  }
+}
+
+function celebrate() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.querySelector(".confetti-layer")?.remove();
+  const layer = element("div", "confetti-layer");
+  layer.setAttribute("aria-hidden", "true");
+  const colors = ["#7654cc", "#f4b846", "#36a781", "#eb7196", "#6c98e7"];
+  for (let index = 0; index < 26; index += 1) {
+    const piece = element("i");
+    piece.style.left = Math.random() * 100 + "%";
+    piece.style.background = colors[index % colors.length];
+    piece.style.animationDelay = Math.random() * 0.22 + "s";
+    piece.style.setProperty("--confetti-drift", (Math.random() - 0.5) * 140 + "px");
+    piece.style.setProperty("--confetti-spin", (Math.random() - 0.5) * 760 + "deg");
+    layer.append(piece);
+  }
+  document.body.append(layer);
+  window.setTimeout(() => layer.remove(), 1250);
 }
 
 function stopSpeech() {
@@ -252,12 +397,14 @@ async function fetchCards(file) {
 }
 
 function updateNavigation() {
+  const deckPanel = mode === "match" ? matchPanel : flashPanel;
   for (const item of deckTabs) {
     const selected = selectedDeck === item.dataset.deck;
     item.setAttribute("aria-selected", String(selected));
+    item.setAttribute("aria-controls", deckPanel.id);
     item.tabIndex = selected ? 0 : -1;
   }
-  flashPanel.setAttribute("aria-labelledby", "deck-" + selectedDeck);
+  deckPanel.setAttribute("aria-labelledby", "deck-" + selectedDeck);
   for (const item of modeButtons) {
     item.setAttribute("aria-pressed", String(mode === item.dataset.mode));
   }
@@ -277,15 +424,19 @@ function newSession() {
 function showMode(nextMode, moveFocus = false) {
   if (!decks) return;
   stopSpeech();
+  stopMatching();
   mode = nextMode;
   updateNavigation();
-  flashPanel.hidden = mode === "quiz";
+  flashPanel.hidden = mode !== "learn" && mode !== "review";
   quizPanel.hidden = mode !== "quiz";
+  matchPanel.hidden = mode !== "match";
+  cardView = undefined;
 
   if (mode === "quiz") {
-    cardView = undefined;
     quiz = undefined;
     renderQuizMenu(moveFocus);
+  } else if (mode === "match") {
+    startMatching(moveFocus);
   } else {
     newSession();
     renderFlash(moveFocus);
@@ -347,6 +498,7 @@ function flipCard(flipped) {
   }
   grading.hidden = !flipped;
   help.hidden = flipped;
+  playEffect("flip");
   focus(flipped ? meaning : flipButton);
 }
 
@@ -360,8 +512,11 @@ function gradeCard(card, grade) {
   session.queue.shift();
   if (grade === "again") session.queue.push(card);
   stopSpeech();
+  recordStudy(card.id);
+  if (grade === "known") playEffect("correct");
   renderFlash(true);
   renderProgress();
+  if (mode === "review" && session.queue.length === 0) celebrate();
 }
 
 function renderStudyMessage(moveFocus) {
@@ -402,6 +557,7 @@ function renderFlash(moveFocus = false) {
   const count = find(".session-count");
   const isKana = selectedDeck === "hiragana" || selectedDeck === "katakana";
   const isVocabulary = selectedDeck === "vocab";
+  const traceTrigger = find(".trace-trigger");
   let frontControls;
 
   heading.textContent = DECKS[selectedDeck];
@@ -432,13 +588,13 @@ function renderFlash(moveFocus = false) {
   if (selectedDeck === "kanji") {
     find(".onyomi").textContent = card.onyomi.join("、") || "—";
     find(".kunyomi").textContent = card.kunyomi.join("、") || "—";
+    traceTrigger.hidden = false;
+    traceTrigger.addEventListener("click", () => showTracing(card, traceTrigger));
   }
   if (isVocabulary) find(".examples-heading").textContent = "Хэрэглээний жишээ";
   find(".examples").append(...card.examples.map(example => renderExample(example, isVocabulary)));
 
-  find(".main-sound").addEventListener("click", event => {
-    speakJapanese(isVocabulary ? card.text : card.reading, event.currentTarget);
-  });
+  find(".main-sound").addEventListener("click", event => speakJapanese(cardPronunciation(card), event.currentTarget));
   flipButton.addEventListener("click", () => flipCard(true));
   backButton.addEventListener("click", () => flipCard(false));
   front.addEventListener("click", event => {
@@ -449,7 +605,7 @@ function renderFlash(moveFocus = false) {
   }
 
   cardView = {
-    flipped: false, inner: find(".flip-inner"), grading: find(".grading"),
+    card, speaker: find(".main-sound"), flipped: false, inner: find(".flip-inner"), grading: find(".grading"),
     help: find(".study-help"),
     flipButton, backButton, front, back, frontControls, meaning
   };
@@ -464,6 +620,142 @@ function shuffled(items) {
     [result[index], result[other]] = [result[other], result[index]];
   }
   return result;
+}
+
+function bestMatchTime(deck) {
+  const saved = Number(readStorage(BEST_TIME_PREFIX + deck));
+  const current = bestTimes.get(deck);
+  if (saved > 0 && Number.isFinite(saved)) return Math.min(saved, current ?? Infinity);
+  return current;
+}
+
+function formatMatchTime(milliseconds) {
+  if (milliseconds === undefined) return "—";
+  const tenths = Math.floor(milliseconds / 100);
+  const minutes = Math.floor(tenths / 600);
+  const seconds = String(Math.floor(tenths / 10) % 60).padStart(2, "0");
+  return minutes + ":" + seconds + "." + tenths % 10;
+}
+
+function stopMatching() {
+  if (!matchRound) return;
+  clearInterval(matchRound.timer);
+  clearTimeout(matchRound.reveal);
+  matchRound = undefined;
+}
+
+function startMatching(moveFocus = false) {
+  stopMatching();
+  const cards = [];
+  const words = new Set();
+  const meanings = new Set();
+  for (const card of shuffled(decks[selectedDeck])) {
+    if (words.has(card.text) || meanings.has(card.meaning)) continue;
+    cards.push(card);
+    words.add(card.text);
+    meanings.add(card.meaning);
+    if (cards.length === PAIR_COUNT) break;
+  }
+
+  const board = byId("match-board");
+  board.replaceChildren();
+  board.hidden = false;
+  byId("match-deck").textContent = DECKS[selectedDeck];
+  byId("match-time").textContent = formatMatchTime(0);
+  byId("match-best").textContent = formatMatchTime(bestMatchTime(selectedDeck));
+  byId("match-count").textContent = "0 / " + PAIR_COUNT;
+  byId("match-reset").textContent = "Дахин эхлэх";
+  byId("match-feedback").textContent = "Япон үгийг монгол утгатай нь хослуулаарай.";
+  if (moveFocus) focus(byId("match-title"));
+
+  if (cards.length < PAIR_COUNT) {
+    byId("match-feedback").textContent = "Тоглоход өөр өөр утгатай зургаан карт хэрэгтэй.";
+    board.hidden = true;
+    return;
+  }
+
+  const round = { deck: selectedDeck, picked: null, matches: 0, startedAt: null, locked: false };
+  matchRound = round;
+  const choices = cards.flatMap(card => [
+    { id: card.id, language: "ja", label: card.text },
+    { id: card.id, language: "mn", label: card.meaning }
+  ]);
+  for (const choice of shuffled(choices)) {
+    const tile = button(choice.label, "match-tile", () => pickMatchTile(round, choice, tile));
+    tile.lang = choice.language;
+    tile.dataset.cardId = choice.id;
+    tile.setAttribute("aria-pressed", "false");
+    board.append(tile);
+  }
+}
+
+function completeMatching(round) {
+  clearInterval(round.timer);
+  const elapsed = Math.max(1, Math.round(performance.now() - round.startedAt));
+  const previous = bestMatchTime(round.deck);
+  const isRecord = previous === undefined || elapsed < previous;
+  byId("match-time").textContent = formatMatchTime(elapsed);
+  recordStudy();
+  if (isRecord) {
+    bestTimes.set(round.deck, elapsed);
+    writeStorage(BEST_TIME_PREFIX + round.deck, String(elapsed));
+    byId("match-best").textContent = formatMatchTime(elapsed);
+    celebrate();
+  }
+  byId("match-feedback").textContent = isRecord ? "Шинэ дээд амжилт!" : "Зургаан хосоо бүгдийг оллоо!";
+  byId("match-reset").textContent = "Дахин тоглох";
+}
+
+function pickMatchTile(round, choice, tile) {
+  if (matchRound !== round || round.locked) return;
+  if (round.startedAt === null) {
+    round.startedAt = performance.now();
+    round.timer = window.setInterval(() => {
+      byId("match-time").textContent = formatMatchTime(performance.now() - round.startedAt);
+    }, 100);
+  }
+
+  if (round.picked?.tile === tile) {
+    tile.setAttribute("aria-pressed", "false");
+    round.picked = null;
+    return;
+  }
+  tile.setAttribute("aria-pressed", "true");
+  if (!round.picked) {
+    round.picked = { tile, choice };
+    return;
+  }
+
+  const first = round.picked;
+  round.picked = null;
+  round.locked = true;
+  const pair = [first.tile, tile];
+  const correct = first.choice.id === choice.id && first.choice.language !== choice.language;
+  const resultClass = correct ? "is-correct" : "is-wrong";
+  const hadFocus = pair.includes(document.activeElement);
+  for (const option of pair) option.classList.add(resultClass);
+  playEffect(correct ? "correct" : "wrong");
+  if (correct) {
+    round.matches += 1;
+    byId("match-count").textContent = round.matches + " / " + PAIR_COUNT;
+    for (const option of pair) option.disabled = true;
+  }
+  const complete = round.matches === PAIR_COUNT;
+  byId("match-feedback").textContent = correct ? "Зөв хос!" : "Дахин оролдоорой.";
+  if (complete) completeMatching(round);
+
+  round.reveal = window.setTimeout(() => {
+    for (const option of pair) {
+      option.classList.remove(resultClass);
+      option.setAttribute("aria-pressed", "false");
+      if (correct) option.classList.add("is-cleared");
+    }
+    if (complete) byId("match-board").hidden = true;
+    else round.locked = false;
+    if (correct && hadFocus && document.activeElement === document.body) {
+      focus(complete ? byId("match-reset") : byId("match-board").querySelector("button:not(:disabled)"));
+    }
+  }, correct ? 270 : 380);
 }
 
 function quizQuestions(type) {
@@ -510,6 +802,8 @@ function renderQuizResult() {
   panel.append(title, element("p", "", "Зөв хариулт · " + quiz.score + " / " + quiz.questions.length), actions);
   quizPanel.replaceChildren(panel);
   focus(title);
+  recordStudy();
+  if (quiz.score / quiz.questions.length >= 0.8) celebrate();
 }
 
 function renderQuestion() {
@@ -573,6 +867,174 @@ function renderQuestion() {
   focus(prompt);
 }
 
+function cardPronunciation(card) {
+  return card.deck === "vocab" ? card.text : card.reading;
+}
+
+const dictionaryDialog = byId("dictionary-dialog");
+const dictionarySearch = byId("dictionary-search");
+
+function normalizeSearch(text) {
+  return text.normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g, kana =>
+    String.fromCharCode(kana.charCodeAt(0) - 0x60)
+  );
+}
+
+function renderDictionary() {
+  if (activeSpeech && dictionaryDialog.contains(activeSpeech.trigger)) stopSpeech();
+  const grid = byId("dictionary-grid");
+  const terms = normalizeSearch(dictionarySearch.value).trim().split(/\s+/).filter(Boolean);
+  const cards = decks[selectedDeck].filter(card => {
+    const searchable = normalizeSearch([card.text, card.reading, card.romaji, card.meaning].join(" "));
+    return terms.every(term => searchable.includes(term));
+  });
+  byId("dictionary-deck").textContent = DECKS[selectedDeck];
+  byId("dictionary-count").textContent = cards.length ? cards.length + " карт" : "Тохирох карт олдсонгүй.";
+
+  const entries = cards.map(card => {
+    const article = element("article", "dictionary-card");
+    const top = element("div", "dictionary-card-top");
+    const title = element("h3", "", card.text);
+    title.lang = "ja";
+    const speaker = button("♪", "sound-button", event => speakJapanese(cardPronunciation(card), event.currentTarget));
+    speaker.title = "Дуудлага сонсох";
+    speaker.setAttribute("aria-label", card.text + " — дуудлага сонсох");
+    top.append(title, speaker);
+    article.append(top);
+
+    if (card.reading !== card.text) {
+      const reading = element("p", "dictionary-reading", card.reading);
+      reading.lang = "ja";
+      article.append(reading);
+    }
+    const saved = progress.get(card.id);
+    const label = saved?.grade === "known" ? "Эзэмшсэн" : saved ? "Давтах" : "Шинэ";
+    const pill = element("span", "mastery-pill", label);
+    pill.classList.toggle("is-known", saved?.grade === "known");
+    pill.classList.toggle("is-practiced", Boolean(saved) && saved.grade !== "known");
+    article.append(element("p", "", card.meaning), pill);
+    return article;
+  });
+  grid.replaceChildren(...entries);
+}
+
+function showDictionary() {
+  if (!decks) return;
+  stopSpeech();
+  dictionarySearch.value = "";
+  renderDictionary();
+  dictionaryDialog.showModal();
+}
+
+const traceDialog = byId("trace-dialog");
+const traceCanvas = byId("trace-canvas");
+const traceContext = traceCanvas.getContext("2d");
+let traceTrigger;
+let tracePointer;
+
+function clearTracing() {
+  tracePointer = undefined;
+  traceContext.clearRect(0, 0, traceCanvas.width, traceCanvas.height);
+}
+
+function showTracing(card, trigger) {
+  clearTracing();
+  byId("trace-guide").textContent = card.text;
+  traceTrigger = trigger;
+  traceTrigger.setAttribute("aria-expanded", "true");
+  traceDialog.showModal();
+}
+
+function tracePosition(event) {
+  const rect = traceCanvas.getBoundingClientRect();
+  return {
+    x: (event.clientX - rect.left) * traceCanvas.width / rect.width,
+    y: (event.clientY - rect.top) * traceCanvas.height / rect.height
+  };
+}
+
+traceCanvas.addEventListener("pointerdown", event => {
+  if (event.button !== 0 || tracePointer !== undefined) return;
+  tracePointer = event.pointerId;
+  traceCanvas.setPointerCapture(event.pointerId);
+  const { x, y } = tracePosition(event);
+  traceContext.strokeStyle = traceContext.fillStyle = "#5635a6";
+  traceContext.lineWidth = 8;
+  traceContext.lineCap = traceContext.lineJoin = "round";
+  traceContext.beginPath();
+  traceContext.arc(x, y, traceContext.lineWidth / 2, 0, Math.PI * 2);
+  traceContext.fill();
+  traceContext.beginPath();
+  traceContext.moveTo(x, y);
+});
+traceCanvas.addEventListener("pointermove", event => {
+  if (event.pointerId !== tracePointer) return;
+  const { x, y } = tracePosition(event);
+  traceContext.lineTo(x, y);
+  traceContext.stroke();
+  traceContext.beginPath();
+  traceContext.moveTo(x, y);
+});
+for (const name of ["pointerup", "pointercancel", "lostpointercapture"]) {
+  traceCanvas.addEventListener(name, event => {
+    if (event.pointerId === tracePointer) tracePointer = undefined;
+  });
+}
+
+const qrDialog = byId("qr-dialog");
+const qrLink = byId("qr-link");
+const qrStatus = byId("qr-status");
+
+function showQrCode() {
+  qrStatus.textContent = "";
+  qrDialog.showModal();
+}
+
+async function copyQrLink() {
+  try {
+    await navigator.clipboard.writeText(qrLink.href);
+  } catch {
+    qrLink.focus();
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(qrLink);
+    selection.removeAllRanges();
+    selection.addRange(range);
+    try {
+      if (document.execCommand?.("copy")) {
+        selection.removeAllRanges();
+        qrStatus.textContent = "Холбоосыг хууллаа.";
+        return;
+      }
+    } catch {
+      // Leave the link selected for manual copying.
+    }
+    qrStatus.textContent = "Сонгосон холбоосыг гараар хуулна уу.";
+    return;
+  }
+  qrStatus.textContent = "Холбоосыг хууллаа.";
+}
+
+function handleStudyShortcut(event) {
+  if (!cardView || event.defaultPrevented || event.repeat || event.isComposing ||
+      event.altKey || event.ctrlKey || event.metaKey || document.querySelector("dialog[open]")) return;
+  const target = event.target instanceof Element ? event.target : null;
+  if (target?.closest("input, textarea, select, [contenteditable]")) return;
+
+  if (event.key === " " || event.code === "Space") {
+    const control = target?.closest("button, a[href]");
+    if (control && !control.matches(".flip-button, .back-button, .deck-tab[aria-selected='true'], .mode-button[aria-pressed='true']")) return;
+    event.preventDefault();
+    flipCard(!cardView.flipped);
+  } else if (/^[123]$/.test(event.key) && cardView.flipped) {
+    event.preventDefault();
+    gradeCard(cardView.card, GRADES[Number(event.key) - 1]);
+  } else if (event.key.toLowerCase() === "a" || event.code === "KeyA") {
+    event.preventDefault();
+    speakJapanese(cardPronunciation(cardView.card), cardView.speaker);
+  }
+}
+
 function showLoadError(title, message, retryable) {
   byId("load-title").textContent = title;
   byId("load-message").textContent = message;
@@ -607,6 +1069,7 @@ async function loadApplication() {
     for (const tab of deckTabs) tab.querySelector("small").textContent = decks[tab.dataset.deck].length + " карт";
     loadPanel.hidden = true;
     progressPanel.hidden = false;
+    byId("dictionary-trigger").disabled = false;
     showMode("learn");
   } catch (error) {
     console.error(error);
@@ -616,11 +1079,33 @@ async function loadApplication() {
 
 const savedTheme = readStorage(THEME_KEY);
 applyTheme(savedTheme);
+applyEffectsMuted(readStorage(SOUND_KEY) === "1");
+loadStudyDays();
+renderStudentProgress();
 byId("theme-toggle").addEventListener("click", () => {
   const theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   applyTheme(theme);
   writeStorage(THEME_KEY, theme);
 });
+byId("sound-toggle").addEventListener("click", () => {
+  applyEffectsMuted(!effectsMuted);
+  writeStorage(SOUND_KEY, effectsMuted ? "1" : "0");
+});
+byId("match-reset").addEventListener("click", () => startMatching(true));
+byId("dictionary-trigger").addEventListener("click", showDictionary);
+dictionarySearch.addEventListener("input", renderDictionary);
+dictionaryDialog.addEventListener("close", () => {
+  if (activeSpeech && dictionaryDialog.contains(activeSpeech.trigger)) stopSpeech();
+});
+byId("trace-clear").addEventListener("click", clearTracing);
+traceDialog.addEventListener("close", () => {
+  traceTrigger?.setAttribute("aria-expanded", "false");
+  traceTrigger = undefined;
+  tracePointer = undefined;
+});
+byId("qr-trigger").addEventListener("click", showQrCode);
+byId("qr-copy").addEventListener("click", copyQrLink);
+document.addEventListener("keydown", handleStudyShortcut);
 for (const tab of deckTabs) tab.addEventListener("click", () => selectDeck(tab.dataset.deck));
 document.querySelector(".deck-tabs").addEventListener("keydown", event => {
   if (!decks) return;
@@ -648,19 +1133,35 @@ byId("review-shortcut").addEventListener("click", () => showMode("review", true)
 byId("load-retry").addEventListener("click", loadApplication);
 window.addEventListener("storage", event => {
   if (event.key === THEME_KEY || event.key === null) applyTheme(event.newValue);
-  if (!decks) return;
-  if (event.key === null) progress.clear();
-  else if (event.key.startsWith(CARD_PREFIX)) {
+  if (event.key === SOUND_KEY || event.key === null) applyEffectsMuted(event.newValue === "1");
+  if (event.key === null) {
+    progress.clear();
+    studyDays.clear();
+    bestTimes.clear();
+  } else if (event.key.startsWith(CARD_PREFIX)) {
     const id = event.key.slice(CARD_PREFIX.length);
     const updated = parseProgress(event.newValue);
     if (updated) progress.set(id, updated);
     else progress.delete(id);
+  } else if (event.key.startsWith(STUDY_PREFIX)) {
+    setStudyEvent(event.key, event.newValue !== null);
+  } else if (event.key.startsWith(BEST_TIME_PREFIX) && event.newValue === null) {
+    bestTimes.delete(event.key.slice(BEST_TIME_PREFIX.length));
   }
   renderProgress();
+  renderStudentProgress();
+  if (matchRound) byId("match-best").textContent = formatMatchTime(bestMatchTime(matchRound.deck));
+  if (dictionaryDialog.open && (event.key === null || event.key.startsWith(CARD_PREFIX))) renderDictionary();
 });
+
+function refreshProgress() {
+  renderProgress();
+  renderStudentProgress();
+}
+
 document.addEventListener("visibilitychange", () => {
-  if (!document.hidden) renderProgress();
+  if (!document.hidden) refreshProgress();
 });
-window.setInterval(renderProgress, 60_000);
+window.setInterval(refreshProgress, 60_000);
 
 loadApplication();

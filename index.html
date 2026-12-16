@@ -5,7 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f7fc">
   <meta name="description" content="Япон хэлийг монгол тайлбартай JLPT N5 картаар сурцгаая.">
-  <title>Япон хэл · JLPT N5</title>
+  <title>Дархан Коосэн · JLPT N5</title>
+  <link rel="icon" href="assets/images/school-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
@@ -13,14 +17,22 @@
   <a class="skip-link" href="#workspace">Хичээл рүү очих</a>
   <div class="layout">
     <header class="brand">
-      <span class="brand-mark" lang="ja" aria-hidden="true">あ</span>
-      <span><strong>Япон хэл</strong><small>JLPT N5</small></span>
+      <span class="brand-mark"><img src="assets/images/school-logo.jpg" alt="" width="48" height="48"></span>
+      <span><strong>Япон хэл</strong><small>Дархан Коосэн • JLPT N5</small></span>
     </header>
     <div class="topbar">
       <p>Япон хэлний анхан шат</p>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Харанхуй горим">
-        <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-name">Харанхуй горим</span>
-      </button>
+      <div class="header-actions">
+        <button id="sound-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Дууны эффектийг хаах" title="Дууны эффектийг хаах">
+          <span class="sound-toggle-icon" aria-hidden="true">🔊</span>
+        </button>
+        <button id="qr-trigger" class="theme-toggle qr-trigger" type="button" aria-haspopup="dialog" aria-controls="qr-dialog">
+          <span aria-hidden="true">📱</span><span>QR код</span>
+        </button>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Харанхуй горим">
+          <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-name">Харанхуй горим</span>
+        </button>
+      </div>
     </div>
 
     <aside class="sidebar" aria-label="Картын багцууд">
@@ -39,21 +51,41 @@
           <span class="deck-symbol vocab" lang="ja" aria-hidden="true">語</span><span>N5 үгийн сан<small>100 карт</small></span>
         </button>
       </div>
+      <button id="dictionary-trigger" class="secondary-button dictionary-trigger" type="button" aria-haspopup="dialog" aria-controls="dictionary-dialog" disabled>
+        <span aria-hidden="true">📖</span> Бүх жагсаалт
+      </button>
     </aside>
 
     <main id="workspace" class="workspace" tabindex="-1">
-      <section class="hero" aria-labelledby="site-title">
-        <div class="hero-copy">
-          <h1 id="site-title">Япон хэл<br> сурцгаая!</h1>
-          <p>Үсэг, ханз, шинэ үгээ картаар сураарай.</p>
+      <section class="student-dashboard" aria-labelledby="site-title">
+        <h1 id="site-title">Сурагчийн самбар</h1>
+        <div class="student-stats">
+          <div class="student-stat">
+            <span class="stat-icon streak-icon" aria-hidden="true">🔥</span>
+            <div><p class="stat-label">Дараалсан өдөр</p><p class="stat-value"><strong id="streak-value">0</strong> өдөр</p></div>
+          </div>
+          <div class="student-stat">
+            <span class="stat-icon xp-icon" aria-hidden="true">⭐</span>
+            <div><p id="level-rank" class="stat-label">Түвшин 1 · Эхлэн суралцагч</p><p class="stat-value"><strong id="xp-value">0</strong> XP</p></div>
+          </div>
+          <div class="student-stat daily-stat">
+            <span class="stat-icon daily-icon" aria-hidden="true">🎯</span>
+            <div>
+              <label class="stat-label" for="daily-progress">Өдрийн зорилго</label>
+              <p class="stat-value"><strong id="daily-value">0</strong> / 15 карт өнөөдөр</p>
+              <progress id="daily-progress" value="0" max="15"></progress>
+            </div>
+          </div>
         </div>
-        <img class="hero-image" src="assets/images/study-hero.jpg" alt="" width="720" height="480" fetchpriority="high">
       </section>
 
-      <div class="mode-nav" role="group" aria-label="Хичээлийн горим">
-        <button class="mode-button" data-mode="learn" type="button" aria-pressed="true"><span aria-hidden="true">▤</span> Сурах</button>
-        <button class="mode-button" data-mode="review" type="button" aria-pressed="false"><span aria-hidden="true">↻</span> Давтах</button>
-        <button class="mode-button" data-mode="quiz" type="button" aria-pressed="false"><span aria-hidden="true">✓</span> Шалгалт</button>
+      <div class="practice-toolbar">
+        <div class="mode-nav" role="group" aria-label="Хичээлийн горим">
+          <button class="mode-button" data-mode="learn" type="button" aria-pressed="true"><span aria-hidden="true">▤</span> Сурах</button>
+          <button class="mode-button" data-mode="review" type="button" aria-pressed="false"><span aria-hidden="true">↻</span> Давтах</button>
+          <button class="mode-button" data-mode="quiz" type="button" aria-pressed="false"><span aria-hidden="true">✓</span> Шалгалт</button>
+          <button class="mode-button" data-mode="match" type="button" aria-pressed="false"><span aria-hidden="true">🎮</span> Хос олох</button>
+        </div>
       </div>
 
       <div class="study-layout">
@@ -65,6 +97,22 @@
           </section>
           <section id="flash-panel" role="tabpanel" aria-labelledby="deck-hiragana" hidden></section>
           <section id="quiz-panel" aria-label="Шалгалт" hidden></section>
+          <section id="match-panel" role="tabpanel" aria-labelledby="deck-hiragana" hidden>
+            <div class="section-heading">
+              <h2 id="match-title" tabindex="-1">Хос олох</h2>
+              <button id="match-reset" class="secondary-button" type="button">Дахин эхлэх</button>
+            </div>
+            <div class="match-card">
+              <p id="match-deck" class="match-deck"></p>
+              <div class="match-stats">
+                <div><span>Хугацаа</span><strong id="match-time" role="timer">0:00.0</strong></div>
+                <div><span>Шилдэг хугацаа</span><strong id="match-best">—</strong></div>
+                <div><span>Олсон хос</span><strong id="match-count">0 / 6</strong></div>
+              </div>
+              <p id="match-feedback" class="match-feedback" role="status">Япон үгийг монгол утгатай нь хослуулаарай.</p>
+              <div id="match-board" class="match-board" role="group" aria-label="Хослох картууд"></div>
+            </div>
+          </section>
           <noscript><p class="message-panel">Картаар сурахын тулд хөтчийн JavaScript тохиргоог идэвхжүүлээрэй.</p></noscript>
         </div>
 
@@ -84,14 +132,56 @@
         </aside>
       </div>
       <p id="storage-status" class="storage-status" role="status" hidden>Явцыг энэ хөтөч дээр хадгалах боломжгүй байна.</p>
-      <footer>JLPT N5 · Картын дасгал</footer>
+      <footer>Дархан Коосэнгийн сурагчдад зориулсан JLPT N5 дасгалын хэрэгсэл.</footer>
     </main>
   </div>
+
+  <dialog id="qr-dialog" class="app-dialog qr-dialog" aria-labelledby="qr-title">
+    <div class="dialog-heading">
+      <h2 id="qr-title">QR код</h2>
+      <form method="dialog"><button class="close-dialog" aria-label="Хаах">×</button></form>
+    </div>
+    <div class="qr-image-frame">
+      <img src="assets/images/site-qr.png" alt="JLPT N5 QR код" class="qr-image" width="260" height="260">
+    </div>
+    <a id="qr-link" class="qr-link" href="https://penciklcase-coder.github.io/jlpt-n5-flashcard/">https://penciklcase-coder.github.io/jlpt-n5-flashcard/</a>
+    <div class="dialog-actions">
+      <a id="qr-download" class="primary-button" href="assets/images/site-qr.png" download="jlpt-n5-qr.png">Татах</a>
+      <button id="qr-copy" class="secondary-button" type="button">Холбоос хуулах</button>
+    </div>
+    <p id="qr-status" class="dialog-status" role="status"></p>
+  </dialog>
+
+  <dialog id="dictionary-dialog" class="app-dialog dictionary-dialog" aria-labelledby="dictionary-title">
+    <div class="dialog-heading">
+      <div><h2 id="dictionary-title">Бүх жагсаалт</h2><p id="dictionary-deck" class="dialog-caption"></p></div>
+      <form method="dialog"><button class="close-dialog" aria-label="Хаах">×</button></form>
+    </div>
+    <label class="sr-only" for="dictionary-search">Карт хайх</label>
+    <input id="dictionary-search" class="dialog-input" type="search" placeholder="Япон үг, уншлага эсвэл монгол утгаар хайх" autocomplete="off" autofocus>
+    <p id="dictionary-count" class="dictionary-count" role="status"></p>
+    <div id="dictionary-grid" class="dictionary-grid"></div>
+  </dialog>
+
+  <dialog id="trace-dialog" class="app-dialog trace-dialog" aria-labelledby="trace-title">
+    <div class="dialog-heading">
+      <h2 id="trace-title">Ханз бичих</h2>
+      <form method="dialog"><button class="close-dialog" aria-label="Хаах">×</button></form>
+    </div>
+    <div class="trace-board">
+      <span id="trace-guide" lang="ja" aria-hidden="true"></span>
+      <canvas id="trace-canvas" width="720" height="720" aria-label="Ханз бичих талбай"></canvas>
+    </div>
+    <div class="dialog-actions"><button id="trace-clear" class="secondary-button" type="button">Цэвэрлэх</button></div>
+  </dialog>
 
   <template id="flash-template">
     <div class="section-heading">
       <h2 class="active-deck-name" tabindex="-1"></h2>
-      <span class="session-count" aria-live="polite"></span>
+      <div class="section-actions">
+        <button class="trace-trigger secondary-button" type="button" aria-haspopup="dialog" aria-controls="trace-dialog" aria-expanded="false" hidden><span aria-hidden="true">✍️</span> Бичих</button>
+        <span class="session-count" aria-live="polite"></span>
+      </div>
     </div>
     <div class="flip-scene">
       <div class="flip-inner">
@@ -104,13 +194,13 @@
             </div>
           </div>
           <div class="face-controls">
-            <button class="flip-button" type="button"><span aria-hidden="true">↻</span> Эргүүлэх</button>
+            <button class="flip-button" type="button" aria-keyshortcuts="Space"><span aria-hidden="true">↻</span> Эргүүлэх</button>
           </div>
         </article>
         <article class="card-face card-back" inert aria-hidden="true">
           <div class="answer-heading">
             <div><p class="answer-label"></p><h3 class="card-meaning"></h3></div>
-            <button class="sound-button main-sound" type="button" aria-label="Картын дуудлагыг сонсох" title="Дуудлага сонсох"><span aria-hidden="true">♪</span></button>
+            <button class="sound-button main-sound" type="button" aria-keyshortcuts="A" aria-label="Картын дуудлагыг сонсох" title="Дуудлага сонсох (A)"><span aria-hidden="true">♪</span></button>
           </div>
           <dl class="readings">
             <div><dt>Хирагана</dt><dd class="reading" lang="ja"></dd></div>
@@ -126,9 +216,9 @@
     </div>
     <div class="study-help"><span aria-hidden="true">↻</span> Картаа эргүүлж хариугаа шалгаарай.</div>
     <div class="grading" role="group" aria-label="Картаа хэр сайн мэдэх вэ?" hidden>
-      <button class="grade-button grade-again" type="button" data-grade="again">Мэдэхгүй</button>
-      <button class="grade-button grade-hard" type="button" data-grade="hard">Эргэлзэж байна</button>
-      <button class="grade-button grade-known" type="button" data-grade="known">Мэднэ</button>
+      <button class="grade-button grade-again" type="button" data-grade="again" aria-keyshortcuts="1">Мэдэхгүй</button>
+      <button class="grade-button grade-hard" type="button" data-grade="hard" aria-keyshortcuts="2">Эргэлзэж байна</button>
+      <button class="grade-button grade-known" type="button" data-grade="known" aria-keyshortcuts="3">Мэднэ</button>
     </div>
   </template>
 </body>
